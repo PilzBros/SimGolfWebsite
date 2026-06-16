@@ -1,0 +1,87 @@
+{
+  "threadID": "c62405cacdaf5fa79bcda0e6d9388b54",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "I can download stories, but I can't download courses",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053349",
+  "last_capture": "20070228202257",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053349",
+      "wayback_url": "https://web.archive.org/web/20060516053349id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c62405cacdaf5fa79bcda0e6d9388b54&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070228202257",
+      "wayback_url": "https://web.archive.org/web/20070228202257id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=c62405cacdaf5fa79bcda0e6d9388b54&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "64885e2c3be2fa0408078aa6ac1d0ed2",
+      "author": "resreges",
+      "author_id": "7532565",
+      "date": "Feb-10-04 05:18 AM PDT",
+      "subject": "I can download stories, but I can't download courses",
+      "body_html": "I can download stories, but I can't download courses at the exchange. That's pretty wierd.",
+      "body_text": "I can download stories, but I can't download courses at the exchange. That's pretty wierd.",
+      "first_seen_capture": "20060516053349",
+      "last_seen_capture": "20070228202257",
+      "seen_in_captures": [
+        "20060516053349",
+        "20070228202257"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053349id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c62405cacdaf5fa79bcda0e6d9388b54&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "id": "ff3bdf88ffbbd88db98b1fba0babf2f1",
+      "author": "bilbobag01",
+      "author_id": "11154285",
+      "date": "Feb-10-04 06:44 AM PDT",
+      "subject": "Re: I can download stories, but I can't download courses",
+      "body_html": "you need to save to championship courses and have to be logged in",
+      "body_text": "you need to save to championship courses and have to be logged in",
+      "first_seen_capture": "20060516053349",
+      "last_seen_capture": "20070228202257",
+      "seen_in_captures": [
+        "20060516053349",
+        "20070228202257"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053349id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c62405cacdaf5fa79bcda0e6d9388b54&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "id": "98d28dd45f3e40302ca3a53178f0124a",
+      "author": "TerGrenIsone",
+      "author_id": "11140615",
+      "date": "Feb-16-04 01:36 PM PDT",
+      "subject": "Re: I can download stories, but I can't download courses",
+      "body_html": "Hey resreges, I have the same problem. An error comes up saying I am not registered but I know I am. I have tried this a hundred different times. For some reason it is only with the courses download on the exchange that I have problems. I was able to download 2 courses from another fansite. Can anyone help?",
+      "body_text": "Hey resreges, I have the same problem. An error comes up saying I am not registered but I know I am. I have tried this a hundred different times. For some reason it is only with the courses download on the exchange that I have problems. I was able to download 2 courses from another fansite. Can anyone help?",
+      "first_seen_capture": "20060516053349",
+      "last_seen_capture": "20070228202257",
+      "seen_in_captures": [
+        "20060516053349",
+        "20070228202257"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053349id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c62405cacdaf5fa79bcda0e6d9388b54&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ]
+}

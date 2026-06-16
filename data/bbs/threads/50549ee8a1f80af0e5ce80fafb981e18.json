@@ -1,0 +1,67 @@
+{
+  "threadID": "50549ee8a1f80af0e5ce80fafb981e18",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "need help",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516052844",
+  "last_capture": "20070727230546",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516052844",
+      "wayback_url": "https://web.archive.org/web/20060516052844id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=50549ee8a1f80af0e5ce80fafb981e18&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230546",
+      "wayback_url": "https://web.archive.org/web/20070727230546id_/http://simgolf.ea.com/bbs/messages.php?threadID=50549ee8a1f80af0e5ce80fafb981e18&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "e17652a9f6774f64edc53531da306145",
+      "author": "airtiger1824",
+      "author_id": "58339",
+      "date": "Dec-28-03 05:15 AM PDT",
+      "subject": "need help",
+      "body_html": "every time i play on a flat surface on my course i use a high backspin shot  and the ball keeps rolling. what can i do to stop that",
+      "body_text": "every time i play on a flat surface on my course i use a high backspin shot and the ball keeps rolling. what can i do to stop that",
+      "first_seen_capture": "20060516052844",
+      "last_seen_capture": "20070727230546",
+      "seen_in_captures": [
+        "20060516052844",
+        "20070727230546"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052844id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=50549ee8a1f80af0e5ce80fafb981e18&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "febcf3976de34ff1239db144a53f5011",
+      "author": "camigue",
+      "author_id": "10761056",
+      "date": "Feb-07-04 01:25 PM PDT",
+      "subject": "Re: need help",
+      "body_html": "simply don't use that shot!",
+      "body_text": "simply don't use that shot!",
+      "first_seen_capture": "20060516052844",
+      "last_seen_capture": "20070727230546",
+      "seen_in_captures": [
+        "20060516052844",
+        "20070727230546"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052844id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=50549ee8a1f80af0e5ce80fafb981e18&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

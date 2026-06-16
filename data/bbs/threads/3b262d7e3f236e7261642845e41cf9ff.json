@@ -1,0 +1,79 @@
+{
+  "threadID": "3b262d7e3f236e7261642845e41cf9ff",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "I need help with the sim patch and downloads",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054225",
+  "last_capture": "20060516054225",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054225",
+      "wayback_url": "https://web.archive.org/web/20060516054225id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3b262d7e3f236e7261642845e41cf9ff&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "c0c3c2b84cc5a51baf8a276ea40088bc",
+      "author": "Swing_away",
+      "author_id": "9653504",
+      "date": "Jun-05-03 07:24 PM PDT",
+      "subject": "I need help with the sim patch and downloads",
+      "body_html": "I need to know exactly how to download players.  Then once downloaded; how to I retrieve them to play?",
+      "body_text": "I need to know exactly how to download players. Then once downloaded; how to I retrieve them to play?",
+      "first_seen_capture": "20060516054225",
+      "last_seen_capture": "20060516054225",
+      "seen_in_captures": [
+        "20060516054225"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054225id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3b262d7e3f236e7261642845e41cf9ff&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "28cf33a2d7d913c1c686381a8ed5e168",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Jun-07-03 05:03 PM PDT",
+      "subject": "Re: I need help with the sim patch and downloads",
+      "body_html": "Most players and courses are in zip files. You will need winzip to unzip them.I would give you a link, but it never works for me here. There is a link at simgolfer.co.uk on the downloads page. Then just unzip them to the EA Games/Firaxis Games/Sid Meiers SimGolf/Themes/Championship folder. Then when you select to play a championship, you should be able to select the player you downloaded.",
+      "body_text": "Most players and courses are in zip files. You will need winzip to unzip them.I would give you a link, but it never works for me here. There is a link at simgolfer.co.uk on the downloads page. Then just unzip them to the EA Games/Firaxis Games/Sid Meiers SimGolf/Themes/Championship folder. Then when you select to play a championship, you should be able to select the player you downloaded.",
+      "first_seen_capture": "20060516054225",
+      "last_seen_capture": "20060516054225",
+      "seen_in_captures": [
+        "20060516054225"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054225id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3b262d7e3f236e7261642845e41cf9ff&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "22575a7b055da44354405ef6140cb5a2",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Jun-07-03 05:10 PM PDT",
+      "subject": "Re: I need help with the sim patch and downloads",
+      "body_html": "That folder should be c:/program files/EA Games/Firaxis Games/Sid Meiers SimGolf/Themes/Championship \n\n<P>\nIf you installed with the default settings.\n\n<P>\nI know how you feel Simjez!",
+      "body_text": "That folder should be c:/program files/EA Games/Firaxis Games/Sid Meiers SimGolf/Themes/Championship If you installed with the default settings. I know how you feel Simjez!",
+      "first_seen_capture": "20060516054225",
+      "last_seen_capture": "20060516054225",
+      "seen_in_captures": [
+        "20060516054225"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054225id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3b262d7e3f236e7261642845e41cf9ff&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

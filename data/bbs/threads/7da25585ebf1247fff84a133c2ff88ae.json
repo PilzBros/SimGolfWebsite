@@ -1,0 +1,95 @@
+{
+  "threadID": "7da25585ebf1247fff84a133c2ff88ae",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Sandbox mode",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 3,
+  "first_capture": "20060516052916",
+  "last_capture": "20070727230338",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516052916",
+      "wayback_url": "https://web.archive.org/web/20060516052916id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7da25585ebf1247fff84a133c2ff88ae&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054044",
+      "wayback_url": "https://web.archive.org/web/20060516054044id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7da25585ebf1247fff84a133c2ff88ae&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230338",
+      "wayback_url": "https://web.archive.org/web/20070727230338id_/http://simgolf.ea.com/bbs/messages.php?threadID=7da25585ebf1247fff84a133c2ff88ae&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "77c804870ed485b3bba9c46958b3afd9",
+      "author": "provernon",
+      "author_id": "10327406",
+      "date": "Oct-01-03 04:33 PM PDT",
+      "subject": "Sandbox mode",
+      "body_html": "I have gotten to build about 13 holes and after that the game always puts me into sandbox mode.  I have updated everything, am making money on all my holes, i am also making more than enough money each year.  I don't get it i should not be put into sandbox mode unless there is something that i am missing.",
+      "body_text": "I have gotten to build about 13 holes and after that the game always puts me into sandbox mode. I have updated everything, am making money on all my holes, i am also making more than enough money each year. I don't get it i should not be put into sandbox mode unless there is something that i am missing.",
+      "first_seen_capture": "20060516052916",
+      "last_seen_capture": "20070727230338",
+      "seen_in_captures": [
+        "20060516052916",
+        "20060516054044",
+        "20070727230338"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052916id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7da25585ebf1247fff84a133c2ff88ae&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "3e6415eeab78f1e13ccf5d61d8656e67",
+      "author": "popopopopopoop",
+      "author_id": "9233887",
+      "date": "Oct-04-03 11:43 AM PDT",
+      "subject": "Re: Sandbox mode",
+      "body_html": "I think it is something wrong with yur game, maybe you should try and download the patch for sim golf and maybe that wil get fixed but I doubt it......",
+      "body_text": "I think it is something wrong with yur game, maybe you should try and download the patch for sim golf and maybe that wil get fixed but I doubt it......",
+      "first_seen_capture": "20060516052916",
+      "last_seen_capture": "20070727230338",
+      "seen_in_captures": [
+        "20060516052916",
+        "20060516054044",
+        "20070727230338"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052916id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7da25585ebf1247fff84a133c2ff88ae&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "8d9aabb8c3d92c0be21acb5a149df1f1",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Oct-07-03 05:27 PM PDT",
+      "subject": "Re: Sandbox mode",
+      "body_html": "The \"new\" 1.3 patch takes away the mandatory retirement year of 2050. You can play for as long as you like and keep building up money.",
+      "body_text": "The \"new\" 1.3 patch takes away the mandatory retirement year of 2050. You can play for as long as you like and keep building up money.",
+      "first_seen_capture": "20060516052916",
+      "last_seen_capture": "20070727230338",
+      "seen_in_captures": [
+        "20060516052916",
+        "20060516054044",
+        "20070727230338"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052916id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7da25585ebf1247fff84a133c2ff88ae&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

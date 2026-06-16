@@ -1,0 +1,79 @@
+{
+  "threadID": "a996ff7657b44633afb6b75455452145",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: ??100 STAR RATING??",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516053741",
+  "last_capture": "20060516053741",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053741",
+      "wayback_url": "https://web.archive.org/web/20060516053741id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=a996ff7657b44633afb6b75455452145&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "eb914d30fa107de8e69c0eb3db77f22b",
+      "author": "bjones89",
+      "author_id": "8801716",
+      "date": "Jun-12-03 08:14 AM PDT",
+      "subject": "Re: ??100 STAR RATING??",
+      "body_html": "this means the simgolf association gave it a perfect score",
+      "body_text": "this means the simgolf association gave it a perfect score",
+      "first_seen_capture": "20060516053741",
+      "last_seen_capture": "20060516053741",
+      "seen_in_captures": [
+        "20060516053741"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053741id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=a996ff7657b44633afb6b75455452145&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "3c1d7416785936f8ab0f45b32b7a04fb",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Jun-13-03 05:06 AM PDT",
+      "subject": "Re: ??100 STAR RATING??",
+      "body_html": "Thanks, but I finally figured it out for myself. Just had to blow a little dust off the old brain.",
+      "body_text": "Thanks, but I finally figured it out for myself. Just had to blow a little dust off the old brain.",
+      "first_seen_capture": "20060516053741",
+      "last_seen_capture": "20060516053741",
+      "seen_in_captures": [
+        "20060516053741"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053741id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=a996ff7657b44633afb6b75455452145&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "6f58e3c3a1280d603c9a7aa233479a4d",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "May-24-03 10:40 PM PDT",
+      "subject": "??100 STAR RATING??",
+      "body_html": "My latest course \"Neon Hights\" recieved a 100 star rating. I recieved a skill upgrade for this, and I am at a complete loss for what this rating means. Anyone that can explain this, please let me know.",
+      "body_text": "My latest course \"Neon Hights\" recieved a 100 star rating. I recieved a skill upgrade for this, and I am at a complete loss for what this rating means. Anyone that can explain this, please let me know.",
+      "first_seen_capture": "20060516053741",
+      "last_seen_capture": "20060516053741",
+      "seen_in_captures": [
+        "20060516053741"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053741id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=a996ff7657b44633afb6b75455452145&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "threadID": "2e853673c08ed68abe2d0685982305b9",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "manual",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516052941",
+  "last_capture": "20070727230207",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516052941",
+      "wayback_url": "https://web.archive.org/web/20060516052941id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2e853673c08ed68abe2d0685982305b9&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230207",
+      "wayback_url": "https://web.archive.org/web/20070727230207id_/http://simgolf.ea.com/bbs/messages.php?threadID=2e853673c08ed68abe2d0685982305b9&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "d8e76eeddb8e3cbf9e1ab40dc47bda87",
+      "author": "michellejacobs",
+      "author_id": "10467128",
+      "date": "Oct-23-03 12:25 PM PDT",
+      "subject": "manual",
+      "body_html": "I am trying to learn more of the game and i had misplaced my manual, is there anyway to downloading my manual off the disk.",
+      "body_text": "I am trying to learn more of the game and i had misplaced my manual, is there anyway to downloading my manual off the disk.",
+      "first_seen_capture": "20060516052941",
+      "last_seen_capture": "20070727230207",
+      "seen_in_captures": [
+        "20060516052941",
+        "20070727230207"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052941id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2e853673c08ed68abe2d0685982305b9&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "2d8ee9727f3fc656df0190704fa09fcd",
+      "author": "Dwyn_Geldrin",
+      "author_id": "10470682",
+      "date": "Oct-24-03 07:11 AM PDT",
+      "subject": "Re: manual",
+      "body_html": "if there is a manual on the disk (i cant remember), it will most likely be in adobe format or at least word format.\n\n<P>\nIf so simply load the manual press Ctrl + A then open a word document or other text editor and paste. Save or print and voila ...\n\n<P>\nif that doesnt work then try copying the file itself from cd to your desktop that should definatly work unless there is a block disallowing it.",
+      "body_text": "if there is a manual on the disk (i cant remember), it will most likely be in adobe format or at least word format. If so simply load the manual press Ctrl + A then open a word document or other text editor and paste. Save or print and voila ... if that doesnt work then try copying the file itself from cd to your desktop that should definatly work unless there is a block disallowing it.",
+      "first_seen_capture": "20060516052941",
+      "last_seen_capture": "20070727230207",
+      "seen_in_captures": [
+        "20060516052941",
+        "20070727230207"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052941id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2e853673c08ed68abe2d0685982305b9&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

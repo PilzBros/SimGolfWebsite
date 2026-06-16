@@ -1,0 +1,47 @@
+{
+  "threadID": "8ad85dfaf9a0ffa96ade92c5dc5979b3",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Classic Holes...1.00+in 3 Categories?",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516052850",
+  "last_capture": "20070727230441",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516052850",
+      "wayback_url": "https://web.archive.org/web/20060516052850id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=8ad85dfaf9a0ffa96ade92c5dc5979b3&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230441",
+      "wayback_url": "https://web.archive.org/web/20070727230441id_/http://simgolf.ea.com/bbs/messages.php?threadID=8ad85dfaf9a0ffa96ade92c5dc5979b3&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "6bb8c8d26b78279b80040bba86fc1f0f",
+      "author": "jhighberger",
+      "author_id": "10968294",
+      "date": "Jan-15-04 08:35 PM PDT",
+      "subject": "Classic Holes...1.00+in 3 Categories?",
+      "body_html": "I have two holes with 1.00 or better in img, acc, and length; but have not cleared off the to do list...? Any ideas why not?",
+      "body_text": "I have two holes with 1.00 or better in img, acc, and length; but have not cleared off the to do list...? Any ideas why not?",
+      "first_seen_capture": "20060516052850",
+      "last_seen_capture": "20070727230441",
+      "seen_in_captures": [
+        "20060516052850",
+        "20070727230441"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052850id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=8ad85dfaf9a0ffa96ade92c5dc5979b3&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

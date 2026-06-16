@@ -1,0 +1,47 @@
+{
+  "threadID": "9f1ee2ce992871f0a2ce8a7157642951",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Anyone know how to get around this problem?",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053353",
+  "last_capture": "20070302054507",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053353",
+      "wayback_url": "https://web.archive.org/web/20060516053353id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=9f1ee2ce992871f0a2ce8a7157642951&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070302054507",
+      "wayback_url": "https://web.archive.org/web/20070302054507id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=9f1ee2ce992871f0a2ce8a7157642951&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "ffbddbea2419b399cb6ae42ebe5e4375",
+      "author": "matt_duff",
+      "author_id": "11386545",
+      "date": "Mar-19-04 04:06 PM PDT",
+      "subject": "Anyone know how to get around this problem?",
+      "body_html": "Whenever I try to host a tournament with a grandprize of more than $500,000 a thing comes up that says \"Error in Golf.exe, Golf will now close\"...and the program closes...because of this I cannot host any tournaments because all the ones offered are $500,000 plus.  I tried downloading the patches, they didn't help it.  Anyone had this problem and know how to fix it?",
+      "body_text": "Whenever I try to host a tournament with a grandprize of more than $500,000 a thing comes up that says \"Error in Golf.exe, Golf will now close\"...and the program closes...because of this I cannot host any tournaments because all the ones offered are $500,000 plus. I tried downloading the patches, they didn't help it. Anyone had this problem and know how to fix it?",
+      "first_seen_capture": "20060516053353",
+      "last_seen_capture": "20070302054507",
+      "seen_in_captures": [
+        "20060516053353",
+        "20070302054507"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053353id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=9f1ee2ce992871f0a2ce8a7157642951&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ]
+}

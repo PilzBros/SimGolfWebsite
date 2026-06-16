@@ -1,0 +1,67 @@
+{
+  "threadID": "ec864481956f2de6eed857ba6f75712c",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Lost the code",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516052742",
+  "last_capture": "20070727230427",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516052742",
+      "wayback_url": "https://web.archive.org/web/20060516052742id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=ec864481956f2de6eed857ba6f75712c&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230427",
+      "wayback_url": "https://web.archive.org/web/20070727230427id_/http://simgolf.ea.com/bbs/messages.php?threadID=ec864481956f2de6eed857ba6f75712c&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1c96621adee24eafb6e92faa0458b55c",
+      "author": "cloud_strife1972",
+      "author_id": "10110945",
+      "date": "Dec-15-03 03:34 PM PDT",
+      "subject": "Lost the code",
+      "body_html": "I lost  the code to install  sim golf you know the code it ask for when you installl sim golf \n\n<P>\nwhat do i do ?",
+      "body_text": "I lost the code to install sim golf you know the code it ask for when you installl sim golf what do i do ?",
+      "first_seen_capture": "20060516052742",
+      "last_seen_capture": "20070727230427",
+      "seen_in_captures": [
+        "20060516052742",
+        "20070727230427"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052742id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=ec864481956f2de6eed857ba6f75712c&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "325ae735f0e0ec7247b6c498708b4119",
+      "author": "Ripleyone",
+      "author_id": "9219658",
+      "date": "Dec-16-03 01:02 AM PDT",
+      "subject": "Re: Lost the code",
+      "body_html": "If you mean the code on the back of the disk case, the only thing you can do is find the case Simgolf came with. If it's lost, you have to buy the game again. Not to bad since it only costs about ten bucks.",
+      "body_text": "If you mean the code on the back of the disk case, the only thing you can do is find the case Simgolf came with. If it's lost, you have to buy the game again. Not to bad since it only costs about ten bucks.",
+      "first_seen_capture": "20060516052742",
+      "last_seen_capture": "20070727230427",
+      "seen_in_captures": [
+        "20060516052742",
+        "20070727230427"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052742id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=ec864481956f2de6eed857ba6f75712c&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

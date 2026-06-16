@@ -1,0 +1,134 @@
+{
+  "threadID": "1be623a43ff0645b9a8fc6290a03d4c5",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: question:",
+  "post_count": 4,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 5,
+  "first_capture": "20060516053514",
+  "last_capture": "20070727225519",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053514",
+      "wayback_url": "https://web.archive.org/web/20060516053514id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070228202215",
+      "wayback_url": "https://web.archive.org/web/20070228202215id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070322131326",
+      "wayback_url": "https://web.archive.org/web/20070322131326id_/http://simgolf.ea.com:80/bbs/messages.php?&openItemID=item.63&threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070323215215",
+      "wayback_url": "https://web.archive.org/web/20070323215215id_/http://simgolf.ea.com:80/bbs/messages.php?&openItemID=item.63&threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727225519",
+      "wayback_url": "https://web.archive.org/web/20070727225519id_/http://simgolf.ea.com/bbs/messages.php?threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "e1e96278572e06782123307622f3dd74",
+      "author": "Gregez1986",
+      "author_id": "6467997",
+      "date": "Feb-01-04 07:53 PM PDT",
+      "subject": "Re: question:",
+      "body_html": "Silver Circles - The number of silver members you have\n\n<P>\nLove Hearts - The number of finished stories on your course\n\n<P>\nTrophies - The number of tournaments wanting to be hosted by your course (I'm not too sure about this one as I finished a tournament and my number of trophies went from 3 to 6)\n\n<P>\nFor Sale Sign - How many people want to build a house",
+      "body_text": "Silver Circles - The number of silver members you have Love Hearts - The number of finished stories on your course Trophies - The number of tournaments wanting to be hosted by your course (I'm not too sure about this one as I finished a tournament and my number of trophies went from 3 to 6) For Sale Sign - How many people want to build a house",
+      "first_seen_capture": "20060516053514",
+      "last_seen_capture": "20070727225519",
+      "seen_in_captures": [
+        "20060516053514",
+        "20070228202215",
+        "20070322131326",
+        "20070323215215",
+        "20070727225519"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053514id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "id": "613d51768bddfd3d55aa314b60232a9b",
+      "author": "selbstlosigkeit",
+      "author_id": "10941076",
+      "date": "Jan-03-04 07:20 PM PDT",
+      "subject": "question:",
+      "body_html": "i've been playing SimGolf for a couple of days now, and i've come across a question. can anyone tell me what all that stuff means up in the top-left corner during the game? i have no idea what it all means.",
+      "body_text": "i've been playing SimGolf for a couple of days now, and i've come across a question. can anyone tell me what all that stuff means up in the top-left corner during the game? i have no idea what it all means.",
+      "first_seen_capture": "20060516053514",
+      "last_seen_capture": "20070727225519",
+      "seen_in_captures": [
+        "20060516053514",
+        "20070228202215",
+        "20070322131326",
+        "20070323215215",
+        "20070727225519"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053514id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "id": "2f4526865c6ac6e59ff711c74e2a499a",
+      "author": "calmhere",
+      "author_id": "167499",
+      "date": "Mar-23-04 09:22 PM PDT",
+      "subject": "Re: question:",
+      "body_html": "As far as I can tell (just guessing from playing) the circles are regular members, the hearts are \"happy endings\", and the flags are silver members for your course.  Anyone disagree with this assumption?",
+      "body_text": "As far as I can tell (just guessing from playing) the circles are regular members, the hearts are \"happy endings\", and the flags are silver members for your course. Anyone disagree with this assumption?",
+      "first_seen_capture": "20060516053514",
+      "last_seen_capture": "20070727225519",
+      "seen_in_captures": [
+        "20060516053514",
+        "20070228202215",
+        "20070322131326",
+        "20070323215215",
+        "20070727225519"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053514id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "id": "f77f4739b598905d3aa547df2c5aa550",
+      "author": "thetaynors",
+      "author_id": "11399989",
+      "date": "Mar-26-04 12:04 AM PDT",
+      "subject": "Re: question:",
+      "body_html": "I looked at my manual and it says that the white balls- TOP RATED HOLES: QUANTITY HOLES ON YOUR COURSE RATED BY THE SIMS GOLF ASSOCIATION. stars- CELEBRITY HOMES: QUANTITY OF BUILDING LOTS ON YOUR COURSE INHABITED BY CELEBRITIES. trophy's- TOURNAMENTS: INDICATES THE AMOUNT OF TOURNAMENTS THAT HAVE BEEN HOSTED BY YOUR GOLF COURSE. hearts- SIM-STORIES: QUANTITY OF HAPPY ENDINGS TO SIM-STORIES THAT HAVE OCCURRED ON YOUR COURSE. This is just what the manual says that is on your copy of Sid Meier's Sim Golf e-mail me at <A HREF=\"mailto:thetaynors@earthlink.net\">thetaynors@earthlink.net</A> if you need help to find it.",
+      "body_text": "I looked at my manual and it says that the white balls- TOP RATED HOLES: QUANTITY HOLES ON YOUR COURSE RATED BY THE SIMS GOLF ASSOCIATION. stars- CELEBRITY HOMES: QUANTITY OF BUILDING LOTS ON YOUR COURSE INHABITED BY CELEBRITIES. trophy's- TOURNAMENTS: INDICATES THE AMOUNT OF TOURNAMENTS THAT HAVE BEEN HOSTED BY YOUR GOLF COURSE. hearts- SIM-STORIES: QUANTITY OF HAPPY ENDINGS TO SIM-STORIES THAT HAVE OCCURRED ON YOUR COURSE. This is just what the manual says that is on your copy of Sid Meier's Sim Golf e-mail me at thetaynors@earthlink.net if you need help to find it.",
+      "first_seen_capture": "20060516053514",
+      "last_seen_capture": "20070727225519",
+      "seen_in_captures": [
+        "20060516053514",
+        "20070228202215",
+        "20070322131326",
+        "20070323215215",
+        "20070727225519"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053514id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ]
+}

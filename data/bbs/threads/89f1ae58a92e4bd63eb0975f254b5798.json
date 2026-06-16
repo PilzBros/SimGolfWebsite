@@ -1,0 +1,79 @@
+{
+  "threadID": "89f1ae58a92e4bd63eb0975f254b5798",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "no manual",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054229",
+  "last_capture": "20060516054229",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054229",
+      "wayback_url": "https://web.archive.org/web/20060516054229id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=89f1ae58a92e4bd63eb0975f254b5798&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "88509ebb311dd402b64271811450cac9",
+      "author": "s_kiely3",
+      "author_id": "10123833",
+      "date": "Aug-16-03 04:40 PM PDT",
+      "subject": "no manual",
+      "body_html": "how do i get to the improvements panel?  my game didn't come w/a manual.",
+      "body_text": "how do i get to the improvements panel? my game didn't come w/a manual.",
+      "first_seen_capture": "20060516054229",
+      "last_seen_capture": "20060516054229",
+      "seen_in_captures": [
+        "20060516054229"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054229id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=89f1ae58a92e4bd63eb0975f254b5798&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "6028e76cc2b76dba1d49929f3dad6991",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Aug-21-03 04:19 PM PDT",
+      "subject": "Re: no manual",
+      "body_html": "In your course build menu, click on the shovel at the far left. Your manual should be in a pdf file on the disk. The box will tell you how to find it.",
+      "body_text": "In your course build menu, click on the shovel at the far left. Your manual should be in a pdf file on the disk. The box will tell you how to find it.",
+      "first_seen_capture": "20060516054229",
+      "last_seen_capture": "20060516054229",
+      "seen_in_captures": [
+        "20060516054229"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054229id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=89f1ae58a92e4bd63eb0975f254b5798&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "9ce3e1f5c797be5eeacfc3ab69e1c732",
+      "author": "s_kiely3",
+      "author_id": "10123833",
+      "date": "Aug-23-03 06:51 PM PDT",
+      "subject": "Re: no manual",
+      "body_html": "Thanx for the help.",
+      "body_text": "Thanx for the help.",
+      "first_seen_capture": "20060516054229",
+      "last_seen_capture": "20060516054229",
+      "seen_in_captures": [
+        "20060516054229"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054229id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=89f1ae58a92e4bd63eb0975f254b5798&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

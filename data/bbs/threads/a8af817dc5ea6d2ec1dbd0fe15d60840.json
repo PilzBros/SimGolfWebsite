@@ -1,0 +1,60 @@
+{
+  "threadID": "a8af817dc5ea6d2ec1dbd0fe15d60840",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Pine Valley Golf Club",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054757",
+  "last_capture": "20060516054757",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054757",
+      "wayback_url": "https://web.archive.org/web/20060516054757id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=a8af817dc5ea6d2ec1dbd0fe15d60840&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "c745d0f368b1d8738ba642bff83686a4",
+      "author": "sandman9999",
+      "author_id": "9993113",
+      "date": "Aug-31-03 01:39 PM PDT",
+      "subject": "Pine Valley Golf Club",
+      "body_html": "I am just finishing a reproduction of Pine Valley Golf Club.  I am going to upload it to share with you all.  Hope you enjoy it.  I feel that it is pretty accurate to the real design.  Though I have never played there before, I have walked the course numerous times.  I used the official scorecard and layout map as my guide in designing this course.  Hope all of you find enjotment in playing it.<BR>\nGood Luck,<BR>\nSandman",
+      "body_text": "I am just finishing a reproduction of Pine Valley Golf Club. I am going to upload it to share with you all. Hope you enjoy it. I feel that it is pretty accurate to the real design. Though I have never played there before, I have walked the course numerous times. I used the official scorecard and layout map as my guide in designing this course. Hope all of you find enjotment in playing it. Good Luck, Sandman",
+      "first_seen_capture": "20060516054757",
+      "last_seen_capture": "20060516054757",
+      "seen_in_captures": [
+        "20060516054757"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054757id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=a8af817dc5ea6d2ec1dbd0fe15d60840&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "ebc616bbe0f46ee7e126e1ab9adf8ffc",
+      "author": "simgolfer123",
+      "author_id": "10225058",
+      "date": "Oct-12-03 07:37 PM PDT",
+      "subject": "Re: Pine Valley Golf Club",
+      "body_html": "Great course, thanks for taking the time to make it",
+      "body_text": "Great course, thanks for taking the time to make it",
+      "first_seen_capture": "20060516054757",
+      "last_seen_capture": "20060516054757",
+      "seen_in_captures": [
+        "20060516054757"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054757id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=a8af817dc5ea6d2ec1dbd0fe15d60840&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ]
+}

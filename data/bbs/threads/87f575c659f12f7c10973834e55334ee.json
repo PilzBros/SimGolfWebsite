@@ -1,0 +1,79 @@
+{
+  "threadID": "87f575c659f12f7c10973834e55334ee",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "\"Grand Slam Course\"",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054153",
+  "last_capture": "20060516054153",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054153",
+      "wayback_url": "https://web.archive.org/web/20060516054153id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=87f575c659f12f7c10973834e55334ee&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "7c811c231a1907c15b2b271d5aca311e",
+      "author": "goozerreese",
+      "author_id": "10208063",
+      "date": "Sep-03-03 10:13 AM PDT",
+      "subject": "\"Grand Slam Course\"",
+      "body_html": "How in the heck do I get my 18 hole course to become a \"Grand Slam\" Course?  My first nine holes was \"Grand Slam\".  It is the next step in my professional accomplishments.  Are there any criteria or requirements, or do I just have to wait around?  Any help, hints, or tips would be highly appreciated.",
+      "body_text": "How in the heck do I get my 18 hole course to become a \"Grand Slam\" Course? My first nine holes was \"Grand Slam\". It is the next step in my professional accomplishments. Are there any criteria or requirements, or do I just have to wait around? Any help, hints, or tips would be highly appreciated.",
+      "first_seen_capture": "20060516054153",
+      "last_seen_capture": "20060516054153",
+      "seen_in_captures": [
+        "20060516054153"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054153id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=87f575c659f12f7c10973834e55334ee&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "2eb5a76167cfe1a65e7efd8409c75bc9",
+      "author": "Huneybuffett",
+      "author_id": "298994",
+      "date": "Sep-06-03 10:45 AM PDT",
+      "subject": "Re: \"Grand Slam Course\"",
+      "body_html": "All I've figured out so far.....is that for a grand slam course your SGA evaluation score has to be over 90   My problem usually is not having the course long enuff   SGA says ideal is 7200 and I can't get mine that big.  However that seems to be what makes a grand slam course",
+      "body_text": "All I've figured out so far.....is that for a grand slam course your SGA evaluation score has to be over 90 My problem usually is not having the course long enuff SGA says ideal is 7200 and I can't get mine that big. However that seems to be what makes a grand slam course",
+      "first_seen_capture": "20060516054153",
+      "last_seen_capture": "20060516054153",
+      "seen_in_captures": [
+        "20060516054153"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054153id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=87f575c659f12f7c10973834e55334ee&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "5bdb6fa9c3d8cffc61678bf053b5306c",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Sep-13-03 08:19 AM PDT",
+      "subject": "Re: \"Grand Slam Course\"",
+      "body_html": "Grand Slam Is a SGA rating of 90/100.",
+      "body_text": "Grand Slam Is a SGA rating of 90/100.",
+      "first_seen_capture": "20060516054153",
+      "last_seen_capture": "20060516054153",
+      "seen_in_captures": [
+        "20060516054153"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054153id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=87f575c659f12f7c10973834e55334ee&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

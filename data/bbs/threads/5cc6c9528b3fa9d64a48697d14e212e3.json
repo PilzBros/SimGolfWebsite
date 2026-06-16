@@ -1,0 +1,41 @@
+{
+  "threadID": "5cc6c9528b3fa9d64a48697d14e212e3",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "trick t o winning t ournaments....",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516053728",
+  "last_capture": "20060516053728",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053728",
+      "wayback_url": "https://web.archive.org/web/20060516053728id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=5cc6c9528b3fa9d64a48697d14e212e3&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "83592b7a1ebc40ea981edb9b9a3adbaa",
+      "author": "stineEX",
+      "author_id": "8245280",
+      "date": "Feb-21-04 01:19 PM PDT",
+      "subject": "trick t o winning t ournaments....",
+      "body_html": "well for one you got play against other pros everytime there is a challenge.the better you know your courses you will know  were to  play the ball in a tourney.",
+      "body_text": "well for one you got play against other pros everytime there is a challenge.the better you know your courses you will know were to play the ball in a tourney.",
+      "first_seen_capture": "20060516053728",
+      "last_seen_capture": "20060516053728",
+      "seen_in_captures": [
+        "20060516053728"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053728id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=5cc6c9528b3fa9d64a48697d14e212e3&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

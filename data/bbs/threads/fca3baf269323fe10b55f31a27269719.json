@@ -1,0 +1,60 @@
+{
+  "threadID": "fca3baf269323fe10b55f31a27269719",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "100+% Skills...",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054753",
+  "last_capture": "20060516054753",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054753",
+      "wayback_url": "https://web.archive.org/web/20060516054753id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fca3baf269323fe10b55f31a27269719&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "5aba0fdfe99e1db6e8bde372fefb226c",
+      "author": "jAGGY23",
+      "author_id": "9919168",
+      "date": "Jul-19-03 05:39 PM PDT",
+      "subject": "100+% Skills...",
+      "body_html": "Is there any way to obtain greater than 100% skills like the AI pro golfers?  I'm sure that this isn't possible through the game, I'm thinking by editing game files.",
+      "body_text": "Is there any way to obtain greater than 100% skills like the AI pro golfers? I'm sure that this isn't possible through the game, I'm thinking by editing game files.",
+      "first_seen_capture": "20060516054753",
+      "last_seen_capture": "20060516054753",
+      "seen_in_captures": [
+        "20060516054753"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054753id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fca3baf269323fe10b55f31a27269719&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "e39a2d8de7446c953e4fdc9ecc51f85a",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Jul-19-03 07:21 PM PDT",
+      "subject": "Re: 100+% Skills...",
+      "body_html": "You can download a hacked golfer. Try the Lone Jedi at <A HREF=\"http://www.simgolfer.co.uk\" TARGET=\"_blank\">http://www.simgolfer.co.uk</A>.",
+      "body_text": "You can download a hacked golfer. Try the Lone Jedi at http://www.simgolfer.co.uk .",
+      "first_seen_capture": "20060516054753",
+      "last_seen_capture": "20060516054753",
+      "seen_in_captures": [
+        "20060516054753"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054753id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fca3baf269323fe10b55f31a27269719&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ]
+}

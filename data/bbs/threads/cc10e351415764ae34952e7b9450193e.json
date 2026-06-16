@@ -1,0 +1,60 @@
+{
+  "threadID": "cc10e351415764ae34952e7b9450193e",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: how to get classic holes!!!",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516053552",
+  "last_capture": "20060516053552",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053552",
+      "wayback_url": "https://web.archive.org/web/20060516053552id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=cc10e351415764ae34952e7b9450193e&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "00310853f5c6af927433edca780d7eef",
+      "author": "pookiepikey",
+      "author_id": "9161164",
+      "date": "Aug-21-03 12:53 PM PDT",
+      "subject": "Re: how to get classic holes!!!",
+      "body_html": "Use the shot analysis tool available on the terrain height menu. This tells you where the golfers hit their balls and gives you a better idea where to place hazards. The idea is to punish bad shots(those that lack length, those unable to shape shots and are not accurate) and reward players who hit good shots to the best of their ability. Checkout this link:\n\n<P>\n<A HREF=\"http://www.surplusmachinery.com/simgolf/course_design.htm\" TARGET=\"_blank\">http://www.surplusmachinery.com/simgolf/course_design.htm</A>\n\n<P>\nYou might also want to download my couse Pikey's Palace available at the exchange. This contains 4 classic holes and you might be able to get a better feel for them.\n\n<P>\nPaul",
+      "body_text": "Use the shot analysis tool available on the terrain height menu. This tells you where the golfers hit their balls and gives you a better idea where to place hazards. The idea is to punish bad shots(those that lack length, those unable to shape shots and are not accurate) and reward players who hit good shots to the best of their ability. Checkout this link: http://www.surplusmachinery.com/simgolf/course_design.htm You might also want to download my couse Pikey's Palace available at the exchange. This contains 4 classic holes and you might be able to get a better feel for them. Paul",
+      "first_seen_capture": "20060516053552",
+      "last_seen_capture": "20060516053552",
+      "seen_in_captures": [
+        "20060516053552"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053552id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=cc10e351415764ae34952e7b9450193e&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "0b073096a8e2a97c3ac9244794f64b8f",
+      "author": "bjones89",
+      "author_id": "8801716",
+      "date": "Jun-09-03 08:13 AM PDT",
+      "subject": "how to get classic holes!!!",
+      "body_html": "I know you need to get at least 1.00 on everything, but how?????",
+      "body_text": "I know you need to get at least 1.00 on everything, but how?????",
+      "first_seen_capture": "20060516053552",
+      "last_seen_capture": "20060516053552",
+      "seen_in_captures": [
+        "20060516053552"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053552id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=cc10e351415764ae34952e7b9450193e&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

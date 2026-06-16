@@ -1,0 +1,60 @@
+{
+  "threadID": "d6c52c32db667a8de4f6bf6703c199c7",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Shot Analysis",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516055414",
+  "last_capture": "20060516055414",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055414",
+      "wayback_url": "https://web.archive.org/web/20060516055414id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d6c52c32db667a8de4f6bf6703c199c7&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "2ff4190179a7f8ba44db545a26db8a5a",
+      "author": "tallchap",
+      "author_id": "7270078",
+      "date": "Aug-15-02 08:50 PM PDT",
+      "subject": "Shot Analysis",
+      "body_html": "OK, so the lines on the course make some sense, but anyone got any idea how the numbers are calculated and what they represent in the little pop-up when you do a shot analysis from a particular tee.\n\n<P>\nI'm trying to use it on a mature course to assist me in improving my \"length\" values for classic holes.\n\n<P>\n(Tall golfers are better golfers!)",
+      "body_text": "OK, so the lines on the course make some sense, but anyone got any idea how the numbers are calculated and what they represent in the little pop-up when you do a shot analysis from a particular tee. I'm trying to use it on a mature course to assist me in improving my \"length\" values for classic holes. (Tall golfers are better golfers!)",
+      "first_seen_capture": "20060516055414",
+      "last_seen_capture": "20060516055414",
+      "seen_in_captures": [
+        "20060516055414"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055414id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d6c52c32db667a8de4f6bf6703c199c7&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "id": "62d9be14c67a20f5dfb7ced2ff651ec9",
+      "author": "PhilRidley",
+      "author_id": "1041214",
+      "date": "Aug-16-02 02:50 AM PDT",
+      "subject": "Re: Shot Analysis",
+      "body_html": "As far as I understand it the tool works out 3 likely shots for each type of golfer.  It then works out an average of how far they have hit the ball from the spot you are analyzing.  The numbers are then the difference in yardage from the all skills golfers distance.\n\n<P>\nLets say your all skills golfers averaged 200 yards, no accuracy golfers averaged 190 yards, no imagination golfers averaged 175 yards and no length golfers averaged 150 yards.  It would then show something like:\n\n<P>\nNo accuracy   -10y<BR>\nNo imagination -25y<BR>\nNo length -50y\n\n<P>\nIf you're trying to add \"length\" to your hole then it's not so much the distance but the number of shots.  I've seen even quite short holes get a good rating for length.  For a par 4 hole you need your all skills golfers to be getting on the green in 2 shots with a putt for birdie.  You need to make sure your non-length golfers can't get on the green in less than 3 or 4 shots.  I built a par 5 once where the all skills golfers almost always got a birdie but the non-length golfers couldn't get less than a bogie.  With enough hazards and tight fairways to penalise the non-imagination and non-accuracy golfers it quickly became a classic.",
+      "body_text": "As far as I understand it the tool works out 3 likely shots for each type of golfer. It then works out an average of how far they have hit the ball from the spot you are analyzing. The numbers are then the difference in yardage from the all skills golfers distance. Lets say your all skills golfers averaged 200 yards, no accuracy golfers averaged 190 yards, no imagination golfers averaged 175 yards and no length golfers averaged 150 yards. It would then show something like: No accuracy -10y No imagination -25y No length -50y If you're trying to add \"length\" to your hole then it's not so much the distance but the number of shots. I've seen even quite short holes get a good rating for length. For a par 4 hole you need your all skills golfers to be getting on the green in 2 shots with a putt for birdie. You need to make sure your non-length golfers can't get on the green in less than 3 or 4 shots. I built a par 5 once where the all skills golfers almost always got a birdie but the non-length golfers couldn't get less than a bogie. With enough hazards and tight fairways to penalise the non-imagination and non-accuracy golfers it quickly became a classic.",
+      "first_seen_capture": "20060516055414",
+      "last_seen_capture": "20060516055414",
+      "seen_in_captures": [
+        "20060516055414"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055414id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d6c52c32db667a8de4f6bf6703c199c7&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ]
+}

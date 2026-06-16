@@ -1,0 +1,41 @@
+{
+  "threadID": "47f82361b54a8bc3daa3b0d2b9e99a69",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "U.S Open styles Course",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516055342",
+  "last_capture": "20060516055342",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055342",
+      "wayback_url": "https://web.archive.org/web/20060516055342id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=47f82361b54a8bc3daa3b0d2b9e99a69&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "e63a29779e76849a291725b73d7bb3d8",
+      "author": "Ash_Trey",
+      "author_id": "8136519",
+      "date": "Dec-11-02 12:11 AM PDT",
+      "subject": "U.S Open styles Course",
+      "body_html": "Is anybody in the process of designing previously played US Open courses such as Shinecock, Pinehurst and Oakland hills that can be posted on the exchange",
+      "body_text": "Is anybody in the process of designing previously played US Open courses such as Shinecock, Pinehurst and Oakland hills that can be posted on the exchange",
+      "first_seen_capture": "20060516055342",
+      "last_seen_capture": "20060516055342",
+      "seen_in_captures": [
+        "20060516055342"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055342id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=47f82361b54a8bc3daa3b0d2b9e99a69&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ]
+}

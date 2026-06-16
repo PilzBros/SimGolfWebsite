@@ -1,0 +1,67 @@
+{
+  "threadID": "9b71cc59bed5afcd78da0b4ba22fd3c7",
+  "directoryID": "65",
+  "category": "Story Room",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Tips and format... (continued)",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053329",
+  "last_capture": "20070727230009",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053329",
+      "wayback_url": "https://web.archive.org/web/20060516053329id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=9b71cc59bed5afcd78da0b4ba22fd3c7&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230009",
+      "wayback_url": "https://web.archive.org/web/20070727230009id_/http://simgolf.ea.com/bbs/messages.php?threadID=9b71cc59bed5afcd78da0b4ba22fd3c7&directoryID=65&startRow=1&openItemID=item.65"
+    }
+  ],
+  "posts": [
+    {
+      "id": "7e8ac9507e54886a82a850b7a00734ec",
+      "author": "MaxisSid",
+      "author_id": "4479753",
+      "date": "Feb-15-02 04:25 PM PDT",
+      "subject": "Tips and format... (continued)",
+      "body_html": "<BR>\n(The Goldfish Story, continued...)\n\n<P>\nThat's way too much PARTNER, twice a day is plenty!<BR>\n PARTNER, you just saved my goldfish's life!<BR>\n I shouldn't feed him nine times a day?<BR>\n You're crazy, he LOVES food.\n\n<P>\nAs you can see it is a simple, easy to create text file in a story format.  Using a basic<BR>\ntext editor like WordPad is better than something complicated like Word.<BR>\nThe first line is the story title. The second line may optionally contain the authors name.<BR>\nA line which begins at the far left indicates a new chapter. So the first line of chapter one is...<BR>\n \"What's the matter, PARTNER? You look sad.\"<BR>\nAs you've probably figured out, the computer replaces the word PARTNER with the actual name of the player in the game.  The first possible response is always the positive one, in this case...<BR>\n\" My goldfish is sick, he's not gonna make it.\"<BR>\nNote that since this is part of the same chapter, the first space in the line is blank,<BR>\na line which begins at the first column indicates a new chapter.<BR>\nFollowing the positive response you can include up to three negative responses,<BR>\nin this case we have a single one: \" I'd rather not talk about it.\"<BR>\nRemember that if the player responds negatively we don't go on to the next chapter,<BR>\nbut return to this chapter again a bit later in the game.\n\n<P>\nHere is another story called 'Male Bonding'.\n\n<P>\n The Guy Show<BR>\n by Bing Gordon\n\n<P>\nIt's great to be a guy, isn't it?<BR>\n We're male bonding now, PARTNER.<BR>\n But they make us hit from the longer tees.<BR>\n Unless you have scrawny biceps like mine.\n\n<P>\nA guy can wear flannel undershirts, wool kilts, and boxer shorts.<BR>\n We get to scratch ourselves in public, PARTNER.<BR>\n Is that your idea of being a scratch golfer?<BR>\n I'm trying to scratch out a par here, PARTNER.<BR>\n <BR>\nA guy can drink beer and watch all the sports he wants. <BR>\n We get to burp and pass gas, too!<BR>\n I need to find a facility!<BR>\n I thought that was the marshlands I smelled.<BR>\n No wonder you can't find the fairway.\n\n<P>\nThe beauty of male bonding brings tears to a guy's eyes, PARTNER.<BR>\n Oh, PARTNER, I'm wearing ladies underwear, too! <BR>\n That last shot brings tears to my eyes.<BR>\n What about mail bombs?<BR>\n <BR>\nNotice how the first chapter draws you into the story by making you wonder, 'What's going on here?'<BR>\nWith a variety of negative responses, this story will unfold in a different way each time.<BR>\nThe second and third chapters help to move the story along.<BR>\nIt is important that the final fourth chapter clearly signal the end of the story.<BR>\nIt also helps if it is funny, heartwarming, surprising, or resolves the mystery.<BR>\nAs you can see, writing stories can be a lot of fun. You can create them<BR>\nusing your favorite text editor or word processor. \n\n<P>\nThe easiest way to name your story files is with eight x's followed by the title.  For example, if you have a <BR>\nstory called \"Trouble with Gophers\" you would create a file named    xxxxxxxxTrouble with Gophers.txt<BR>\nThe first eight characters of the file name allow you to fine tune which golfers can participate in story,<BR>\nbut for now use x's so anyone can use the story.  Place your stories in the Themes/Standard  folder<BR>\nand they will appear the next time you play the game!\n\n<P>\nHave Fun!<BR>\n- Sid<BR>",
+      "body_text": "(The Goldfish Story, continued...) That's way too much PARTNER, twice a day is plenty! PARTNER, you just saved my goldfish's life! I shouldn't feed him nine times a day? You're crazy, he LOVES food. As you can see it is a simple, easy to create text file in a story format. Using a basic text editor like WordPad is better than something complicated like Word. The first line is the story title. The second line may optionally contain the authors name. A line which begins at the far left indicates a new chapter. So the first line of chapter one is... \"What's the matter, PARTNER? You look sad.\" As you've probably figured out, the computer replaces the word PARTNER with the actual name of the player in the game. The first possible response is always the positive one, in this case... \" My goldfish is sick, he's not gonna make it.\" Note that since this is part of the same chapter, the first space in the line is blank, a line which begins at the first column indicates a new chapter. Following the positive response you can include up to three negative responses, in this case we have a single one: \" I'd rather not talk about it.\" Remember that if the player responds negatively we don't go on to the next chapter, but return to this chapter again a bit later in the game. Here is another story called 'Male Bonding'. The Guy Show by Bing Gordon It's great to be a guy, isn't it? We're male bonding now, PARTNER. But they make us hit from the longer tees. Unless you have scrawny biceps like mine. A guy can wear flannel undershirts, wool kilts, and boxer shorts. We get to scratch ourselves in public, PARTNER. Is that your idea of being a scratch golfer? I'm trying to scratch out a par here, PARTNER. A guy can drink beer and watch all the sports he wants. We get to burp and pass gas, too! I need to find a facility! I thought that was the marshlands I smelled. No wonder you can't find the fairway. The beauty of male bonding brings tears to a guy's eyes, PARTNER. Oh, PARTNER, I'm wearing ladies underwear, too! That last shot brings tears to my eyes. What about mail bombs? Notice how the first chapter draws you into the story by making you wonder, 'What's going on here?' With a variety of negative responses, this story will unfold in a different way each time. The second and third chapters help to move the story along. It is important that the final fourth chapter clearly signal the end of the story. It also helps if it is funny, heartwarming, surprising, or resolves the mystery. As you can see, writing stories can be a lot of fun. You can create them using your favorite text editor or word processor. The easiest way to name your story files is with eight x's followed by the title. For example, if you have a story called \"Trouble with Gophers\" you would create a file named xxxxxxxxTrouble with Gophers.txt The first eight characters of the file name allow you to fine tune which golfers can participate in story, but for now use x's so anyone can use the story. Place your stories in the Themes/Standard folder and they will appear the next time you play the game! Have Fun! - Sid",
+      "first_seen_capture": "20060516053329",
+      "last_seen_capture": "20070727230009",
+      "seen_in_captures": [
+        "20060516053329",
+        "20070727230009"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053329id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=9b71cc59bed5afcd78da0b4ba22fd3c7&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "id": "37a9a78c7a8911b22cba6860505620ae",
+      "author": "MortenMolf",
+      "author_id": "7194564",
+      "date": "Jul-29-02 12:49 PM PDT",
+      "subject": "Ahh, I think I'm beginning to get it!",
+      "body_html": "I've been wondering why the files sometimes had two responses, and sometimes three. There's one bingo, and the others are dead ends, right? I thought that maybe, when there was a middle one, it would be neutral, but any response but the first one is going to end the conversation. Do I get it? (And thanks, Sid, you've provided me with no end of pleasurable hours.)",
+      "body_text": "I've been wondering why the files sometimes had two responses, and sometimes three. There's one bingo, and the others are dead ends, right? I thought that maybe, when there was a middle one, it would be neutral, but any response but the first one is going to end the conversation. Do I get it? (And thanks, Sid, you've provided me with no end of pleasurable hours.)",
+      "first_seen_capture": "20060516053329",
+      "last_seen_capture": "20070727230009",
+      "seen_in_captures": [
+        "20060516053329",
+        "20070727230009"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053329id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=9b71cc59bed5afcd78da0b4ba22fd3c7&directoryID=65&startRow=1&openItemID=item.65"
+    }
+  ]
+}

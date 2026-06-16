@@ -1,0 +1,79 @@
+{
+  "threadID": "7c77db682e5836eb9ae1cd76b007a225",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: simple question",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054915",
+  "last_capture": "20060516054915",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054915",
+      "wayback_url": "https://web.archive.org/web/20060516054915id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7c77db682e5836eb9ae1cd76b007a225&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "491e4af7fa10bb8969b42525dc8225e9",
+      "author": "CrazyJersey",
+      "author_id": "10198240",
+      "date": "Aug-30-03 01:58 PM PDT",
+      "subject": "Re: simple question",
+      "body_html": "Go to build cource. Go to the section that has path building. On the bottom of that screen, click the Wash D.C. Monument icon, and there it is.",
+      "body_text": "Go to build cource. Go to the section that has path building. On the bottom of that screen, click the Wash D.C. Monument icon, and there it is.",
+      "first_seen_capture": "20060516054915",
+      "last_seen_capture": "20060516054915",
+      "seen_in_captures": [
+        "20060516054915"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054915id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7c77db682e5836eb9ae1cd76b007a225&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "1d0b5d5d65cd1bc6a5c2357a0e7fde09",
+      "author": "terminator92288",
+      "author_id": "7265890",
+      "date": "Jul-16-03 01:22 PM PDT",
+      "subject": "simple question",
+      "body_html": "when ivana donates a landmark where do i get them? is there somewhere i go so i can place them or are they just randomly placed on the course?<BR>\nthanx",
+      "body_text": "when ivana donates a landmark where do i get them? is there somewhere i go so i can place them or are they just randomly placed on the course? thanx",
+      "first_seen_capture": "20060516054915",
+      "last_seen_capture": "20060516054915",
+      "seen_in_captures": [
+        "20060516054915"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054915id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7c77db682e5836eb9ae1cd76b007a225&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "bf00fec9f89639197c6081dd02715abd",
+      "author": "Mildolrgag",
+      "author_id": "9774710",
+      "date": "Jul-17-03 08:49 AM PDT",
+      "subject": "Re: simple question",
+      "body_html": "they are in your course improvements toolbar under the landmarks. it's the same toolbar you find scenic trees and flower beds and benches in except it's the one with the landmark symbol.",
+      "body_text": "they are in your course improvements toolbar under the landmarks. it's the same toolbar you find scenic trees and flower beds and benches in except it's the one with the landmark symbol.",
+      "first_seen_capture": "20060516054915",
+      "last_seen_capture": "20060516054915",
+      "seen_in_captures": [
+        "20060516054915"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054915id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7c77db682e5836eb9ae1cd76b007a225&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ]
+}

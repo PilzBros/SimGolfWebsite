@@ -1,0 +1,60 @@
+{
+  "threadID": "a178a7101ace6d533599c87d06af5eb6",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "how do i use the downloaded golfers",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20070727230411",
+  "last_capture": "20070727230411",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230411",
+      "wayback_url": "https://web.archive.org/web/20070727230411id_/http://simgolf.ea.com/bbs/messages.php?threadID=a178a7101ace6d533599c87d06af5eb6&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "5b23871368aa021bdb3ef29e3352d055",
+      "author": "SimGolfer2008",
+      "author_id": "11434274",
+      "date": "Mar-30-04 02:51 PM PDT",
+      "subject": "how do i use the downloaded golfers",
+      "body_html": "i dled the Ace Golfer but i cant use em neone know how i can use it",
+      "body_text": "i dled the Ace Golfer but i cant use em neone know how i can use it",
+      "first_seen_capture": "20070727230411",
+      "last_seen_capture": "20070727230411",
+      "seen_in_captures": [
+        "20070727230411"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20070727230411id_/http://simgolf.ea.com/bbs/messages.php?threadID=a178a7101ace6d533599c87d06af5eb6&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "1150b2ab649363c9a920a8df34f0cc71",
+      "author": "thetaynors",
+      "author_id": "11399989",
+      "date": "Mar-30-04 03:21 PM PDT",
+      "subject": "Re: how do i use the downloaded golfers",
+      "body_html": "you have to save it in the championship and you will be able to use it in a championship hope I was a help let me know",
+      "body_text": "you have to save it in the championship and you will be able to use it in a championship hope I was a help let me know",
+      "first_seen_capture": "20070727230411",
+      "last_seen_capture": "20070727230411",
+      "seen_in_captures": [
+        "20070727230411"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20070727230411id_/http://simgolf.ea.com/bbs/messages.php?threadID=a178a7101ace6d533599c87d06af5eb6&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

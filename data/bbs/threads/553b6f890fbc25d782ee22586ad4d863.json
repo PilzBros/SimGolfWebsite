@@ -1,0 +1,79 @@
+{
+  "threadID": "553b6f890fbc25d782ee22586ad4d863",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: fountains",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516055339",
+  "last_capture": "20060516055339",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055339",
+      "wayback_url": "https://web.archive.org/web/20060516055339id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=553b6f890fbc25d782ee22586ad4d863&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "ad8b58ee6259c98d0b81e3fb0058faa1",
+      "author": "camelot_de",
+      "author_id": "8286563",
+      "date": "Apr-07-03 03:31 AM PDT",
+      "subject": "Re: fountains",
+      "body_html": "fountains only come when you convert a piece of land into water....as the previous person said, you need to make it slightly higher than the piece of land next to it...that creates either a small fountain or a small waterfall...",
+      "body_text": "fountains only come when you convert a piece of land into water....as the previous person said, you need to make it slightly higher than the piece of land next to it...that creates either a small fountain or a small waterfall...",
+      "first_seen_capture": "20060516055339",
+      "last_seen_capture": "20060516055339",
+      "seen_in_captures": [
+        "20060516055339"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055339id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=553b6f890fbc25d782ee22586ad4d863&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "id": "14d04fdddd479cf7ae7e753d0ffe5497",
+      "author": "shywoman65",
+      "author_id": "7467504",
+      "date": "Feb-02-03 09:10 AM PDT",
+      "subject": "Re: fountains",
+      "body_html": "i think they come randomly when you make water..or when you make water get higher with the terrain tool?(click building mode,then press the shovel) hope i helped.",
+      "body_text": "i think they come randomly when you make water..or when you make water get higher with the terrain tool?(click building mode,then press the shovel) hope i helped.",
+      "first_seen_capture": "20060516055339",
+      "last_seen_capture": "20060516055339",
+      "seen_in_captures": [
+        "20060516055339"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055339id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=553b6f890fbc25d782ee22586ad4d863&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "id": "9f038e9b66fb9d5dafa5b00b2dcb55ee",
+      "author": "fraz2004",
+      "author_id": "1617577",
+      "date": "Jan-08-03 04:35 PM PDT",
+      "subject": "fountains",
+      "body_html": "how do i build water fountains..",
+      "body_text": "how do i build water fountains..",
+      "first_seen_capture": "20060516055339",
+      "last_seen_capture": "20060516055339",
+      "seen_in_captures": [
+        "20060516055339"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055339id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=553b6f890fbc25d782ee22586ad4d863&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "threadID": "69e6c36889d17fdf3e0ca5d3bd4197b6",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: SGA Rating",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053610",
+  "last_capture": "20060516055408",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053610",
+      "wayback_url": "https://web.archive.org/web/20060516053610id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=69e6c36889d17fdf3e0ca5d3bd4197b6&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055408",
+      "wayback_url": "https://web.archive.org/web/20060516055408id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=69e6c36889d17fdf3e0ca5d3bd4197b6&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "a99e353cfecdaa95656ab2e855d89426",
+      "author": "Rybolton",
+      "author_id": "5951959",
+      "date": "Apr-12-03 07:46 AM PDT",
+      "subject": "Re: SGA Rating",
+      "body_html": "Make sure that you design from the start with the goal of getting the 90/100 or above rating.  Holes with variety is a difficult thing to accomplish if you don't plan ahead.  I gave the following tips to a friend of mine who is new to the game.\n\n<P>\nBuilding a hole:<BR>\n <BR>\nI usually consult my course report before I build the next hole.  I decide what I need to build next by looking at what I have just built.  I look at hole direction, hole designation, par, and skills.  Then I place the tee close to the green of the last hole and then build what I need next.  I try not to repeat the direction of holes much at all and mix up the par regularly.  I then place the green for that hole and look at the distance.  It is displayed in white above the green.  Along with the par.  This information will most likely change as you place fairway trees hazards and such.  Just because you have the tee and green built, doesn't mean that you have to open the hole.  I tweak the hole and decide how I want the hole played.  In depth tools are available for your use.  Press the \".\" or \"/\" key from any point on your hole to display some random results of players shots.  These help you design for each skill to build your course better.  You want to always design so that the golfers with all skills score birdies (1 under par for a hole) while all the others score a bogey.  Incidentally your golfers are identifiable by the clothes that they wear.  Women lack length, men with shorts have no imagination, men with high socks, have no accuracy and men with long pants have all three.  The score differential between the golfers who lack a skill and the golfer with all skills determines the holes skill ratings.",
+      "body_text": "Make sure that you design from the start with the goal of getting the 90/100 or above rating. Holes with variety is a difficult thing to accomplish if you don't plan ahead. I gave the following tips to a friend of mine who is new to the game. Building a hole: I usually consult my course report before I build the next hole. I decide what I need to build next by looking at what I have just built. I look at hole direction, hole designation, par, and skills. Then I place the tee close to the green of the last hole and then build what I need next. I try not to repeat the direction of holes much at all and mix up the par regularly. I then place the green for that hole and look at the distance. It is displayed in white above the green. Along with the par. This information will most likely change as you place fairway trees hazards and such. Just because you have the tee and green built, doesn't mean that you have to open the hole. I tweak the hole and decide how I want the hole played. In depth tools are available for your use. Press the \".\" or \"/\" key from any point on your hole to display some random results of players shots. These help you design for each skill to build your course better. You want to always design so that the golfers with all skills score birdies (1 under par for a hole) while all the others score a bogey. Incidentally your golfers are identifiable by the clothes that they wear. Women lack length, men with shorts have no imagination, men with high socks, have no accuracy and men with long pants have all three. The score differential between the golfers who lack a skill and the golfer with all skills determines the holes skill ratings.",
+      "first_seen_capture": "20060516053610",
+      "last_seen_capture": "20060516055408",
+      "seen_in_captures": [
+        "20060516053610",
+        "20060516055408"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053610id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=69e6c36889d17fdf3e0ca5d3bd4197b6&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "c2fcf08bde9326b9588623b053b137da",
+      "author": "lackoftalent",
+      "author_id": "7101628",
+      "date": "Mar-12-03 10:10 AM PDT",
+      "subject": "SGA Rating",
+      "body_html": "What's the best way after you have made 18 holes to get the SGA rating over 90 to get the Grand Slam?? Any tips",
+      "body_text": "What's the best way after you have made 18 holes to get the SGA rating over 90 to get the Grand Slam?? Any tips",
+      "first_seen_capture": "20060516053610",
+      "last_seen_capture": "20060516055408",
+      "seen_in_captures": [
+        "20060516053610",
+        "20060516055408"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053610id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=69e6c36889d17fdf3e0ca5d3bd4197b6&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

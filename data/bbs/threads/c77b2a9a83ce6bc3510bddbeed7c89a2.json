@@ -1,0 +1,107 @@
+{
+  "threadID": "c77b2a9a83ce6bc3510bddbeed7c89a2",
+  "directoryID": "65",
+  "category": "Story Room",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: Tips and format for creating your own SimGolf stories. (long)",
+  "post_count": 4,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053215",
+  "last_capture": "20070727230047",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053215",
+      "wayback_url": "https://web.archive.org/web/20060516053215id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230047",
+      "wayback_url": "https://web.archive.org/web/20070727230047id_/http://simgolf.ea.com/bbs/messages.php?threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1&openItemID=item.65"
+    }
+  ],
+  "posts": [
+    {
+      "id": "28c814a91c25d60812a892eae2915a80",
+      "author": "I_LUV_GAMES",
+      "author_id": "1715268",
+      "date": "Apr-20-02 02:46 PM PDT",
+      "subject": "Re: Tips and format for creating your own SimGolf stories. (long)",
+      "body_html": "Hello,<BR>\nI am confused, do we have to follow those steps for all stories to be created, or were the listed steps for personal custom stories?",
+      "body_text": "Hello, I am confused, do we have to follow those steps for all stories to be created, or were the listed steps for personal custom stories?",
+      "first_seen_capture": "20060516053215",
+      "last_seen_capture": "20070727230047",
+      "seen_in_captures": [
+        "20060516053215",
+        "20070727230047"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053215id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "id": "13700bdd6948875df65996fa0da69e0c",
+      "author": "FiraxisBarry",
+      "author_id": "6330916",
+      "date": "Apr-22-02 07:36 AM PDT",
+      "subject": "Re: Tips and format for creating your own SimGolf stories. (long)",
+      "body_html": "I'm not sure I fully understand your question.  The steps listed are for creating custom stories.  For the stories already present (or those that you download), you don't have to worry about any of the above steps.  Does that answer your question?\n\n<P>\nBarry",
+      "body_text": "I'm not sure I fully understand your question. The steps listed are for creating custom stories. For the stories already present (or those that you download), you don't have to worry about any of the above steps. Does that answer your question? Barry",
+      "first_seen_capture": "20060516053215",
+      "last_seen_capture": "20070727230047",
+      "seen_in_captures": [
+        "20060516053215",
+        "20070727230047"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053215id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "id": "e4c22e45670760d8a5f9b081f2437900",
+      "author": "MaxisSid",
+      "author_id": "4479753",
+      "date": "Feb-15-02 04:15 PM PDT",
+      "subject": "Tips and format for creating your own SimGolf stories. (long)",
+      "body_html": "SimGolf Authors,\n\n<P>\nHere's some infomation which may help in creating stories of your own...<BR>\nHere is an example from SimGolf of a story beginning.\n\n<P>\nGilbert: \"What's the matter, Pierre? You look sad.\"      <BR>\nPierre: \"My goldfish is sick, he's not gonna make it.\"         \n\n<P>\nPierre and Gilbert are playing a round of golf and Pierre mentions a problem he is having with his goldfish. This is chapter one of our story, each story has four chapters.<BR>\nThe progress of each story depends on how much fun the golfers have on your course.<BR>\nA bit later in their round Gilbert again asks about Pierre's goldfish.\n\n<P>\nGilbert: \"That's a shame, what do you feed him?\"<BR>\nPierre: \"Goldfish food, he LOVES goldfish food.\"\n\n<P>\nStories allow for both positive and negative responses at each chapter.<BR>\nSince Pierre responded positively we have completed chapter two.<BR>\nHere we are a little later, after a few more shots.<BR>\nAt this point Pierre has just hit a bad shot and is a little annoyed at Gilbert's questioning.\n\n<P>\nGilbert: \"Really, how often do you feed him?\"<BR>\nPierre: \"Does that really make a difference?\"<BR>\n <BR>\nA story allows for up to three negative responses in each chapter.<BR>\nA short while later Pierre is feeling better and reveals some interesting information about his goldfish feeding habits.\n\n<P>\nGilbert: \"Really, how often do you feed him?\"<BR>\nPierre: \"Ummm, eight or nine times a day.\"\n\n<P>\nSo we now move on to chapter four.<BR>\nAs they approach the green, both golfers are enjoying their round of golf.<BR>\nGilbert is able to give Pierre some valuable advice which will save his goldfish!\n\n<P>\nGilbert: \"That's way too much Pierre, twice a day is plenty!\"<BR>\nPierre: \"Gilbert, you just saved my goldfish's life!\"\n\n<P>\nHere we have a very Happy Ending to the Goldfish story. (applause)<BR>\nWhenever you have a happy ending on your course, a special scenic element or landmark is added<BR>\nto commemorate the event.<BR>\nA happy ending also makes it likely that these golfers will join your club and return to play again.\n\n<P>\nHere is the data file which allows this story to happen. ( Themes\\Standard\\PSxOSSxxGoldfish.txt )<BR>\nText in () are explanation and should not be included in the file\n\n<P>\n The Goldfish Story                                             (Information lines, 1st character must be blank)<BR>\n by Sid Meier\n\n<P>\nWhat's the matter, PARTNER? You look sad.       (Chapter 1, must start in column 1)<BR>\n My goldfish is sick, he's not gonna make it.         (Positive response, 1st character must be blank)<BR>\n I'd rather not talk about it.                                   (Negative response(s), 1st character must be blank)\n\n<P>\nThat's a shame, what do you feed him?                (Chapter 2, etc.)<BR>\n Goldfish food, he LOVES goldfish food.<BR>\n I just don't think he likes me.<BR>\n It's not your problem, PARTNER.\n\n<P>\nReally, how often do you feed him?<BR>\n Ummm, eight or nine times a day.<BR>\n Does that really make a difference?<BR>\n What? I just don't think he likes me.\n\n<P>\n(continued...)<BR>",
+      "body_text": "SimGolf Authors, Here's some infomation which may help in creating stories of your own... Here is an example from SimGolf of a story beginning. Gilbert: \"What's the matter, Pierre? You look sad.\" Pierre: \"My goldfish is sick, he's not gonna make it.\" Pierre and Gilbert are playing a round of golf and Pierre mentions a problem he is having with his goldfish. This is chapter one of our story, each story has four chapters. The progress of each story depends on how much fun the golfers have on your course. A bit later in their round Gilbert again asks about Pierre's goldfish. Gilbert: \"That's a shame, what do you feed him?\" Pierre: \"Goldfish food, he LOVES goldfish food.\" Stories allow for both positive and negative responses at each chapter. Since Pierre responded positively we have completed chapter two. Here we are a little later, after a few more shots. At this point Pierre has just hit a bad shot and is a little annoyed at Gilbert's questioning. Gilbert: \"Really, how often do you feed him?\" Pierre: \"Does that really make a difference?\" A story allows for up to three negative responses in each chapter. A short while later Pierre is feeling better and reveals some interesting information about his goldfish feeding habits. Gilbert: \"Really, how often do you feed him?\" Pierre: \"Ummm, eight or nine times a day.\" So we now move on to chapter four. As they approach the green, both golfers are enjoying their round of golf. Gilbert is able to give Pierre some valuable advice which will save his goldfish! Gilbert: \"That's way too much Pierre, twice a day is plenty!\" Pierre: \"Gilbert, you just saved my goldfish's life!\" Here we have a very Happy Ending to the Goldfish story. (applause) Whenever you have a happy ending on your course, a special scenic element or landmark is added to commemorate the event. A happy ending also makes it likely that these golfers will join your club and return to play again. Here is the data file which allows this story to happen. ( Themes\\Standard\\PSxOSSxxGoldfish.txt ) Text in () are explanation and should not be included in the file The Goldfish Story (Information lines, 1st character must be blank) by Sid Meier What's the matter, PARTNER? You look sad. (Chapter 1, must start in column 1) My goldfish is sick, he's not gonna make it. (Positive response, 1st character must be blank) I'd rather not talk about it. (Negative response(s), 1st character must be blank) That's a shame, what do you feed him? (Chapter 2, etc.) Goldfish food, he LOVES goldfish food. I just don't think he likes me. It's not your problem, PARTNER. Really, how often do you feed him? Ummm, eight or nine times a day. Does that really make a difference? What? I just don't think he likes me. (continued...)",
+      "first_seen_capture": "20060516053215",
+      "last_seen_capture": "20070727230047",
+      "seen_in_captures": [
+        "20060516053215",
+        "20070727230047"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053215id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "id": "ba32fb0d9de5c71d535c3fdf93beaa5b",
+      "author": "Author_1990",
+      "author_id": "7139397",
+      "date": "Jul-27-02 02:00 AM PDT",
+      "subject": "Re: Tips and format for creating your own SimGolf stories. (long)",
+      "body_html": "I can't understand it neither because,in each chapter there is happy remarks and unhappy remarks.Where could we put the story.I'm not mad.I'm just confused",
+      "body_text": "I can't understand it neither because,in each chapter there is happy remarks and unhappy remarks.Where could we put the story.I'm not mad.I'm just confused",
+      "first_seen_capture": "20060516053215",
+      "last_seen_capture": "20070727230047",
+      "seen_in_captures": [
+        "20060516053215",
+        "20070727230047"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053215id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1&openItemID=item.65"
+    }
+  ]
+}

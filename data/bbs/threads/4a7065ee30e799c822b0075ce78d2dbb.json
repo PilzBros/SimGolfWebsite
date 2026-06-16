@@ -1,0 +1,79 @@
+{
+  "threadID": "4a7065ee30e799c822b0075ce78d2dbb",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "I finally find the .pdf :-)",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054801",
+  "last_capture": "20060516054801",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054801",
+      "wayback_url": "https://web.archive.org/web/20060516054801id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4a7065ee30e799c822b0075ce78d2dbb&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "3aa1a9b85f1883e77cb1d22d081901c9",
+      "author": "sboy1982",
+      "author_id": "6285227",
+      "date": "Jul-13-03 12:12 AM PDT",
+      "subject": "I finally find the .pdf :-)",
+      "body_html": "Thanks to everyone who help me with my user guide problem... It's seem like I didn't look enough to find that there's a .pdf on the CD that contain all the manual that I can print... Thanks you to everyone who help me <IMG SRC=\"images/icon_emot_happy.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">",
+      "body_text": "Thanks to everyone who help me with my user guide problem... It's seem like I didn't look enough to find that there's a .pdf on the CD that contain all the manual that I can print... Thanks you to everyone who help me",
+      "first_seen_capture": "20060516054801",
+      "last_seen_capture": "20060516054801",
+      "seen_in_captures": [
+        "20060516054801"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054801id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4a7065ee30e799c822b0075ce78d2dbb&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "1c85ed0ebc819375d41e8a7af20b4505",
+      "author": "latenel",
+      "author_id": "8465183",
+      "date": "Jul-14-03 04:09 PM PDT",
+      "subject": "Re: I finally find the .pdf :-)",
+      "body_html": "How did you find it?  Where is it?  I've been trying for weeks to find it.",
+      "body_text": "How did you find it? Where is it? I've been trying for weeks to find it.",
+      "first_seen_capture": "20060516054801",
+      "last_seen_capture": "20060516054801",
+      "seen_in_captures": [
+        "20060516054801"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054801id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4a7065ee30e799c822b0075ce78d2dbb&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "e686eab1a678c67be8f9dbc73b740817",
+      "author": "sboy1982",
+      "author_id": "6285227",
+      "date": "Jul-18-03 04:06 AM PDT",
+      "subject": "Re: I finally find the .pdf :-)",
+      "body_html": "Put the CD in you CD-Rom drive and it's in the \"eDocs\" folder in the CD (for me at least). There's 1 files with the cover only and 1 with all the other page from the booklet... Don't forget that you need acrobat reader...",
+      "body_text": "Put the CD in you CD-Rom drive and it's in the \"eDocs\" folder in the CD (for me at least). There's 1 files with the cover only and 1 with all the other page from the booklet... Don't forget that you need acrobat reader...",
+      "first_seen_capture": "20060516054801",
+      "last_seen_capture": "20060516054801",
+      "seen_in_captures": [
+        "20060516054801"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054801id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4a7065ee30e799c822b0075ce78d2dbb&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ]
+}

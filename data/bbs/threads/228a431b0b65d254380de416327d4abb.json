@@ -1,0 +1,60 @@
+{
+  "threadID": "228a431b0b65d254380de416327d4abb",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "annoying error",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054101",
+  "last_capture": "20060516054101",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054101",
+      "wayback_url": "https://web.archive.org/web/20060516054101id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=228a431b0b65d254380de416327d4abb&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "52daa55db48e394886f5b1a33af16de4",
+      "author": "dragonhunt",
+      "author_id": "4530212",
+      "date": "Jul-30-03 12:56 AM PDT",
+      "subject": "annoying error",
+      "body_html": "when i try to load my game it come's up wiv da annoying error this has been an illegal operation the program will now shut down plz elp",
+      "body_text": "when i try to load my game it come's up wiv da annoying error this has been an illegal operation the program will now shut down plz elp",
+      "first_seen_capture": "20060516054101",
+      "last_seen_capture": "20060516054101",
+      "seen_in_captures": [
+        "20060516054101"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054101id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=228a431b0b65d254380de416327d4abb&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "7bd3ae8499465eaab343a06db45c6a82",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Jul-31-03 08:35 PM PDT",
+      "subject": "Re: annoying error",
+      "body_html": "Did the game run before, or did it give you this error from installation? Either way the first step is to uninstall and reinstall the game. If you have courses or games saved that you want to keep, move those files into another folder like my documents before you uninstall the game.",
+      "body_text": "Did the game run before, or did it give you this error from installation? Either way the first step is to uninstall and reinstall the game. If you have courses or games saved that you want to keep, move those files into another folder like my documents before you uninstall the game.",
+      "first_seen_capture": "20060516054101",
+      "last_seen_capture": "20060516054101",
+      "seen_in_captures": [
+        "20060516054101"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054101id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=228a431b0b65d254380de416327d4abb&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

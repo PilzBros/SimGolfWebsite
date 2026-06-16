@@ -1,0 +1,41 @@
+{
+  "threadID": "3375c78d575f55b3d7e6817c3db29295",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Rybolton's SimGolf Mods Site moved...",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054849",
+  "last_capture": "20060516054849",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054849",
+      "wayback_url": "https://web.archive.org/web/20060516054849id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3375c78d575f55b3d7e6817c3db29295&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "45b28b3e106dc0c7c77707705941d5c8",
+      "author": "Rybolton",
+      "author_id": "5951959",
+      "date": "Oct-14-03 08:18 AM PDT",
+      "subject": "Rybolton's SimGolf Mods Site moved...",
+      "body_html": "I've moved my SimGolf Mods Site to:<BR>\n<A HREF=\"http://simgolf.aedicula.com/index.htm\" TARGET=\"_blank\">http://simgolf.aedicula.com/index.htm</A>\n\n<P>\nIt also got a fancy facelift.",
+      "body_text": "I've moved my SimGolf Mods Site to: http://simgolf.aedicula.com/index.htm It also got a fancy facelift.",
+      "first_seen_capture": "20060516054849",
+      "last_seen_capture": "20060516054849",
+      "seen_in_captures": [
+        "20060516054849"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054849id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3375c78d575f55b3d7e6817c3db29295&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ]
+}

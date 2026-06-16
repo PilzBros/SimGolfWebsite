@@ -1,0 +1,60 @@
+{
+  "threadID": "a50a6a3bd6dbb541492f1d95d3b78417",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "how do u download the courses anddoes it muck up your game?",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516055318",
+  "last_capture": "20060516055318",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055318",
+      "wayback_url": "https://web.archive.org/web/20060516055318id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=a50a6a3bd6dbb541492f1d95d3b78417&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "28a34394bf141bbc6bef3d6326cf7950",
+      "author": "Gib89",
+      "author_id": "7409230",
+      "date": "Aug-31-02 10:31 AM PDT",
+      "subject": "how do u download the courses anddoes it muck up your game?",
+      "body_html": "does any1 hav any cool courses that i can play??",
+      "body_text": "does any1 hav any cool courses that i can play??",
+      "first_seen_capture": "20060516055318",
+      "last_seen_capture": "20060516055318",
+      "seen_in_captures": [
+        "20060516055318"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055318id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=a50a6a3bd6dbb541492f1d95d3b78417&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "id": "7c2d4cf237c3f3cefbfd73d4bf0cc7ed",
+      "author": "gdd79",
+      "author_id": "5983421",
+      "date": "Sep-02-02 07:15 PM PDT",
+      "subject": "Re: how do u download the courses anddoes it muck up your game?",
+      "body_html": "To find a \"good\" course is trial and error.  Just have to download a few and form your own opinion.  To download, click \"Download Course\" on this site and follow th on-screen instructions.  To download from <A HREF=\"http://simgolfer.co.uk\" TARGET=\"_blank\">http://simgolfer.co.uk</A> you click the gold image next to the course name.  \n\n<P>\nThis site and <A HREF=\"http://simgolfer.co.uk\" TARGET=\"_blank\">http://simgolfer.co.uk</A> have the largest selection of courses.  Once downloaded you need to place the course(s) in your THEMES/CHAMPIONSHIP folder located in the main install folder of SimGolf.\n\n<P>\nAnd no, it does not \"muck up\" your game as you put it.  <IMG SRC=\"images/icon_emot_wink.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">  Too many saved games will but not too many Championship courses.\n\n<P>\nHTH<BR>\n<IMG SRC=\"images/icon_emot_wink.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">",
+      "body_text": "To find a \"good\" course is trial and error. Just have to download a few and form your own opinion. To download, click \"Download Course\" on this site and follow th on-screen instructions. To download from http://simgolfer.co.uk you click the gold image next to the course name. This site and http://simgolfer.co.uk have the largest selection of courses. Once downloaded you need to place the course(s) in your THEMES/CHAMPIONSHIP folder located in the main install folder of SimGolf. And no, it does not \"muck up\" your game as you put it. Too many saved games will but not too many Championship courses. HTH",
+      "first_seen_capture": "20060516055318",
+      "last_seen_capture": "20060516055318",
+      "seen_in_captures": [
+        "20060516055318"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055318id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=a50a6a3bd6dbb541492f1d95d3b78417&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ]
+}

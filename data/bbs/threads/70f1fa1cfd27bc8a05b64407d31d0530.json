@@ -1,0 +1,60 @@
+{
+  "threadID": "70f1fa1cfd27bc8a05b64407d31d0530",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Lost Registration Code",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054058",
+  "last_capture": "20060516054058",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054058",
+      "wayback_url": "https://web.archive.org/web/20060516054058id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=70f1fa1cfd27bc8a05b64407d31d0530&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "178d1b9887fdeeb53d2057137a96f213",
+      "author": "jezzmate",
+      "author_id": "7523845",
+      "date": "Aug-31-03 10:38 PM PDT",
+      "subject": "Lost Registration Code",
+      "body_html": "I bought Sim Golf  (great game by the way) and installed it and all the rest. A few weeks ago my computer was wiped of everything because of a virus and i chucked out the CD Cover with the Registration Code on it so can anybody help me?",
+      "body_text": "I bought Sim Golf (great game by the way) and installed it and all the rest. A few weeks ago my computer was wiped of everything because of a virus and i chucked out the CD Cover with the Registration Code on it so can anybody help me?",
+      "first_seen_capture": "20060516054058",
+      "last_seen_capture": "20060516054058",
+      "seen_in_captures": [
+        "20060516054058"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054058id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=70f1fa1cfd27bc8a05b64407d31d0530&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "c969d5bc725a0454d56a99f362e71e89",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Sep-02-03 05:03 PM PDT",
+      "subject": "Re: Lost Registration Code",
+      "body_html": "If you registered with that code for this site, you can find it in edit my account section.",
+      "body_text": "If you registered with that code for this site, you can find it in edit my account section.",
+      "first_seen_capture": "20060516054058",
+      "last_seen_capture": "20060516054058",
+      "seen_in_captures": [
+        "20060516054058"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054058id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=70f1fa1cfd27bc8a05b64407d31d0530&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

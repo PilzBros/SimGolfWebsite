@@ -1,0 +1,41 @@
+{
+  "threadID": "8af53d765d6f6f5a608124964d7587c6",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "I think my Garys gone Crazy",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054115",
+  "last_capture": "20060516054115",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054115",
+      "wayback_url": "https://web.archive.org/web/20060516054115id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=8af53d765d6f6f5a608124964d7587c6&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "a19c0a5fc19839e2e2b319452ef9f9d0",
+      "author": "mutilated",
+      "author_id": "9799763",
+      "date": "Jul-01-03 06:36 AM PDT",
+      "subject": "I think my Garys gone Crazy",
+      "body_html": "Okay I've had the game about a week so if the answer here's obvious or covered elsewhere I've not found it.\n\n<P>\nPicture the scene\n\n<P>\nA $4000 a hole game <BR>\nGarys just par'd  the tricky par 3 second hole he'd never previously done in under 8\n\n<P>\nKnocks a drive on whole 3 just past the edge of the fairway but recovers with a lovely iron shot over the water and waste bunker to the back of the green.\n\n<P>\nFaced with a 6 foot put on a tricky green he carefully selects a 3 wood and blasts it a hundred and odd yards into the rough in the middle of nowhere (towards the proposed tee of a hole once I.M. showed his face)\n\n<P>\nIs this sort of odd choice a regular occurrence? Is there a caddy pack available to prevent this",
+      "body_text": "Okay I've had the game about a week so if the answer here's obvious or covered elsewhere I've not found it. Picture the scene A $4000 a hole game Garys just par'd the tricky par 3 second hole he'd never previously done in under 8 Knocks a drive on whole 3 just past the edge of the fairway but recovers with a lovely iron shot over the water and waste bunker to the back of the green. Faced with a 6 foot put on a tricky green he carefully selects a 3 wood and blasts it a hundred and odd yards into the rough in the middle of nowhere (towards the proposed tee of a hole once I.M. showed his face) Is this sort of odd choice a regular occurrence? Is there a caddy pack available to prevent this",
+      "first_seen_capture": "20060516054115",
+      "last_seen_capture": "20060516054115",
+      "seen_in_captures": [
+        "20060516054115"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054115id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=8af53d765d6f6f5a608124964d7587c6&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

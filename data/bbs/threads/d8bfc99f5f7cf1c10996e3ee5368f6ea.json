@@ -1,0 +1,60 @@
+{
+  "threadID": "d8bfc99f5f7cf1c10996e3ee5368f6ea",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Championship, or Grandslam Course? HOW",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516053749",
+  "last_capture": "20060516053749",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053749",
+      "wayback_url": "https://web.archive.org/web/20060516053749id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d8bfc99f5f7cf1c10996e3ee5368f6ea&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "f96e67910166fa4a423a68eb822531be",
+      "author": "andysmith2512",
+      "author_id": "9763068",
+      "date": "Jun-27-03 08:50 AM PDT",
+      "subject": "Championship, or Grandslam Course? HOW",
+      "body_html": "How do i make a championship course or a glandslam course???\n\n<P>\nIt says i need a Championship course before i can get more that 100% skill.",
+      "body_text": "How do i make a championship course or a glandslam course??? It says i need a Championship course before i can get more that 100% skill.",
+      "first_seen_capture": "20060516053749",
+      "last_seen_capture": "20060516053749",
+      "seen_in_captures": [
+        "20060516053749"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053749id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d8bfc99f5f7cf1c10996e3ee5368f6ea&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "8c3cfbee6e6f0b523c33e2278820ed91",
+      "author": "simjez",
+      "author_id": "6531850",
+      "date": "Jun-30-03 02:23 AM PDT",
+      "subject": "Re: Championship, or Grandslam Course? HOW",
+      "body_html": "Grand slam courses are those courses (5 holes or more) with an SGA rating of 90-100. You get a trophy for a 9-hole Grand Slam Course (the tournament is called the Mini Slam) and for an 18-hole (championship) Grand Slam course.\n\n<P>\nUnfortunately, you still won't be able to get skills over 100% - this is one of the unfixed bugs!",
+      "body_text": "Grand slam courses are those courses (5 holes or more) with an SGA rating of 90-100. You get a trophy for a 9-hole Grand Slam Course (the tournament is called the Mini Slam) and for an 18-hole (championship) Grand Slam course. Unfortunately, you still won't be able to get skills over 100% - this is one of the unfixed bugs!",
+      "first_seen_capture": "20060516053749",
+      "last_seen_capture": "20060516053749",
+      "seen_in_captures": [
+        "20060516053749"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053749id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d8bfc99f5f7cf1c10996e3ee5368f6ea&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

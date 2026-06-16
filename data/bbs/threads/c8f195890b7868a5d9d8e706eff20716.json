@@ -1,0 +1,47 @@
+{
+  "threadID": "c8f195890b7868a5d9d8e706eff20716",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Am I alone? Hellooo-ECHOOOOO",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053439",
+  "last_capture": "20070301063634",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053439",
+      "wayback_url": "https://web.archive.org/web/20060516053439id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c8f195890b7868a5d9d8e706eff20716&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070301063634",
+      "wayback_url": "https://web.archive.org/web/20070301063634id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=c8f195890b7868a5d9d8e706eff20716&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "5a6a009bd5b9cd28c7fb2876629a4a58",
+      "author": "ladysandra",
+      "author_id": "6057278",
+      "date": "Jan-31-04 05:22 AM PDT",
+      "subject": "Am I alone? Hellooo-ECHOOOOO",
+      "body_html": "I bought simgolf when it was first released and had to pull my p2 out of the closet to play again..it didn't like win 2000 or NT GRR .EA is greedy..they want it sold and then leave us to our own wits .I will always love this game..Just wish the corporates would keep someone on board for us!! SID ROCKS!!!<BR>\n-LadySandra<BR>\nand if anyone knows a way to play this on a p4 with win 2000 please let me know TY kindly!",
+      "body_text": "I bought simgolf when it was first released and had to pull my p2 out of the closet to play again..it didn't like win 2000 or NT GRR .EA is greedy..they want it sold and then leave us to our own wits .I will always love this game..Just wish the corporates would keep someone on board for us!! SID ROCKS!!! -LadySandra and if anyone knows a way to play this on a p4 with win 2000 please let me know TY kindly!",
+      "first_seen_capture": "20060516053439",
+      "last_seen_capture": "20070301063634",
+      "seen_in_captures": [
+        "20060516053439",
+        "20070301063634"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053439id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c8f195890b7868a5d9d8e706eff20716&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ]
+}

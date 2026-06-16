@@ -89,13 +89,13 @@ DOMAIN = "simgolf.ea.com"
 UA = "Mozilla/5.0 (compatible; SimGolf-Archive/1.0; historical preservation)"
 
 # Category names as they appear on the live board (directoryID = category).
-# Derived from the start.php listing headers captured in the CDX; left as the
-# raw id if a name can't be confirmed from a capture.
+# Confirmed from the directory links on the captured /bbs/ index page
+# (e.g. bbs/_bbs____20040613155447.html: openItemID=item.63 -> "SimGolf Clubhouse").
 CATEGORY_NAMES = {
-    "63": "General Discussion",
-    "64": "Technical Help",
-    "65": "Course Design",
-    "66": "General Discussion",
+    "63": "SimGolf Clubhouse",
+    "64": "Course Designers Corner",
+    "65": "Story Room",
+    "66": "Help",
 }
 
 # AOL ad cruft EA embedded site-wide — same set archive_download.py strips, so

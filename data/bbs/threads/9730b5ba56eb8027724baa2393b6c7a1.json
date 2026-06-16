@@ -1,0 +1,60 @@
+{
+  "threadID": "9730b5ba56eb8027724baa2393b6c7a1",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "What is Shot Analysis?",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516055239",
+  "last_capture": "20060516055239",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055239",
+      "wayback_url": "https://web.archive.org/web/20060516055239id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=9730b5ba56eb8027724baa2393b6c7a1&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "fcbf39734b55b1fda77279ea54efd493",
+      "author": "soonergolf",
+      "author_id": "7900107",
+      "date": "Nov-15-02 08:18 AM PDT",
+      "subject": "What is Shot Analysis?",
+      "body_html": "I have read a few things on here about shot analysis. What  is it and how do you use it?",
+      "body_text": "I have read a few things on here about shot analysis. What is it and how do you use it?",
+      "first_seen_capture": "20060516055239",
+      "last_seen_capture": "20060516055239",
+      "seen_in_captures": [
+        "20060516055239"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055239id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=9730b5ba56eb8027724baa2393b6c7a1&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "id": "1dffc6f1630403e1317369a42da54262",
+      "author": "I_LUV_GAMES",
+      "author_id": "1715268",
+      "date": "Nov-16-02 01:41 PM PDT",
+      "subject": "Re: What is Shot Analysis?",
+      "body_html": "Hi. It is a tool in the game that allows you to see the flight path and landing spot of golfers. It is color coded so that you can see where the ball lands for the various skill types and experience levels of Sim Golfers.",
+      "body_text": "Hi. It is a tool in the game that allows you to see the flight path and landing spot of golfers. It is color coded so that you can see where the ball lands for the various skill types and experience levels of Sim Golfers.",
+      "first_seen_capture": "20060516055239",
+      "last_seen_capture": "20060516055239",
+      "seen_in_captures": [
+        "20060516055239"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055239id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=9730b5ba56eb8027724baa2393b6c7a1&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ]
+}

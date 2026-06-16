@@ -1,0 +1,98 @@
+{
+  "threadID": "4461b270968a72e7e9c8703e3272d728",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: Downloading from the Exchange...",
+  "post_count": 4,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054746",
+  "last_capture": "20060516054746",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054746",
+      "wayback_url": "https://web.archive.org/web/20060516054746id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4461b270968a72e7e9c8703e3272d728&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1f86162ab554b7f0aa3d003790f4c74b",
+      "author": "the_mushroom_god",
+      "author_id": "10022665",
+      "date": "Oct-10-03 04:05 AM PDT",
+      "subject": "Re: Downloading from the Exchange...",
+      "body_html": "hey there,\n\n<P>\ni am having kind of the same problem as you are. i try and click to download a course, then the window pops ups and then nothing happens! Any ideas how i sovle this, anyone?",
+      "body_text": "hey there, i am having kind of the same problem as you are. i try and click to download a course, then the window pops ups and then nothing happens! Any ideas how i sovle this, anyone?",
+      "first_seen_capture": "20060516054746",
+      "last_seen_capture": "20060516054746",
+      "seen_in_captures": [
+        "20060516054746"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054746id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4461b270968a72e7e9c8703e3272d728&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "381178ff1c56a7677a6aae0de9c8a38b",
+      "author": "the_mushroom_god",
+      "author_id": "10022665",
+      "date": "Oct-14-03 05:01 AM PDT",
+      "subject": "Re: Downloading from the Exchange...",
+      "body_html": "hey \n\n<P>\n<BR>\nno need to panic any more - ive fixed it!!",
+      "body_text": "hey no need to panic any more - ive fixed it!!",
+      "first_seen_capture": "20060516054746",
+      "last_seen_capture": "20060516054746",
+      "seen_in_captures": [
+        "20060516054746"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054746id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4461b270968a72e7e9c8703e3272d728&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "30335d1a6757289f44efc20afd8bcd2d",
+      "author": "Socks47",
+      "author_id": "10277923",
+      "date": "Sep-23-03 06:07 PM PDT",
+      "subject": "Downloading from the Exchange...",
+      "body_html": "Hello, I am trying to download a course from the exchange and it keeps canceling on me.  It says that I need to be a product registered user, which I am, to download.  Any tips?",
+      "body_text": "Hello, I am trying to download a course from the exchange and it keeps canceling on me. It says that I need to be a product registered user, which I am, to download. Any tips?",
+      "first_seen_capture": "20060516054746",
+      "last_seen_capture": "20060516054746",
+      "seen_in_captures": [
+        "20060516054746"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054746id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4461b270968a72e7e9c8703e3272d728&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "3ff5a00424b919e46bb13debfe68d1eb",
+      "author": "Golfmans",
+      "author_id": "10081495",
+      "date": "Sep-26-03 12:00 PM PDT",
+      "subject": "Re: Downloading from the Exchange...",
+      "body_html": "I cant get the exchage to work either, so i got a fast solution:<BR>\ngoto simgolfer.co.uk and download their courses.\n\n<P>\nYou dont need to register(as it a fansite) and its fast<BR>\nCant make a pick? use the top 20 course-list<BR>\ni just downloaded 10 course in 30 seconds NICE!!",
+      "body_text": "I cant get the exchage to work either, so i got a fast solution: goto simgolfer.co.uk and download their courses. You dont need to register(as it a fansite) and its fast Cant make a pick? use the top 20 course-list i just downloaded 10 course in 30 seconds NICE!!",
+      "first_seen_capture": "20060516054746",
+      "last_seen_capture": "20060516054746",
+      "seen_in_captures": [
+        "20060516054746"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054746id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4461b270968a72e7e9c8703e3272d728&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ]
+}

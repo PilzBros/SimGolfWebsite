@@ -1,0 +1,147 @@
+{
+  "threadID": "2b56916efa239366e0a468bc095202e1",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: Game Crashes with $500,000 Tournament",
+  "post_count": 6,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053041",
+  "last_capture": "20070727230059",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053041",
+      "wayback_url": "https://web.archive.org/web/20060516053041id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2b56916efa239366e0a468bc095202e1&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230059",
+      "wayback_url": "https://web.archive.org/web/20070727230059id_/http://simgolf.ea.com/bbs/messages.php?threadID=2b56916efa239366e0a468bc095202e1&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "381935b4608eb40792a5ade7f325cf27",
+      "author": "jensen549",
+      "author_id": "5831952",
+      "date": "Jan-16-04 12:44 PM PDT",
+      "subject": "Re: Game Crashes with $500,000 Tournament",
+      "body_html": "Make sure the patches are in the right directory.  I had this same problem but I downloaded the patches and it works fine now.  Good luck!",
+      "body_text": "Make sure the patches are in the right directory. I had this same problem but I downloaded the patches and it works fine now. Good luck!",
+      "first_seen_capture": "20060516053041",
+      "last_seen_capture": "20070727230059",
+      "seen_in_captures": [
+        "20060516053041",
+        "20070727230059"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053041id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2b56916efa239366e0a468bc095202e1&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "a01ec156eb3803a573f7b7e868029974",
+      "author": "kklitter",
+      "author_id": "11430578",
+      "date": "Mar-27-04 02:40 AM PDT",
+      "subject": "Re: Game Crashes with $500,000 Tournament",
+      "body_html": "how do i run winzip?",
+      "body_text": "how do i run winzip?",
+      "first_seen_capture": "20060516053041",
+      "last_seen_capture": "20070727230059",
+      "seen_in_captures": [
+        "20060516053041",
+        "20070727230059"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053041id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2b56916efa239366e0a468bc095202e1&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "9fd9359cb0285fdbd54a7fd8ddbd8b89",
+      "author": "thetaynors",
+      "author_id": "11399989",
+      "date": "Mar-28-04 03:55 PM PDT",
+      "subject": "Re: Game Crashes with $500,000 Tournament",
+      "body_html": "Right click on it and try to open it and winzip should run after it tells you to read the read me file I just had this problem",
+      "body_text": "Right click on it and try to open it and winzip should run after it tells you to read the read me file I just had this problem",
+      "first_seen_capture": "20060516053041",
+      "last_seen_capture": "20070727230059",
+      "seen_in_captures": [
+        "20060516053041",
+        "20070727230059"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053041id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2b56916efa239366e0a468bc095202e1&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "b56516f3c5b887d3be558a3cf5f747b3",
+      "author": "packrbckr",
+      "author_id": "10494801",
+      "date": "Nov-03-03 06:58 AM PDT",
+      "subject": "Re: Game Crashes with $500,000 Tournament",
+      "body_html": "Already patched it, still crashes",
+      "body_text": "Already patched it, still crashes",
+      "first_seen_capture": "20060516053041",
+      "last_seen_capture": "20070727230059",
+      "seen_in_captures": [
+        "20060516053041",
+        "20070727230059"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053041id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2b56916efa239366e0a468bc095202e1&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "c5bdf07ab449c2545cc70dff66256ff1",
+      "author": "packrbckr",
+      "author_id": "10494801",
+      "date": "Oct-29-03 03:43 PM PDT",
+      "subject": "Game Crashes with $500,000 Tournament",
+      "body_html": "Everytime I try to run a $500,000 Tournament, the game closes and returns me to my desktop.  I have installed all patches and it still does it.  Any suggestions?",
+      "body_text": "Everytime I try to run a $500,000 Tournament, the game closes and returns me to my desktop. I have installed all patches and it still does it. Any suggestions?",
+      "first_seen_capture": "20060516053041",
+      "last_seen_capture": "20070727230059",
+      "seen_in_captures": [
+        "20060516053041",
+        "20070727230059"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053041id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2b56916efa239366e0a468bc095202e1&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "0ff85f7c4e500d101eb4184d32976494",
+      "author": "Rybolton",
+      "author_id": "5951959",
+      "date": "Oct-30-03 07:01 AM PDT",
+      "subject": "Re: Game Crashes with $500,000 Tournament",
+      "body_html": "Patch your version:<BR>\n<A HREF=\"http://simgolf.ea.com/dloads/SimGolf_Patch_v103.exe\" TARGET=\"_blank\">http://simgolf.ea.com/dloads/SimGolf_Patch_v103.exe</A>",
+      "body_text": "Patch your version: http://simgolf.ea.com/dloads/SimGolf_Patch_v103.exe",
+      "first_seen_capture": "20060516053041",
+      "last_seen_capture": "20070727230059",
+      "seen_in_captures": [
+        "20060516053041",
+        "20070727230059"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053041id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2b56916efa239366e0a468bc095202e1&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

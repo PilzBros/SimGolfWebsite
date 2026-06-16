@@ -1,0 +1,67 @@
+{
+  "threadID": "bf08fb4e5da9bb3150b8494a427cbd76",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: Ivanna Richman's donations",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053209",
+  "last_capture": "20070727230609",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053209",
+      "wayback_url": "https://web.archive.org/web/20060516053209id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=bf08fb4e5da9bb3150b8494a427cbd76&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230609",
+      "wayback_url": "https://web.archive.org/web/20070727230609id_/http://simgolf.ea.com/bbs/messages.php?threadID=bf08fb4e5da9bb3150b8494a427cbd76&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "bdad633b3743ac7475f1fe8ac91d0966",
+      "author": "tbinder",
+      "author_id": "11051366",
+      "date": "Jan-20-04 10:35 AM PDT",
+      "subject": "Re: Ivanna Richman's donations",
+      "body_html": "I have noticed this as well (it seems that there should be a \"more\" arrow for landmarks, that doesn't exist, and when you have available (whether free or for purchase) all the landmarks possible, this landmark is not available.  \n\n<P>\nI have to imagine this is a low priority bug that hopefully will be addressed in a fix.",
+      "body_text": "I have noticed this as well (it seems that there should be a \"more\" arrow for landmarks, that doesn't exist, and when you have available (whether free or for purchase) all the landmarks possible, this landmark is not available. I have to imagine this is a low priority bug that hopefully will be addressed in a fix.",
+      "first_seen_capture": "20060516053209",
+      "last_seen_capture": "20070727230609",
+      "seen_in_captures": [
+        "20060516053209",
+        "20070727230609"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053209id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=bf08fb4e5da9bb3150b8494a427cbd76&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "9a2424a405430d347ff644e85ca4a0cc",
+      "author": "ChamelionK",
+      "author_id": "7253535",
+      "date": "Oct-21-03 09:31 AM PDT",
+      "subject": "Ivanna Richman's donations",
+      "body_html": "I have all the (visible) landmarks in the menu, and after Ivanna arrived and played my course she donated a \"dinosaur tar pit\". Only... I can't find it. Is there a way to see more landmarks, and if so, how?\n\n<P>\n(if it helps, I have a standard course and a tropical course as of now)",
+      "body_text": "I have all the (visible) landmarks in the menu, and after Ivanna arrived and played my course she donated a \"dinosaur tar pit\". Only... I can't find it. Is there a way to see more landmarks, and if so, how? (if it helps, I have a standard course and a tropical course as of now)",
+      "first_seen_capture": "20060516053209",
+      "last_seen_capture": "20070727230609",
+      "seen_in_captures": [
+        "20060516053209",
+        "20070727230609"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053209id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=bf08fb4e5da9bb3150b8494a427cbd76&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

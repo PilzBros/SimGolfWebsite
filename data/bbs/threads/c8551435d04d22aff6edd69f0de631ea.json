@@ -1,0 +1,60 @@
+{
+  "threadID": "c8551435d04d22aff6edd69f0de631ea",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Tricky Greens",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516055323",
+  "last_capture": "20060516055323",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055323",
+      "wayback_url": "https://web.archive.org/web/20060516055323id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c8551435d04d22aff6edd69f0de631ea&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "fa2b66651c09a08abe2064e48630215f",
+      "author": "BiGHeiF",
+      "author_id": "8037365",
+      "date": "Nov-28-02 04:16 PM PDT",
+      "subject": "Tricky Greens",
+      "body_html": "I was playing round before and found that, if u press tab while having the \"Green\" cursor selected (\"G\") u get \"Tricky Green\".  It looks different but havn't really experimented with it yet.",
+      "body_text": "I was playing round before and found that, if u press tab while having the \"Green\" cursor selected (\"G\") u get \"Tricky Green\". It looks different but havn't really experimented with it yet.",
+      "first_seen_capture": "20060516055323",
+      "last_seen_capture": "20060516055323",
+      "seen_in_captures": [
+        "20060516055323"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055323id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c8551435d04d22aff6edd69f0de631ea&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "id": "9da931411135d11f84eacdd8cd9161bb",
+      "author": "lennyleonard",
+      "author_id": "7957255",
+      "date": "Nov-30-02 08:03 AM PDT",
+      "subject": "Re: Tricky Greens",
+      "body_html": "it makes it a bit tricker but not that much.",
+      "body_text": "it makes it a bit tricker but not that much.",
+      "first_seen_capture": "20060516055323",
+      "last_seen_capture": "20060516055323",
+      "seen_in_captures": [
+        "20060516055323"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055323id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c8551435d04d22aff6edd69f0de631ea&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ]
+}

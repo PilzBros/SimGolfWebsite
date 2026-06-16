@@ -1,0 +1,47 @@
+{
+  "threadID": "2e3478b7a20f2f4ae5751e6a7b3cacf9",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Why does my first hole make money then after a while it starts losing money",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053118",
+  "last_capture": "20070727230354",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053118",
+      "wayback_url": "https://web.archive.org/web/20060516053118id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2e3478b7a20f2f4ae5751e6a7b3cacf9&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230354",
+      "wayback_url": "https://web.archive.org/web/20070727230354id_/http://simgolf.ea.com/bbs/messages.php?threadID=2e3478b7a20f2f4ae5751e6a7b3cacf9&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "6cdc5bc5fa4d4c851aaaff9802604ad0",
+      "author": "MooseThunder",
+      "author_id": "11257284",
+      "date": "Mar-04-04 10:40 PM PDT",
+      "subject": "Why does my first hole make money then after a while it starts losing money",
+      "body_html": "When ever I start a new course, my first hole will start making money.  But by the time I build about the tenth hole it starts losing money.  What am I doing wrong?",
+      "body_text": "When ever I start a new course, my first hole will start making money. But by the time I build about the tenth hole it starts losing money. What am I doing wrong?",
+      "first_seen_capture": "20060516053118",
+      "last_seen_capture": "20070727230354",
+      "seen_in_captures": [
+        "20060516053118",
+        "20070727230354"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053118id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2e3478b7a20f2f4ae5751e6a7b3cacf9&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

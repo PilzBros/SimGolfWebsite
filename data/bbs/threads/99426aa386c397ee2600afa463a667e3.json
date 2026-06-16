@@ -1,0 +1,67 @@
+{
+  "threadID": "99426aa386c397ee2600afa463a667e3",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "imagination",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053650",
+  "last_capture": "20060516055247",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053650",
+      "wayback_url": "https://web.archive.org/web/20060516053650id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=99426aa386c397ee2600afa463a667e3&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055247",
+      "wayback_url": "https://web.archive.org/web/20060516055247id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=99426aa386c397ee2600afa463a667e3&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "43af4ba9349a2bb2bc64f1851d9691c6",
+      "author": "wvskiers88",
+      "author_id": "9597055",
+      "date": "May-28-03 07:24 PM PDT",
+      "subject": "imagination",
+      "body_html": "I have a great course going...but i need more holes for imagination! I can't figure out exactly what the game is looking for. If you know, please e-mail me at <A HREF=\"mailto:wipeout88@comcast.net\">wipeout88@comcast.net</A>. I really need help.......",
+      "body_text": "I have a great course going...but i need more holes for imagination! I can't figure out exactly what the game is looking for. If you know, please e-mail me at wipeout88@comcast.net . I really need help.......",
+      "first_seen_capture": "20060516053650",
+      "last_seen_capture": "20060516055247",
+      "seen_in_captures": [
+        "20060516053650",
+        "20060516055247"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053650id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=99426aa386c397ee2600afa463a667e3&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "b39c772ba82f1fb9680567e32b821ee9",
+      "author": "simjez",
+      "author_id": "6531850",
+      "date": "May-30-03 05:03 AM PDT",
+      "subject": "Re: imagination",
+      "body_html": "Have a look at the tips in the free unauthorised guide here:<BR>\n<A HREF=\"http://www.simgolfer.co.uk/downloadfiles.html#guide\" TARGET=\"_blank\">http://www.simgolfer.co.uk/downloadfiles.html#guide</A>",
+      "body_text": "Have a look at the tips in the free unauthorised guide here: http://www.simgolfer.co.uk/downloadfiles.html#guide",
+      "first_seen_capture": "20060516053650",
+      "last_seen_capture": "20060516055247",
+      "seen_in_captures": [
+        "20060516053650",
+        "20060516055247"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053650id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=99426aa386c397ee2600afa463a667e3&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "threadID": "63ae40f41849c86f4ca832d50b269e09",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "help me.",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054214",
+  "last_capture": "20060516054214",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054214",
+      "wayback_url": "https://web.archive.org/web/20060516054214id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=63ae40f41849c86f4ca832d50b269e09&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "0c0982ea8d10497822404de0162b7057",
+      "author": "49465662",
+      "author_id": "10142708",
+      "date": "Aug-22-03 04:25 AM PDT",
+      "subject": "help me.",
+      "body_html": "hey i just wanted to know where do i put my downloaded pro golfers into.<BR>\n(which folder)<BR>\nthanks.",
+      "body_text": "hey i just wanted to know where do i put my downloaded pro golfers into. (which folder) thanks.",
+      "first_seen_capture": "20060516054214",
+      "last_seen_capture": "20060516054214",
+      "seen_in_captures": [
+        "20060516054214"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054214id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=63ae40f41849c86f4ca832d50b269e09&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "40511b2fefab03e8b8e2e7de49dc6cf7",
+      "author": "pookiepikey",
+      "author_id": "9161164",
+      "date": "Aug-23-03 08:31 AM PDT",
+      "subject": "Re: help me.",
+      "body_html": "into the championship folder",
+      "body_text": "into the championship folder",
+      "first_seen_capture": "20060516054214",
+      "last_seen_capture": "20060516054214",
+      "seen_in_captures": [
+        "20060516054214"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054214id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=63ae40f41849c86f4ca832d50b269e09&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

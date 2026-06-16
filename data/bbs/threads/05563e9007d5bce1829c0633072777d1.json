@@ -1,0 +1,110 @@
+{
+  "threadID": "05563e9007d5bce1829c0633072777d1",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "How do I get over 100% in skill",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 1,
+  "capture_count": 2,
+  "first_capture": "20060516052933",
+  "last_capture": "20070727230220",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516052933",
+      "wayback_url": "https://web.archive.org/web/20060516052933id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=05563e9007d5bce1829c0633072777d1&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230220",
+      "wayback_url": "https://web.archive.org/web/20070727230220id_/http://simgolf.ea.com/bbs/messages.php?threadID=05563e9007d5bce1829c0633072777d1&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "f9577cf0fdd50be13abcebfe04c34376",
+      "author": "chsecondbaseman",
+      "author_id": "9751104",
+      "date": "Feb-13-04 01:37 PM PDT",
+      "subject": "How do I get over 100% in skill",
+      "body_html": "I have 100% in everything and have championship course but cant get over 100%\n\n<P>\nPS: that <A onClick=\"return confirm('You are about to leave TheSims2.com.\\nWe are not responsible for any content you are about to view.');\" HREF=\"http://www.simgolfer.co.uk.\" TARGET=\"_blank\">http://www.simgolfer.co.uk.</A> website dosent work because evertime i got there the screen is blank",
+      "body_text": "I have 100% in everything and have championship course but cant get over 100% PS: that http://www.simgolfer.co.uk. website dosent work because evertime i got there the screen is blank",
+      "first_seen_capture": "20060516052933",
+      "last_seen_capture": "20070727230220",
+      "seen_in_captures": [
+        "20060516052933",
+        "20070727230220"
+      ],
+      "edited": true,
+      "versions": [
+        {
+          "ts": "20060516052933",
+          "startRow": "1",
+          "wayback_url": "https://web.archive.org/web/20060516052933id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=05563e9007d5bce1829c0633072777d1&directoryID=66&startRow=1&openItemID=item.66",
+          "author": "chsecondbaseman",
+          "author_id": "9751104",
+          "date": "Feb-13-04 01:37 PM PDT",
+          "subject": "How do I get over 100% in skill",
+          "body_html": "I have 100% in everything and have championship course but cant get over 100%\n\n<P>\nPS: that <A HREF=\"http://www.simgolfer.co.uk\" TARGET=\"_blank\">http://www.simgolfer.co.uk</A>. website dosent work because evertime i got there the screen is blank",
+          "body_text": "I have 100% in everything and have championship course but cant get over 100% PS: that http://www.simgolfer.co.uk . website dosent work because evertime i got there the screen is blank"
+        },
+        {
+          "ts": "20070727230220",
+          "startRow": "1",
+          "wayback_url": "https://web.archive.org/web/20070727230220id_/http://simgolf.ea.com/bbs/messages.php?threadID=05563e9007d5bce1829c0633072777d1&directoryID=66&startRow=1&openItemID=item.66",
+          "author": "chsecondbaseman",
+          "author_id": "9751104",
+          "date": "Feb-13-04 01:37 PM PDT",
+          "subject": "How do I get over 100% in skill",
+          "body_html": "I have 100% in everything and have championship course but cant get over 100%\n\n<P>\nPS: that <A onClick=\"return confirm('You are about to leave TheSims2.com.\\nWe are not responsible for any content you are about to view.');\" HREF=\"http://www.simgolfer.co.uk.\" TARGET=\"_blank\">http://www.simgolfer.co.uk.</A> website dosent work because evertime i got there the screen is blank",
+          "body_text": "I have 100% in everything and have championship course but cant get over 100% PS: that http://www.simgolfer.co.uk. website dosent work because evertime i got there the screen is blank"
+        }
+      ],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052933id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=05563e9007d5bce1829c0633072777d1&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "1d85158b1a19dc542a3a76d0e3423975",
+      "author": "ZimmermanCC",
+      "author_id": "11204447",
+      "date": "Feb-18-04 09:50 AM PDT",
+      "subject": "Re: How do I get over 100% in skill",
+      "body_html": "Can't get skill over 100%.  It's a bug that most like will not get fixed as development on the game is basically done.\n\n<P>\nAlso Simgolf.co.uk no longer exists I believe... or it has been down for quite some time now.",
+      "body_text": "Can't get skill over 100%. It's a bug that most like will not get fixed as development on the game is basically done. Also Simgolf.co.uk no longer exists I believe... or it has been down for quite some time now.",
+      "first_seen_capture": "20060516052933",
+      "last_seen_capture": "20070727230220",
+      "seen_in_captures": [
+        "20060516052933",
+        "20070727230220"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052933id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=05563e9007d5bce1829c0633072777d1&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "46f1eee08769414eb3933e153b033466",
+      "author": "copter9",
+      "author_id": "10665885",
+      "date": "Feb-18-04 11:49 PM PDT",
+      "subject": "Re: How do I get over 100% in skill",
+      "body_html": "simgolfer.co.uk closed down awhile ago.<BR>\ncopter <IMG SRC=\"images/icon_emot_happy.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">",
+      "body_text": "simgolfer.co.uk closed down awhile ago. copter",
+      "first_seen_capture": "20060516052933",
+      "last_seen_capture": "20070727230220",
+      "seen_in_captures": [
+        "20060516052933",
+        "20070727230220"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052933id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=05563e9007d5bce1829c0633072777d1&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

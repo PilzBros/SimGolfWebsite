@@ -1,0 +1,60 @@
+{
+  "threadID": "d5957cd9054b0e4acf11c2909f42415c",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: Character skills - Who's the best??",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516053719",
+  "last_capture": "20060516053719",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053719",
+      "wayback_url": "https://web.archive.org/web/20060516053719id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d5957cd9054b0e4acf11c2909f42415c&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "7bae6635880373a69842cc0571aff061",
+      "author": "chsecondbaseman",
+      "author_id": "9751104",
+      "date": "Feb-19-04 04:12 PM PDT",
+      "subject": "Re: Character skills - Who's the best??",
+      "body_html": "my guy has 100,100,100,100,100,100,40,100,100,100",
+      "body_text": "my guy has 100,100,100,100,100,100,40,100,100,100",
+      "first_seen_capture": "20060516053719",
+      "last_seen_capture": "20060516053719",
+      "seen_in_captures": [
+        "20060516053719"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053719id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d5957cd9054b0e4acf11c2909f42415c&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "af891f10ac72474972fc9e1f83aac768",
+      "author": "the_mushroom_god",
+      "author_id": "10022665",
+      "date": "Oct-15-03 11:18 AM PDT",
+      "subject": "Character skills - Who's the best??",
+      "body_html": "Just wondering who is the best simgolfer? Please reply to me (asap) with the skills your golfer has.<BR>\nCan you upload characters?<BR>\nI'll post a reply soon giving my golfer's skills very soon.",
+      "body_text": "Just wondering who is the best simgolfer? Please reply to me (asap) with the skills your golfer has. Can you upload characters? I'll post a reply soon giving my golfer's skills very soon.",
+      "first_seen_capture": "20060516053719",
+      "last_seen_capture": "20060516053719",
+      "seen_in_captures": [
+        "20060516053719"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053719id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d5957cd9054b0e4acf11c2909f42415c&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

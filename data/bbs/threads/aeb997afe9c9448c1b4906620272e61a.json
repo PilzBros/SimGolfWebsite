@@ -1,0 +1,60 @@
+{
+  "threadID": "aeb997afe9c9448c1b4906620272e61a",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Weird Simgolf Problem",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054138",
+  "last_capture": "20060516054138",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054138",
+      "wayback_url": "https://web.archive.org/web/20060516054138id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=aeb997afe9c9448c1b4906620272e61a&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "01d3e65a08b17845c2e897b19b2c574e",
+      "author": "theEmu",
+      "author_id": "9653233",
+      "date": "Jun-05-03 07:16 PM PDT",
+      "subject": "Weird Simgolf Problem",
+      "body_html": "I just purchased Simgolf, and downloaded the 1.03 patch this afternoon. Ever since I downloaded the patch, the game has refused to start up.  In fact, when I double click the application program (the primary exe, not the shortcut) the computer thinks for a second, but then does nothing.  It doesnt lock up, doesnt give any errors, but just sits there.  I have already reinstalled once, and that didnt change anything.\n\n<P>\nAny ideas?",
+      "body_text": "I just purchased Simgolf, and downloaded the 1.03 patch this afternoon. Ever since I downloaded the patch, the game has refused to start up. In fact, when I double click the application program (the primary exe, not the shortcut) the computer thinks for a second, but then does nothing. It doesnt lock up, doesnt give any errors, but just sits there. I have already reinstalled once, and that didnt change anything. Any ideas?",
+      "first_seen_capture": "20060516054138",
+      "last_seen_capture": "20060516054138",
+      "seen_in_captures": [
+        "20060516054138"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054138id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=aeb997afe9c9448c1b4906620272e61a&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "127fab26abe6fdc36c0e54b88bb14f79",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Jun-07-03 04:51 PM PDT",
+      "subject": "Re: Weird Simgolf Problem",
+      "body_html": "Try deleting everthing. Uninstall the game, delete the patch. It could be a bad patch download and has messed with the routing. Did you install the game with the default settings? If not the patch has to be installed differently. Reinstall the game and download the patch again to start from scratch.",
+      "body_text": "Try deleting everthing. Uninstall the game, delete the patch. It could be a bad patch download and has messed with the routing. Did you install the game with the default settings? If not the patch has to be installed differently. Reinstall the game and download the patch again to start from scratch.",
+      "first_seen_capture": "20060516054138",
+      "last_seen_capture": "20060516054138",
+      "seen_in_captures": [
+        "20060516054138"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054138id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=aeb997afe9c9448c1b4906620272e61a&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

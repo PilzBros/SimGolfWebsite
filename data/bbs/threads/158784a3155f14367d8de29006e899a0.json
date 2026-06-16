@@ -1,0 +1,87 @@
+{
+  "threadID": "158784a3155f14367d8de29006e899a0",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "how do i get more land on my courses",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516052823",
+  "last_capture": "20070727230453",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516052823",
+      "wayback_url": "https://web.archive.org/web/20060516052823id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=158784a3155f14367d8de29006e899a0&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230453",
+      "wayback_url": "https://web.archive.org/web/20070727230453id_/http://simgolf.ea.com/bbs/messages.php?threadID=158784a3155f14367d8de29006e899a0&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "f87d7344efcefd3b67b2f56d2365fe31",
+      "author": "russell63",
+      "author_id": "11052199",
+      "date": "Jan-19-04 01:48 PM PDT",
+      "subject": "how do i get more land on my courses",
+      "body_html": "i know that when your happiness gets to like 300 you get offered an expansion of area,  if you dont have the money to do it then, how do you go back and buy it later?\n\n<P>\nthanks, <BR>\nruss",
+      "body_text": "i know that when your happiness gets to like 300 you get offered an expansion of area, if you dont have the money to do it then, how do you go back and buy it later? thanks, russ",
+      "first_seen_capture": "20060516052823",
+      "last_seen_capture": "20070727230453",
+      "seen_in_captures": [
+        "20060516052823",
+        "20070727230453"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052823id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=158784a3155f14367d8de29006e899a0&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "2fe1ba60c6e8215563bef7c06f3ffbbe",
+      "author": "Ragnarok_jan",
+      "author_id": "10915300",
+      "date": "Jan-20-04 06:05 AM PDT",
+      "subject": "Re: how do i get more land on my courses",
+      "body_html": "Do not worry.... I.M Picky(Who is the guy granting you expansion) comes back when your fun rate rises some more and you will be able to buy more land again.... If he likes your course that is...\n\n<P>\n<BR>\nJan, Denmark",
+      "body_text": "Do not worry.... I.M Picky(Who is the guy granting you expansion) comes back when your fun rate rises some more and you will be able to buy more land again.... If he likes your course that is... Jan, Denmark",
+      "first_seen_capture": "20060516052823",
+      "last_seen_capture": "20070727230453",
+      "seen_in_captures": [
+        "20060516052823",
+        "20070727230453"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052823id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=158784a3155f14367d8de29006e899a0&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "a7817ac179049df0f784a63a49b066cd",
+      "author": "Computer_crip",
+      "author_id": "11065022",
+      "date": "Jan-21-04 04:53 PM PDT",
+      "subject": "Re: how do i get more land on my courses",
+      "body_html": "Do you know what the fun intervals are when he shows up?  I'm stuck around 2100, can't get any higher and need more land to finish.",
+      "body_text": "Do you know what the fun intervals are when he shows up? I'm stuck around 2100, can't get any higher and need more land to finish.",
+      "first_seen_capture": "20060516052823",
+      "last_seen_capture": "20070727230453",
+      "seen_in_captures": [
+        "20060516052823",
+        "20070727230453"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052823id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=158784a3155f14367d8de29006e899a0&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

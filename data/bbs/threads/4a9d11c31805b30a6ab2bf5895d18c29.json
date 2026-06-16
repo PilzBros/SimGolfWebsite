@@ -1,0 +1,60 @@
+{
+  "threadID": "4a9d11c31805b30a6ab2bf5895d18c29",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: Help! Asks for CD on game start up even though it's in the drive already!",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20070727230235",
+  "last_capture": "20070727230235",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230235",
+      "wayback_url": "https://web.archive.org/web/20070727230235id_/http://simgolf.ea.com/bbs/messages.php?threadID=4a9d11c31805b30a6ab2bf5895d18c29&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "cf102b036b4db62c2fe24eb46bc1cee7",
+      "author": "sexc_man",
+      "author_id": "11161680",
+      "date": "Feb-05-04 10:43 PM PDT",
+      "subject": "Re: Help! Asks for CD on game start up even though it's in the drive already!",
+      "body_html": "yeah the same thing happens to me come on people dose anyone and a patch or something to make us be able to play Sim golf? Ive played the demo and reckon its great and i want to be able to play the full version but i need the patch or something to do help please.",
+      "body_text": "yeah the same thing happens to me come on people dose anyone and a patch or something to make us be able to play Sim golf? Ive played the demo and reckon its great and i want to be able to play the full version but i need the patch or something to do help please.",
+      "first_seen_capture": "20070727230235",
+      "last_seen_capture": "20070727230235",
+      "seen_in_captures": [
+        "20070727230235"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20070727230235id_/http://simgolf.ea.com/bbs/messages.php?threadID=4a9d11c31805b30a6ab2bf5895d18c29&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "28058735076c6f497ddb9d30bf9905a2",
+      "author": "klg221",
+      "author_id": "11082509",
+      "date": "Jan-24-04 05:52 PM PDT",
+      "subject": "Help! Asks for CD on game start up even though it's in the drive already!",
+      "body_html": "Can anyone help??  I have installed an uninstalled numerous times and it still asks for the cd.  The same thing happened with The Sims games and i was able to find a fix for it but i can't seem to find one for simgolf that says if will fix this particular problem.",
+      "body_text": "Can anyone help?? I have installed an uninstalled numerous times and it still asks for the cd. The same thing happened with The Sims games and i was able to find a fix for it but i can't seem to find one for simgolf that says if will fix this particular problem.",
+      "first_seen_capture": "20070727230235",
+      "last_seen_capture": "20070727230235",
+      "seen_in_captures": [
+        "20070727230235"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20070727230235id_/http://simgolf.ea.com/bbs/messages.php?threadID=4a9d11c31805b30a6ab2bf5895d18c29&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

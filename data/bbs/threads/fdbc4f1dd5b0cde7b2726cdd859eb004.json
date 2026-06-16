@@ -1,0 +1,116 @@
+{
+  "threadID": "fdbc4f1dd5b0cde7b2726cdd859eb004",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Buying other courses",
+  "post_count": 4,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 3,
+  "first_capture": "20060516053113",
+  "last_capture": "20070727230143",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053113",
+      "wayback_url": "https://web.archive.org/web/20060516053113id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fdbc4f1dd5b0cde7b2726cdd859eb004&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054149",
+      "wayback_url": "https://web.archive.org/web/20060516054149id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fdbc4f1dd5b0cde7b2726cdd859eb004&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230143",
+      "wayback_url": "https://web.archive.org/web/20070727230143id_/http://simgolf.ea.com/bbs/messages.php?threadID=fdbc4f1dd5b0cde7b2726cdd859eb004&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "4c4066af8e458d68fe2cf64ed00144eb",
+      "author": "Copeland_McKinley",
+      "author_id": "10325397",
+      "date": "Oct-03-03 02:35 PM PDT",
+      "subject": "Buying other courses",
+      "body_html": "How do I transfer my money from my current course to buy another? If I can't then how do I get to buy like Jamaica for $1,000,000?  Also, where do I find the free landmarks givin to me like watermills and tar pits?",
+      "body_text": "How do I transfer my money from my current course to buy another? If I can't then how do I get to buy like Jamaica for $1,000,000? Also, where do I find the free landmarks givin to me like watermills and tar pits?",
+      "first_seen_capture": "20060516053113",
+      "last_seen_capture": "20070727230143",
+      "seen_in_captures": [
+        "20060516053113",
+        "20060516054149",
+        "20070727230143"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053113id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fdbc4f1dd5b0cde7b2726cdd859eb004&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "faa4b7ec9668d5f48a98d0313d515514",
+      "author": "popopopopopoop",
+      "author_id": "9233887",
+      "date": "Oct-04-03 11:47 AM PDT",
+      "subject": "Re: Buying other courses",
+      "body_html": "You can only have one course at a time you dumb nut and the lanmarks is somwhere at you toolbox you must just click around and you wil find it, I can't explain where it is.",
+      "body_text": "You can only have one course at a time you dumb nut and the lanmarks is somwhere at you toolbox you must just click around and you wil find it, I can't explain where it is.",
+      "first_seen_capture": "20060516053113",
+      "last_seen_capture": "20070727230143",
+      "seen_in_captures": [
+        "20060516053113",
+        "20060516054149",
+        "20070727230143"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053113id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fdbc4f1dd5b0cde7b2726cdd859eb004&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "5fd25e326d2f5adec1bb8fd6a6fc03f0",
+      "author": "zanzibel",
+      "author_id": "9968081",
+      "date": "Oct-06-03 08:37 PM PDT",
+      "subject": "Re: Buying other courses",
+      "body_html": "Your accumulated money will travel with you when you go to select a new course from the World Map. (But remember, once you leave the old course, you will not be able to return to it from the World Map.)\n\n<P>\nAs for the landmarks, there is a problem with the tarpit - a bug in the game, IIRC.  But you should be able to find the watermill, etc. using the toolbar at the bottom of the game screen.",
+      "body_text": "Your accumulated money will travel with you when you go to select a new course from the World Map. (But remember, once you leave the old course, you will not be able to return to it from the World Map.) As for the landmarks, there is a problem with the tarpit - a bug in the game, IIRC. But you should be able to find the watermill, etc. using the toolbar at the bottom of the game screen.",
+      "first_seen_capture": "20060516053113",
+      "last_seen_capture": "20070727230143",
+      "seen_in_captures": [
+        "20060516053113",
+        "20060516054149",
+        "20070727230143"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053113id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fdbc4f1dd5b0cde7b2726cdd859eb004&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "f0ef052b3559db105e7786203b7b0efa",
+      "author": "zanzibel",
+      "author_id": "9968081",
+      "date": "Oct-06-03 08:39 PM PDT",
+      "subject": "Re: Buying other courses",
+      "body_html": "popopopopopoop -- \n\n<P>\n\"you dumb nut\"?  Let's have a little civility here, please.",
+      "body_text": "popopopopopoop -- \"you dumb nut\"? Let's have a little civility here, please.",
+      "first_seen_capture": "20060516053113",
+      "last_seen_capture": "20070727230143",
+      "seen_in_captures": [
+        "20060516053113",
+        "20060516054149",
+        "20070727230143"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053113id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fdbc4f1dd5b0cde7b2726cdd859eb004&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

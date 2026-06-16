@@ -1,0 +1,67 @@
+{
+  "threadID": "7fd79650ea46784efda69697ebc850cf",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Problem",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053452",
+  "last_capture": "20070228202036",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053452",
+      "wayback_url": "https://web.archive.org/web/20060516053452id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7fd79650ea46784efda69697ebc850cf&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070228202036",
+      "wayback_url": "https://web.archive.org/web/20070228202036id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=7fd79650ea46784efda69697ebc850cf&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "fe65fb6480ebdba6306c89ff1cb1dbd0",
+      "author": "BenF1SimGolf",
+      "author_id": "8391143",
+      "date": "Nov-22-03 12:21 PM PDT",
+      "subject": "Problem",
+      "body_html": "My SimGolf game will not load up,it has the funny rectanguler box,the it goes to a black screen with just the cursor left.\n\n<P>\nAs anyone got any ideas about this?\n\n<P>\nAlso forgot to mention,i have patch 1.01 and 1.03 installed.\n\n<P>\nBenF1SimF1",
+      "body_text": "My SimGolf game will not load up,it has the funny rectanguler box,the it goes to a black screen with just the cursor left. As anyone got any ideas about this? Also forgot to mention,i have patch 1.01 and 1.03 installed. BenF1SimF1",
+      "first_seen_capture": "20060516053452",
+      "last_seen_capture": "20070228202036",
+      "seen_in_captures": [
+        "20060516053452",
+        "20070228202036"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053452id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7fd79650ea46784efda69697ebc850cf&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "id": "150022ca1aae3575202e843b57f3d9e5",
+      "author": "copter9",
+      "author_id": "10665885",
+      "date": "Nov-29-03 08:45 PM PDT",
+      "subject": "Re: Problem",
+      "body_html": "Sorry, I can't answer your question but one thing I can tell you, this place is like the abandoned houses and factories in SimCity 2000.(*if ya don't know what they look like then they are shockingly empty!) There is no hope of having it answered here. What would I reccomend? Phone tech support or ask  a question at EA's tech support area (<A HREF=\"http://www.ea.com\" TARGET=\"_blank\">http://www.ea.com</A> and click on Help tab) <BR>\nSorry, but everyones dissapointed that SimGolf wont have expansions like The Sims and SimCity 4 have. It's sad and unfortunate. <BR>\nHope this helped in a sad way..<BR>\ncopter",
+      "body_text": "Sorry, I can't answer your question but one thing I can tell you, this place is like the abandoned houses and factories in SimCity 2000.(*if ya don't know what they look like then they are shockingly empty!) There is no hope of having it answered here. What would I reccomend? Phone tech support or ask a question at EA's tech support area ( http://www.ea.com and click on Help tab) Sorry, but everyones dissapointed that SimGolf wont have expansions like The Sims and SimCity 4 have. It's sad and unfortunate. Hope this helped in a sad way.. copter",
+      "first_seen_capture": "20060516053452",
+      "last_seen_capture": "20070228202036",
+      "seen_in_captures": [
+        "20060516053452",
+        "20070228202036"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053452id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7fd79650ea46784efda69697ebc850cf&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ]
+}

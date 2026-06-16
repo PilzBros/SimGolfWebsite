@@ -1,0 +1,47 @@
+{
+  "threadID": "7d010cabab1d0fd84a02f539a80c9cdd",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "hey whats up?",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053341",
+  "last_capture": "20070228202005",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053341",
+      "wayback_url": "https://web.archive.org/web/20060516053341id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7d010cabab1d0fd84a02f539a80c9cdd&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070228202005",
+      "wayback_url": "https://web.archive.org/web/20070228202005id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=7d010cabab1d0fd84a02f539a80c9cdd&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "500a11fd1e4a9edb31584da13e95228d",
+      "author": "chsecondbaseman",
+      "author_id": "9751104",
+      "date": "Feb-14-04 09:18 AM PDT",
+      "subject": "hey whats up?",
+      "body_html": "hey whats up?",
+      "body_text": "hey whats up?",
+      "first_seen_capture": "20060516053341",
+      "last_seen_capture": "20070228202005",
+      "seen_in_captures": [
+        "20060516053341",
+        "20070228202005"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053341id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7d010cabab1d0fd84a02f539a80c9cdd&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ]
+}

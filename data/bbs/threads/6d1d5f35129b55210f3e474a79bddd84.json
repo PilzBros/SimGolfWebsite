@@ -1,0 +1,67 @@
+{
+  "threadID": "6d1d5f35129b55210f3e474a79bddd84",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "SimGolf_Patch_V103.exe Help to install'",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053010",
+  "last_capture": "20070727230112",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053010",
+      "wayback_url": "https://web.archive.org/web/20060516053010id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=6d1d5f35129b55210f3e474a79bddd84&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230112",
+      "wayback_url": "https://web.archive.org/web/20070727230112id_/http://simgolf.ea.com/bbs/messages.php?threadID=6d1d5f35129b55210f3e474a79bddd84&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "a3a44875bfe69633f6ebec6639cf79c2",
+      "author": "golfking2021",
+      "author_id": "11046210",
+      "date": "Jan-18-04 05:51 PM PDT",
+      "subject": "SimGolf_Patch_V103.exe Help to install'",
+      "body_html": "Don't understand directions to run I Have Unziped  But after that i don't understand the read me stuff and reboot for game Need Help Please",
+      "body_text": "Don't understand directions to run I Have Unziped But after that i don't understand the read me stuff and reboot for game Need Help Please",
+      "first_seen_capture": "20060516053010",
+      "last_seen_capture": "20070727230112",
+      "seen_in_captures": [
+        "20060516053010",
+        "20070727230112"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053010id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=6d1d5f35129b55210f3e474a79bddd84&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "516d0e485a399836ed9ecd40f7e4b75d",
+      "author": "phire_ball",
+      "author_id": "9936231",
+      "date": "Jan-21-04 05:25 PM PDT",
+      "subject": "Re: SimGolf_Patch_V103.exe Help to install'",
+      "body_html": "You will need to locate and enter the install directory chosen during installation.",
+      "body_text": "You will need to locate and enter the install directory chosen during installation.",
+      "first_seen_capture": "20060516053010",
+      "last_seen_capture": "20070727230112",
+      "seen_in_captures": [
+        "20060516053010",
+        "20070727230112"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053010id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=6d1d5f35129b55210f3e474a79bddd84&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

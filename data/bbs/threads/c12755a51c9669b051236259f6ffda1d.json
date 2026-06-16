@@ -1,0 +1,60 @@
+{
+  "threadID": "c12755a51c9669b051236259f6ffda1d",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "SimGolf FantasyKit",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516055243",
+  "last_capture": "20060516055243",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055243",
+      "wayback_url": "https://web.archive.org/web/20060516055243id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c12755a51c9669b051236259f6ffda1d&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "2463a050ef5efaee5adda5f570158be4",
+      "author": "AdonisDyvers",
+      "author_id": "5964439",
+      "date": "Sep-08-02 04:54 PM PDT",
+      "subject": "SimGolf FantasyKit",
+      "body_html": "I downloaded the FantasyKit but am a little unsure where the files go. The files are .gif and I do not see any other .gif files. I opened WinZip and saw a LOCATION but there was one file that said Trees & Senic, but I do not have that folder. I have a Trees and a Senic so where would the file go or all the others for that?<BR>\nThank you in advance.",
+      "body_text": "I downloaded the FantasyKit but am a little unsure where the files go. The files are .gif and I do not see any other .gif files. I opened WinZip and saw a LOCATION but there was one file that said Trees & Senic, but I do not have that folder. I have a Trees and a Senic so where would the file go or all the others for that? Thank you in advance.",
+      "first_seen_capture": "20060516055243",
+      "last_seen_capture": "20060516055243",
+      "seen_in_captures": [
+        "20060516055243"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055243id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c12755a51c9669b051236259f6ffda1d&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "id": "cb682f50d1052b13e7198ca6ce478634",
+      "author": "gdd79",
+      "author_id": "5983421",
+      "date": "Sep-08-02 08:32 PM PDT",
+      "subject": "Re: SimGolf FantasyKit",
+      "body_html": "The fansite kit is not to be placed in the SimGolf install directory.  It is merely a bunch of images that the creators of this game have bundled together for those that wish to make a \"webSITE\"  *wink wink* about the game.  \n\n<P>\nHTH<BR>\n<IMG SRC=\"images/icon_emot_wink.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">",
+      "body_text": "The fansite kit is not to be placed in the SimGolf install directory. It is merely a bunch of images that the creators of this game have bundled together for those that wish to make a \"webSITE\" *wink wink* about the game. HTH",
+      "first_seen_capture": "20060516055243",
+      "last_seen_capture": "20060516055243",
+      "seen_in_captures": [
+        "20060516055243"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055243id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c12755a51c9669b051236259f6ffda1d&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ]
+}

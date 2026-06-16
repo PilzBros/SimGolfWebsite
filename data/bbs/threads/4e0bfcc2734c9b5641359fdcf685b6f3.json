@@ -1,0 +1,60 @@
+{
+  "threadID": "4e0bfcc2734c9b5641359fdcf685b6f3",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "How do you use the patch???",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054111",
+  "last_capture": "20060516054111",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054111",
+      "wayback_url": "https://web.archive.org/web/20060516054111id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4e0bfcc2734c9b5641359fdcf685b6f3&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "e43e18bf7d87e2291d68da1f10c7a331",
+      "author": "bluedevilz11",
+      "author_id": "9693411",
+      "date": "Jul-03-03 04:19 PM PDT",
+      "subject": "How do you use the patch???",
+      "body_html": "i downloaded it already what do i do.....please help im an idiot ithink LOL",
+      "body_text": "i downloaded it already what do i do.....please help im an idiot ithink LOL",
+      "first_seen_capture": "20060516054111",
+      "last_seen_capture": "20060516054111",
+      "seen_in_captures": [
+        "20060516054111"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054111id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4e0bfcc2734c9b5641359fdcf685b6f3&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "c216777d9531f3e804b5237f68f66905",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Jul-04-03 08:57 PM PDT",
+      "subject": "Re: How do you use the patch???",
+      "body_html": "The patch is in a zip file. If you have winzip just double click on the patch file. If you installed the game with the default settings, it will unzip into the proper places. If you installed the game into another folder besides program files you will have to tell winzip where you installed it, it should ask. If you don't have winzip you can download the evaluation version for free here <A HREF=\"http://www.winzip.com\" TARGET=\"_blank\">http://www.winzip.com</A>.",
+      "body_text": "The patch is in a zip file. If you have winzip just double click on the patch file. If you installed the game with the default settings, it will unzip into the proper places. If you installed the game into another folder besides program files you will have to tell winzip where you installed it, it should ask. If you don't have winzip you can download the evaluation version for free here http://www.winzip.com .",
+      "first_seen_capture": "20060516054111",
+      "last_seen_capture": "20060516054111",
+      "seen_in_captures": [
+        "20060516054111"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054111id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4e0bfcc2734c9b5641359fdcf685b6f3&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

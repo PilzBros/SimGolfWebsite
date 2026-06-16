@@ -1,0 +1,41 @@
+{
+  "threadID": "31877cb6cd61d77ed7514a6feef81b43",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "how do i upload courses to this site",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516053614",
+  "last_capture": "20060516053614",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053614",
+      "wayback_url": "https://web.archive.org/web/20060516053614id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=31877cb6cd61d77ed7514a6feef81b43&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "0833c6133a335a51935f2a9e3e1668b6",
+      "author": "SimGolfer2008",
+      "author_id": "11434274",
+      "date": "Mar-30-04 05:28 PM PDT",
+      "subject": "how do i upload courses to this site",
+      "body_html": "yo ive got sum really good courses but i cant upload em",
+      "body_text": "yo ive got sum really good courses but i cant upload em",
+      "first_seen_capture": "20060516053614",
+      "last_seen_capture": "20060516053614",
+      "seen_in_captures": [
+        "20060516053614"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053614id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=31877cb6cd61d77ed7514a6feef81b43&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

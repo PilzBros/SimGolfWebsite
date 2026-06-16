@@ -1,0 +1,79 @@
+{
+  "threadID": "8ac1c338955cc93c38073cf7480b5fd8",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Buying New Courses",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054911",
+  "last_capture": "20060516054911",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054911",
+      "wayback_url": "https://web.archive.org/web/20060516054911id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=8ac1c338955cc93c38073cf7480b5fd8&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "14339f45bc4692a0c4966389af15a2a5",
+      "author": "Cledpham4",
+      "author_id": "10390798",
+      "date": "Oct-16-03 09:07 AM PDT",
+      "subject": "Buying New Courses",
+      "body_html": "Hello all!\n\n<P>\nWould someone please confirm something for me? I'm pretty new to the game, and on my last course, I managed to amass $1,000,000+. I went to the world map, selected a new location, and started a new course there. Then, a day or two later, I noticed that, when I highlighted the FIRST course I'd built and left for the second, I still had over $1,000,000 in the coffer at that club! Does that mean I can go to back to that club again, click on world map, and buy another resort just like that? And if that's so, doesn't that mean (conceivably) that I could go out and in over and over again, buying up clubs until I owned them all? Have I got that right? Sort of eludes the idea of working your way up each time, doesn't it?\n\n<P>\nCarl",
+      "body_text": "Hello all! Would someone please confirm something for me? I'm pretty new to the game, and on my last course, I managed to amass $1,000,000+. I went to the world map, selected a new location, and started a new course there. Then, a day or two later, I noticed that, when I highlighted the FIRST course I'd built and left for the second, I still had over $1,000,000 in the coffer at that club! Does that mean I can go to back to that club again, click on world map, and buy another resort just like that? And if that's so, doesn't that mean (conceivably) that I could go out and in over and over again, buying up clubs until I owned them all? Have I got that right? Sort of eludes the idea of working your way up each time, doesn't it? Carl",
+      "first_seen_capture": "20060516054911",
+      "last_seen_capture": "20060516054911",
+      "seen_in_captures": [
+        "20060516054911"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054911id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=8ac1c338955cc93c38073cf7480b5fd8&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "1278e46eab4fac0d785fd70a9d3eb57a",
+      "author": "Rybolton",
+      "author_id": "5951959",
+      "date": "Oct-16-03 09:56 AM PDT",
+      "subject": "Re: Buying New Courses",
+      "body_html": "Once you leave a course and buy another you cannot return to the old course unless you have a saved game.",
+      "body_text": "Once you leave a course and buy another you cannot return to the old course unless you have a saved game.",
+      "first_seen_capture": "20060516054911",
+      "last_seen_capture": "20060516054911",
+      "seen_in_captures": [
+        "20060516054911"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054911id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=8ac1c338955cc93c38073cf7480b5fd8&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "be0ec4eacb2a1499e5d25dff59655d45",
+      "author": "Cledpham4",
+      "author_id": "10390798",
+      "date": "Oct-17-03 10:29 AM PDT",
+      "subject": "Re: Buying New Courses",
+      "body_html": "Yeah, I read that in the manual. What I mean is that if I were to quit the 2nd course at some point (\"so long for now\"), Ican go right back into the 1st course at the exact same point I was at before I bought the 2nd! And still have all the same money. So all I have to do is repeat that process over and over again, and bingo! I own every resort on the map! And the game will auto-save every resort I buy every time I \"so long for now,\" so I don't even have to do that either!<BR>\nJust something I noticed.",
+      "body_text": "Yeah, I read that in the manual. What I mean is that if I were to quit the 2nd course at some point (\"so long for now\"), Ican go right back into the 1st course at the exact same point I was at before I bought the 2nd! And still have all the same money. So all I have to do is repeat that process over and over again, and bingo! I own every resort on the map! And the game will auto-save every resort I buy every time I \"so long for now,\" so I don't even have to do that either! Just something I noticed.",
+      "first_seen_capture": "20060516054911",
+      "last_seen_capture": "20060516054911",
+      "seen_in_captures": [
+        "20060516054911"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054911id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=8ac1c338955cc93c38073cf7480b5fd8&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ]
+}

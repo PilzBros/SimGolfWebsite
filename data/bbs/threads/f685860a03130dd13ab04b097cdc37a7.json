@@ -1,0 +1,60 @@
+{
+  "threadID": "f685860a03130dd13ab04b097cdc37a7",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "downloaded golfers and courses",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054201",
+  "last_capture": "20060516054201",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054201",
+      "wayback_url": "https://web.archive.org/web/20060516054201id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=f685860a03130dd13ab04b097cdc37a7&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "62e92be8eb1563e94cfa77aa01d0c958",
+      "author": "s_kiely3",
+      "author_id": "10123833",
+      "date": "Aug-24-03 09:41 AM PDT",
+      "subject": "downloaded golfers and courses",
+      "body_html": "I downloaded some golfers and courses from <A HREF=\"http://simgolf.co.uk\" TARGET=\"_blank\">http://simgolf.co.uk</A> and i cannot figure out how to unzip these files.  I saved them in the programs file themes/championship.",
+      "body_text": "I downloaded some golfers and courses from http://simgolf.co.uk and i cannot figure out how to unzip these files. I saved them in the programs file themes/championship.",
+      "first_seen_capture": "20060516054201",
+      "last_seen_capture": "20060516054201",
+      "seen_in_captures": [
+        "20060516054201"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054201id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=f685860a03130dd13ab04b097cdc37a7&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "2d3c4ce0454ea5d4ae6d0cb5a8975e50",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Sep-02-03 04:56 PM PDT",
+      "subject": "Re: downloaded golfers and courses",
+      "body_html": "You have to have winzip. If you do, all you do is double click on the file icon and unzip the file to the championship folder. If you don't, go to <A HREF=\"http://www.winzip.com\" TARGET=\"_blank\">http://www.winzip.com</A> and download their free trial.",
+      "body_text": "You have to have winzip. If you do, all you do is double click on the file icon and unzip the file to the championship folder. If you don't, go to http://www.winzip.com and download their free trial.",
+      "first_seen_capture": "20060516054201",
+      "last_seen_capture": "20060516054201",
+      "seen_in_captures": [
+        "20060516054201"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054201id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=f685860a03130dd13ab04b097cdc37a7&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "threadID": "bf2c5e35378e374e70094b73867df505",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Game \"locks\" up during play",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054145",
+  "last_capture": "20060516054145",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054145",
+      "wayback_url": "https://web.archive.org/web/20060516054145id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=bf2c5e35378e374e70094b73867df505&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "f0d612656140969e074cd921a6482957",
+      "author": "kankele",
+      "author_id": "10249633",
+      "date": "Sep-10-03 04:48 PM PDT",
+      "subject": "Game \"locks\" up during play",
+      "body_html": "While playing the game it locks up --I wait a minute and play resumes, I play for a while and it locks up --wait-- and I can play again<BR>\nAny one have any suggestions",
+      "body_text": "While playing the game it locks up --I wait a minute and play resumes, I play for a while and it locks up --wait-- and I can play again Any one have any suggestions",
+      "first_seen_capture": "20060516054145",
+      "last_seen_capture": "20060516054145",
+      "seen_in_captures": [
+        "20060516054145"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054145id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=bf2c5e35378e374e70094b73867df505&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "c18156cf616c43f4e7e8aa4bb862263b",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Sep-13-03 08:27 AM PDT",
+      "subject": "Re: Game \"locks\" up during play",
+      "body_html": "If you have more than 20 saved games, delete some of them. I try to keep them down to 5 or 10.",
+      "body_text": "If you have more than 20 saved games, delete some of them. I try to keep them down to 5 or 10.",
+      "first_seen_capture": "20060516054145",
+      "last_seen_capture": "20060516054145",
+      "seen_in_captures": [
+        "20060516054145"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054145id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=bf2c5e35378e374e70094b73867df505&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

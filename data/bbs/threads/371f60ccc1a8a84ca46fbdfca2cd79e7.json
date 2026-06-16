@@ -1,0 +1,60 @@
+{
+  "threadID": "371f60ccc1a8a84ca46fbdfca2cd79e7",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Money Code!!!",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054845",
+  "last_capture": "20060516054845",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054845",
+      "wayback_url": "https://web.archive.org/web/20060516054845id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=371f60ccc1a8a84ca46fbdfca2cd79e7&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "e6edad328d689f3b7a56c5907cd0c1ef",
+      "author": "zulu090",
+      "author_id": "9496127",
+      "date": "May-13-03 08:28 PM PDT",
+      "subject": "Money Code!!!",
+      "body_html": "To use this code all you have to do is hold shift down and press the equal button this button can be used anytime and repedily so you can have infinite money!!!",
+      "body_text": "To use this code all you have to do is hold shift down and press the equal button this button can be used anytime and repedily so you can have infinite money!!!",
+      "first_seen_capture": "20060516054845",
+      "last_seen_capture": "20060516054845",
+      "seen_in_captures": [
+        "20060516054845"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054845id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=371f60ccc1a8a84ca46fbdfca2cd79e7&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "8055806c6e7306099cb22264064c8932",
+      "author": "haZe_HFT",
+      "author_id": "9603620",
+      "date": "May-30-03 08:45 PM PDT",
+      "subject": "Re: Money Code!!!",
+      "body_html": "now you have all the money you want, build us a worth-while course with it.",
+      "body_text": "now you have all the money you want, build us a worth-while course with it.",
+      "first_seen_capture": "20060516054845",
+      "last_seen_capture": "20060516054845",
+      "seen_in_captures": [
+        "20060516054845"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054845id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=371f60ccc1a8a84ca46fbdfca2cd79e7&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ]
+}

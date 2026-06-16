@@ -1,0 +1,47 @@
+{
+  "threadID": "18da095fd0f592f6517ae1a5ba2f5aec",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "imagitnary holes???",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516052925",
+  "last_capture": "20070727230132",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516052925",
+      "wayback_url": "https://web.archive.org/web/20060516052925id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=18da095fd0f592f6517ae1a5ba2f5aec&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230132",
+      "wayback_url": "https://web.archive.org/web/20070727230132id_/http://simgolf.ea.com/bbs/messages.php?threadID=18da095fd0f592f6517ae1a5ba2f5aec&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "538669f1b885ab8d373e9c7b609a1dd1",
+      "author": "jc_dragon0",
+      "author_id": "11346729",
+      "date": "Mar-10-04 07:36 AM PDT",
+      "subject": "imagitnary holes???",
+      "body_html": "hi i need help i want to play a tournament and it sais i need more than nine imaginary holes what is an imaginary holes and how do i get them??? please reply i am desperate",
+      "body_text": "hi i need help i want to play a tournament and it sais i need more than nine imaginary holes what is an imaginary holes and how do i get them??? please reply i am desperate",
+      "first_seen_capture": "20060516052925",
+      "last_seen_capture": "20070727230132",
+      "seen_in_captures": [
+        "20060516052925",
+        "20070727230132"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052925id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=18da095fd0f592f6517ae1a5ba2f5aec&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "threadID": "e14ec7461dbff09ed8446fb8cc3e719d",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Course design",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516053646",
+  "last_capture": "20060516053646",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053646",
+      "wayback_url": "https://web.archive.org/web/20060516053646id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=e14ec7461dbff09ed8446fb8cc3e719d&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "b57da6e6466fb391f7b1008dc1e306d1",
+      "author": "Tigermarco",
+      "author_id": "9005478",
+      "date": "Mar-21-03 11:21 PM PDT",
+      "subject": "Course design",
+      "body_html": "- how to make a classic hole ?<BR>\n- how to play a grand slam course ?",
+      "body_text": "- how to make a classic hole ? - how to play a grand slam course ?",
+      "first_seen_capture": "20060516053646",
+      "last_seen_capture": "20060516053646",
+      "seen_in_captures": [
+        "20060516053646"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053646id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=e14ec7461dbff09ed8446fb8cc3e719d&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "bfd874a37c834dce4d61ea1acde67435",
+      "author": "simjez",
+      "author_id": "6531850",
+      "date": "Mar-23-03 05:02 PM PDT",
+      "subject": "Re: Course design",
+      "body_html": "All is revealed in the free guide at <A HREF=\"http://www.simgolfer.co.uk/downloadfiles.html#guide\" TARGET=\"_blank\">http://www.simgolfer.co.uk/downloadfiles.html#guide</A>\n\n<P>\nHTH - Simjez",
+      "body_text": "All is revealed in the free guide at http://www.simgolfer.co.uk/downloadfiles.html#guide HTH - Simjez",
+      "first_seen_capture": "20060516053646",
+      "last_seen_capture": "20060516053646",
+      "seen_in_captures": [
+        "20060516053646"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053646id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=e14ec7461dbff09ed8446fb8cc3e719d&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

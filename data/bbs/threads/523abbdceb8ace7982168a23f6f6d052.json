@@ -1,0 +1,60 @@
+{
+  "threadID": "523abbdceb8ace7982168a23f6f6d052",
+  "directoryID": "65",
+  "category": "Story Room",
+  "title": "SimGolf BBS - Messages",
+  "subject": "What's the thing with love stories...?",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516053221",
+  "last_capture": "20060516053221",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053221",
+      "wayback_url": "https://web.archive.org/web/20060516053221id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=523abbdceb8ace7982168a23f6f6d052&directoryID=65&startRow=1&openItemID=item.65"
+    }
+  ],
+  "posts": [
+    {
+      "id": "26024f91c3c3501e191bc1a4a43e5f76",
+      "author": "MortenMolf",
+      "author_id": "7194564",
+      "date": "Jul-29-02 12:17 PM PDT",
+      "subject": "What's the thing with love stories...?",
+      "body_html": "The manual states that \"If the story is a successful love story, you receive a special love bench on your course to commemorate the occasion\". I don't think I've had a successful love story in my full version, but when I played the demo, benches did tend to turn into white fragile things all the time. Are those the love benches? And do they do anything but being a wistful remembrance?",
+      "body_text": "The manual states that \"If the story is a successful love story, you receive a special love bench on your course to commemorate the occasion\". I don't think I've had a successful love story in my full version, but when I played the demo, benches did tend to turn into white fragile things all the time. Are those the love benches? And do they do anything but being a wistful remembrance?",
+      "first_seen_capture": "20060516053221",
+      "last_seen_capture": "20060516053221",
+      "seen_in_captures": [
+        "20060516053221"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053221id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=523abbdceb8ace7982168a23f6f6d052&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "id": "6c7bf27f503516d2db4f09ce3f0c88b9",
+      "author": "GolfMasterHomegrown",
+      "author_id": "6406354",
+      "date": "Jul-30-02 03:33 AM PDT",
+      "subject": "Re: What's the thing with love stories...?",
+      "body_html": "Yes, the white benches are the love benches.  Unfortunately, you don't get them any more.  One of the patches reworked the way Ivana grants monuments and it affected the Love Benches, Tar Pits and Oriental Gardens adversely.  You can still get a love bench by combining ordinary benches with scenic trees.  Try some different combinations and see what you get. <IMG SRC=\"images/icon_emot_wink.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">",
+      "body_text": "Yes, the white benches are the love benches. Unfortunately, you don't get them any more. One of the patches reworked the way Ivana grants monuments and it affected the Love Benches, Tar Pits and Oriental Gardens adversely. You can still get a love bench by combining ordinary benches with scenic trees. Try some different combinations and see what you get.",
+      "first_seen_capture": "20060516053221",
+      "last_seen_capture": "20060516053221",
+      "seen_in_captures": [
+        "20060516053221"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053221id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=523abbdceb8ace7982168a23f6f6d052&directoryID=65&startRow=1&openItemID=item.65"
+    }
+  ]
+}

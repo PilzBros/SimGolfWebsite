@@ -1,0 +1,67 @@
+{
+  "threadID": "96e1b3782137349cddf5f9c1e6e33f36",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "cheats for simgolf",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516052833",
+  "last_capture": "20070727230633",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516052833",
+      "wayback_url": "https://web.archive.org/web/20060516052833id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=96e1b3782137349cddf5f9c1e6e33f36&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230633",
+      "wayback_url": "https://web.archive.org/web/20070727230633id_/http://simgolf.ea.com/bbs/messages.php?threadID=96e1b3782137349cddf5f9c1e6e33f36&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "3e23a63a3c33025aa8b1cb87ca767796",
+      "author": "camigue",
+      "author_id": "10761056",
+      "date": "Feb-07-04 01:28 PM PDT",
+      "subject": "cheats for simgolf",
+      "body_html": "does anyone know cheats that WORK for this game? thanks",
+      "body_text": "does anyone know cheats that WORK for this game? thanks",
+      "first_seen_capture": "20060516052833",
+      "last_seen_capture": "20070727230633",
+      "seen_in_captures": [
+        "20060516052833",
+        "20070727230633"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052833id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=96e1b3782137349cddf5f9c1e6e33f36&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "49112b09541b3b2e10bb3e7821d75620",
+      "author": "chsecondbaseman",
+      "author_id": "9751104",
+      "date": "Feb-13-04 01:41 PM PDT",
+      "subject": "Re: cheats for simgolf",
+      "body_html": "To get more money hold shift and = and it will give you move money",
+      "body_text": "To get more money hold shift and = and it will give you move money",
+      "first_seen_capture": "20060516052833",
+      "last_seen_capture": "20070727230633",
+      "seen_in_captures": [
+        "20060516052833",
+        "20070727230633"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052833id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=96e1b3782137349cddf5f9c1e6e33f36&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

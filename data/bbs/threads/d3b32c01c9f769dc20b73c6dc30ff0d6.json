@@ -1,0 +1,53 @@
+{
+  "threadID": "d3b32c01c9f769dc20b73c6dc30ff0d6",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "SimGolf Resource",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 3,
+  "first_capture": "20060516053431",
+  "last_capture": "20070727225506",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053431",
+      "wayback_url": "https://web.archive.org/web/20060516053431id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d3b32c01c9f769dc20b73c6dc30ff0d6&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070228202307",
+      "wayback_url": "https://web.archive.org/web/20070228202307id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=d3b32c01c9f769dc20b73c6dc30ff0d6&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727225506",
+      "wayback_url": "https://web.archive.org/web/20070727225506id_/http://simgolf.ea.com/bbs/messages.php?threadID=d3b32c01c9f769dc20b73c6dc30ff0d6&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "cdc900dd4b716f2bcf3b3072bcd40a69",
+      "author": "Gregez1986",
+      "author_id": "6467997",
+      "date": "Dec-11-03 08:24 PM PDT",
+      "subject": "SimGolf Resource",
+      "body_html": "SimGolf Resource is the newest (and probably will be the last) site for SimGolf. We are looking for original articles and downloads. Check it out at:\n\n<P>\n<A HREF=\"http://okiville.simresource.net/sgr/index.html\" TARGET=\"_blank\">http://okiville.simresource.net/sgr/index.html</A>\n\n<P>\nIf you want to submit something someone else made, could you please make sure you give them due credit. Sorry that the URL is so long. I tried going with GeoCities, but my code conflicted with theirs and the page came up white and blank. Also, make sure you tell me how to improve the site.",
+      "body_text": "SimGolf Resource is the newest (and probably will be the last) site for SimGolf. We are looking for original articles and downloads. Check it out at: http://okiville.simresource.net/sgr/index.html If you want to submit something someone else made, could you please make sure you give them due credit. Sorry that the URL is so long. I tried going with GeoCities, but my code conflicted with theirs and the page came up white and blank. Also, make sure you tell me how to improve the site.",
+      "first_seen_capture": "20060516053431",
+      "last_seen_capture": "20070727225506",
+      "seen_in_captures": [
+        "20060516053431",
+        "20070228202307",
+        "20070727225506"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053431id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d3b32c01c9f769dc20b73c6dc30ff0d6&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ]
+}

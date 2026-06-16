@@ -1,0 +1,47 @@
+{
+  "threadID": "ecd0f2630c54bb0d84e47ec5210a8eb9",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Squid Slide",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053147",
+  "last_capture": "20070727230531",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053147",
+      "wayback_url": "https://web.archive.org/web/20060516053147id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=ecd0f2630c54bb0d84e47ec5210a8eb9&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230531",
+      "wayback_url": "https://web.archive.org/web/20070727230531id_/http://simgolf.ea.com/bbs/messages.php?threadID=ecd0f2630c54bb0d84e47ec5210a8eb9&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "c5b62a649132ba4b69787213f3c2c542",
+      "author": "StanWorksGolf",
+      "author_id": "11307362",
+      "date": "Mar-01-04 05:04 PM PDT",
+      "subject": "Squid Slide",
+      "body_html": "How do I find the Squid Slide, and how do I place it into my course.",
+      "body_text": "How do I find the Squid Slide, and how do I place it into my course.",
+      "first_seen_capture": "20060516053147",
+      "last_seen_capture": "20070727230531",
+      "seen_in_captures": [
+        "20060516053147",
+        "20070727230531"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053147id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=ecd0f2630c54bb0d84e47ec5210a8eb9&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

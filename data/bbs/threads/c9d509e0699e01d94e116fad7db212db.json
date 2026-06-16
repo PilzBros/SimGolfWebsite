@@ -1,0 +1,79 @@
+{
+  "threadID": "c9d509e0699e01d94e116fad7db212db",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: Ideal length of holes",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516053654",
+  "last_capture": "20060516053654",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053654",
+      "wayback_url": "https://web.archive.org/web/20060516053654id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c9d509e0699e01d94e116fad7db212db&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "7cc726d2d53e485c200a33a3591dc6a3",
+      "author": "SR567",
+      "author_id": "11293572",
+      "date": "Feb-28-04 12:39 PM PDT",
+      "subject": "Re: Ideal length of holes",
+      "body_html": "My experience:\n\n<P>\nPar 3:  135 - 195.  Have 2 short, 2 long in each course.<BR>\nPar 4:  335 - 415.  Again, mix it up.  Make shorter holes more challenging around the green. <BR>\nPar 5:  475 - 535.",
+      "body_text": "My experience: Par 3: 135 - 195. Have 2 short, 2 long in each course. Par 4: 335 - 415. Again, mix it up. Make shorter holes more challenging around the green. Par 5: 475 - 535.",
+      "first_seen_capture": "20060516053654",
+      "last_seen_capture": "20060516053654",
+      "seen_in_captures": [
+        "20060516053654"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053654id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c9d509e0699e01d94e116fad7db212db&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "ec8575d19b773e89aa0609dc29796ecf",
+      "author": "shreevejames",
+      "author_id": "10954449",
+      "date": "Jan-08-04 06:56 AM PDT",
+      "subject": "Ideal length of holes",
+      "body_html": "What are the ideal lengths of par 3. par 4 and par 5 holes?",
+      "body_text": "What are the ideal lengths of par 3. par 4 and par 5 holes?",
+      "first_seen_capture": "20060516053654",
+      "last_seen_capture": "20060516053654",
+      "seen_in_captures": [
+        "20060516053654"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053654id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c9d509e0699e01d94e116fad7db212db&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "3751678f7ec664b5d8135b5db6b5d844",
+      "author": "dickpierce",
+      "author_id": "1993049",
+      "date": "Jan-09-04 06:25 AM PDT",
+      "subject": "Re: Ideal length of holes",
+      "body_html": "par3 125-175yds<BR>\npar4 350-465<BR>\npar5 475-600",
+      "body_text": "par3 125-175yds par4 350-465 par5 475-600",
+      "first_seen_capture": "20060516053654",
+      "last_seen_capture": "20060516053654",
+      "seen_in_captures": [
+        "20060516053654"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053654id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c9d509e0699e01d94e116fad7db212db&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

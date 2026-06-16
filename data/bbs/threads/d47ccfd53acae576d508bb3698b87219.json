@@ -1,0 +1,60 @@
+{
+  "threadID": "d47ccfd53acae576d508bb3698b87219",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "How do you teleport a course to the site!!!",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516053724",
+  "last_capture": "20060516053724",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053724",
+      "wayback_url": "https://web.archive.org/web/20060516053724id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d47ccfd53acae576d508bb3698b87219&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "75e48b38a9087ce294aa5eb0d49d612e",
+      "author": "EllioTPeter11",
+      "author_id": "10025209",
+      "date": "Aug-08-03 10:23 PM PDT",
+      "subject": "How do you teleport a course to the site!!!",
+      "body_html": "Hey,<BR>\nthis is elliot. i need to no how to send a course to the site!! i have a really really good one!!!",
+      "body_text": "Hey, this is elliot. i need to no how to send a course to the site!! i have a really really good one!!!",
+      "first_seen_capture": "20060516053724",
+      "last_seen_capture": "20060516053724",
+      "seen_in_captures": [
+        "20060516053724"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053724id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d47ccfd53acae576d508bb3698b87219&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "0523462055e5f9176a9695185e907d8b",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Aug-15-03 10:57 PM PDT",
+      "subject": "Re: How do you teleport a course to the site!!!",
+      "body_html": "Go to the Exchange area and click on Upload Course. Good luck, you will need it, The teleporter doesn't work 90% of the time. It will tell you that you have to be product registered even though you are.",
+      "body_text": "Go to the Exchange area and click on Upload Course. Good luck, you will need it, The teleporter doesn't work 90% of the time. It will tell you that you have to be product registered even though you are.",
+      "first_seen_capture": "20060516053724",
+      "last_seen_capture": "20060516053724",
+      "seen_in_captures": [
+        "20060516053724"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053724id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d47ccfd53acae576d508bb3698b87219&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+{
+  "threadID": "227d9d0f1f6770fe4e0893bdc0a1f6c6",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Deleted hole while Gary was playing practice round...Now I'm stuck",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053105",
+  "last_capture": "20070727230247",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053105",
+      "wayback_url": "https://web.archive.org/web/20060516053105id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=227d9d0f1f6770fe4e0893bdc0a1f6c6&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230247",
+      "wayback_url": "https://web.archive.org/web/20070727230247id_/http://simgolf.ea.com/bbs/messages.php?threadID=227d9d0f1f6770fe4e0893bdc0a1f6c6&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "060e9a2435f6078f34a2c4cd30c489cb",
+      "author": "jkjunk",
+      "author_id": "11424887",
+      "date": "Mar-27-04 01:04 PM PDT",
+      "subject": "Deleted hole while Gary was playing practice round...Now I'm stuck",
+      "body_html": "After Gary teed off on a practice round, I deleted the tee he just hit from, before he finished the hole.\n\n<P>\nNow Gary seems to be STUCK.  It says he's playing a practice round, but he never progresses.  I now can no longer access \"host tournament\", \"play practice round\", or \"challenge other pro to a match\"\n\n<P>\nIs there any work around for this?  I'm really screwed otherwise.\n\n<P>\n--JT",
+      "body_text": "After Gary teed off on a practice round, I deleted the tee he just hit from, before he finished the hole. Now Gary seems to be STUCK. It says he's playing a practice round, but he never progresses. I now can no longer access \"host tournament\", \"play practice round\", or \"challenge other pro to a match\" Is there any work around for this? I'm really screwed otherwise. --JT",
+      "first_seen_capture": "20060516053105",
+      "last_seen_capture": "20070727230247",
+      "seen_in_captures": [
+        "20060516053105",
+        "20070727230247"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053105id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=227d9d0f1f6770fe4e0893bdc0a1f6c6&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "ff37452dbaa2da3ac8510691d27ff53c",
+      "author": "thetaynors",
+      "author_id": "11399989",
+      "date": "Mar-27-04 06:07 PM PDT",
+      "subject": "Re: Deleted hole while Gary was playing practice round...Now I'm stuck",
+      "body_html": "go to end match or tournament and tell me if that works",
+      "body_text": "go to end match or tournament and tell me if that works",
+      "first_seen_capture": "20060516053105",
+      "last_seen_capture": "20070727230247",
+      "seen_in_captures": [
+        "20060516053105",
+        "20070727230247"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053105id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=227d9d0f1f6770fe4e0893bdc0a1f6c6&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

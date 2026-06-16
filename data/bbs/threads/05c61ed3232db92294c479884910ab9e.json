@@ -1,0 +1,60 @@
+{
+  "threadID": "05c61ed3232db92294c479884910ab9e",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Imagination",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516053637",
+  "last_capture": "20060516053637",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053637",
+      "wayback_url": "https://web.archive.org/web/20060516053637id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=05c61ed3232db92294c479884910ab9e&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "0095ead4af54cc711f5b9bbdb9070a2d",
+      "author": "Artietude",
+      "author_id": "10716027",
+      "date": "Dec-06-03 08:34 AM PDT",
+      "subject": "Imagination",
+      "body_html": "I'm trying to figure out what I need to do in order to get my imagination holes up.  I have the accuracy and Length ones down pat, but what is the imagination part?",
+      "body_text": "I'm trying to figure out what I need to do in order to get my imagination holes up. I have the accuracy and Length ones down pat, but what is the imagination part?",
+      "first_seen_capture": "20060516053637",
+      "last_seen_capture": "20060516053637",
+      "seen_in_captures": [
+        "20060516053637"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053637id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=05c61ed3232db92294c479884910ab9e&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "e82242305f885b52750c565492e55c24",
+      "author": "stineEX",
+      "author_id": "8245280",
+      "date": "Feb-21-04 01:07 PM PDT",
+      "subject": "Re: Imagination",
+      "body_html": "well i had the same issue and to tell the truth it`s this easy. you need  t o use the bunkers, water, sand, chang the terrain ar ound the h oles. make each h ole different than the  other. y ou will see.\n\n<P>\nals o using trees as  obstructi on t o the h oles.",
+      "body_text": "well i had the same issue and to tell the truth it`s this easy. you need t o use the bunkers, water, sand, chang the terrain ar ound the h oles. make each h ole different than the other. y ou will see. als o using trees as obstructi on t o the h oles.",
+      "first_seen_capture": "20060516053637",
+      "last_seen_capture": "20060516053637",
+      "seen_in_captures": [
+        "20060516053637"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053637id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=05c61ed3232db92294c479884910ab9e&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

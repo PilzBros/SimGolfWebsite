@@ -1,0 +1,41 @@
+{
+  "threadID": "8363773884e74a51c7f93be0b1bd029c",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "wheres waldo?",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054157",
+  "last_capture": "20060516054157",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054157",
+      "wayback_url": "https://web.archive.org/web/20060516054157id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=8363773884e74a51c7f93be0b1bd029c&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "03db3fcc59cb5b459ce81e94553680fd",
+      "author": "bmwx11",
+      "author_id": "10240842",
+      "date": "Sep-07-03 07:00 PM PDT",
+      "subject": "wheres waldo?",
+      "body_html": "i cant find my golfer....my \"gary golf\".....he was scheduled to play a match with paula putter and now 10 years later he is still no where to be seen, i have reached the require SGA evaluation to play a tournament and its not an option.....i can't play a match, a practice round nothing, it just has the button you press to get the profile.....",
+      "body_text": "i cant find my golfer....my \"gary golf\".....he was scheduled to play a match with paula putter and now 10 years later he is still no where to be seen, i have reached the require SGA evaluation to play a tournament and its not an option.....i can't play a match, a practice round nothing, it just has the button you press to get the profile.....",
+      "first_seen_capture": "20060516054157",
+      "last_seen_capture": "20060516054157",
+      "seen_in_captures": [
+        "20060516054157"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054157id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=8363773884e74a51c7f93be0b1bd029c&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

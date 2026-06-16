@@ -1,0 +1,67 @@
+{
+  "threadID": "5bb589cfef0c16851bec2a67462b18fd",
+  "directoryID": "65",
+  "category": "Story Room",
+  "title": "SimGolf BBS - Messages",
+  "subject": "What about a Star Wars story?",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053301",
+  "last_capture": "20070727230020",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053301",
+      "wayback_url": "https://web.archive.org/web/20060516053301id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=5bb589cfef0c16851bec2a67462b18fd&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230020",
+      "wayback_url": "https://web.archive.org/web/20070727230020id_/http://simgolf.ea.com/bbs/messages.php?threadID=5bb589cfef0c16851bec2a67462b18fd&directoryID=65&startRow=1&openItemID=item.65"
+    }
+  ],
+  "posts": [
+    {
+      "id": "38a5f95a171d86605204ff0410deddce",
+      "author": "Ickle_Ronnie",
+      "author_id": "7279806",
+      "date": "Aug-11-02 09:52 AM PDT",
+      "subject": "What about a Star Wars story?",
+      "body_html": "I've got some ideas with which I could make up a little Sci-fi golf story. Unfortunately, I don't have the know-how, so can anybody advise me?",
+      "body_text": "I've got some ideas with which I could make up a little Sci-fi golf story. Unfortunately, I don't have the know-how, so can anybody advise me?",
+      "first_seen_capture": "20060516053301",
+      "last_seen_capture": "20070727230020",
+      "seen_in_captures": [
+        "20060516053301",
+        "20070727230020"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053301id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=5bb589cfef0c16851bec2a67462b18fd&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "id": "130d0d733c39d2dbf6f9f931d4ae74f1",
+      "author": "golfer_bunny",
+      "author_id": "5841221",
+      "date": "Aug-11-02 11:11 PM PDT",
+      "subject": "Re: What about a Star Wars story?",
+      "body_html": "Ok so you wanna make a story....Well you could either write it out in notepad or you could use this handy little tool hosted on <A HREF=\"http://www.simgolfer.co.uk\" TARGET=\"_blank\">http://www.simgolfer.co.uk</A> (the best fansite)<BR>\ndirect download from <A HREF=\"http://www.simgolfer.co.uk/stories/StoryWriter-0-92.zip\" TARGET=\"_blank\">http://www.simgolfer.co.uk/stories/StoryWriter-0-92.zip</A> - made by Mike Douglas btw<BR>\nNote: At simgolfer.co.uk there are also downloadable stories and decent courses, as well as a link to<BR>\npub31.ezboard.com/bsimgolf (The best simgolf forums)\n\n<P>",
+      "body_text": "Ok so you wanna make a story....Well you could either write it out in notepad or you could use this handy little tool hosted on http://www.simgolfer.co.uk (the best fansite) direct download from http://www.simgolfer.co.uk/stories/StoryWriter-0-92.zip - made by Mike Douglas btw Note: At simgolfer.co.uk there are also downloadable stories and decent courses, as well as a link to pub31.ezboard.com/bsimgolf (The best simgolf forums)",
+      "first_seen_capture": "20060516053301",
+      "last_seen_capture": "20070727230020",
+      "seen_in_captures": [
+        "20060516053301",
+        "20070727230020"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053301id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=5bb589cfef0c16851bec2a67462b18fd&directoryID=65&startRow=1&openItemID=item.65"
+    }
+  ]
+}

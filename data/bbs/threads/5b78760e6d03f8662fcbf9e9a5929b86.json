@@ -1,0 +1,67 @@
+{
+  "threadID": "5b78760e6d03f8662fcbf9e9a5929b86",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "where do I put the patches",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20070302054309",
+  "last_capture": "20070727225339",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070302054309",
+      "wayback_url": "https://web.archive.org/web/20070302054309id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=5b78760e6d03f8662fcbf9e9a5929b86&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727225339",
+      "wayback_url": "https://web.archive.org/web/20070727225339id_/http://simgolf.ea.com/bbs/messages.php?threadID=5b78760e6d03f8662fcbf9e9a5929b86&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "eb4cd6f1ab23126431a522575a04fb48",
+      "author": "thetaynors",
+      "author_id": "11399989",
+      "date": "Mar-27-04 06:26 PM PST",
+      "subject": "where do I put the patches",
+      "body_html": "when I down load a patch where do I put it",
+      "body_text": "when I down load a patch where do I put it",
+      "first_seen_capture": "20070302054309",
+      "last_seen_capture": "20070727225339",
+      "seen_in_captures": [
+        "20070302054309",
+        "20070727225339"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20070302054309id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=5b78760e6d03f8662fcbf9e9a5929b86&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "id": "1b5dd2e053a889d54c41c04578fa9913",
+      "author": "Gregez1986",
+      "author_id": "6467997",
+      "date": "Mar-28-04 01:03 PM PST",
+      "subject": "Re: where do I put the patches",
+      "body_html": "Double click on  the patch. Extract the contents of the patch to the base directory of SimGolf. By default, this is<BR>\nC:\\Program Files\\EA Games\\Firaxis Games\\Sid Meiers SimGolf<BR>\nUsually, you just have to click on 'Unzip' and it will install the patch into the right directory.<BR>\nYou might have to browse within WinZip if it is the wrong directory.",
+      "body_text": "Double click on the patch. Extract the contents of the patch to the base directory of SimGolf. By default, this is C:\\Program Files\\EA Games\\Firaxis Games\\Sid Meiers SimGolf Usually, you just have to click on 'Unzip' and it will install the patch into the right directory. You might have to browse within WinZip if it is the wrong directory.",
+      "first_seen_capture": "20070302054309",
+      "last_seen_capture": "20070727225339",
+      "seen_in_captures": [
+        "20070302054309",
+        "20070727225339"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20070302054309id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=5b78760e6d03f8662fcbf9e9a5929b86&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ]
+}

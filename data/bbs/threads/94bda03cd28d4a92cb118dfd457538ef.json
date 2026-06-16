@@ -1,0 +1,79 @@
+{
+  "threadID": "94bda03cd28d4a92cb118dfd457538ef",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "IM Picky",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054118",
+  "last_capture": "20060516054118",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054118",
+      "wayback_url": "https://web.archive.org/web/20060516054118id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=94bda03cd28d4a92cb118dfd457538ef&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "1a0bc4182c04788f206032c174ecbd91",
+      "author": "Clappers66",
+      "author_id": "10146305",
+      "date": "Aug-30-03 06:48 AM PDT",
+      "subject": "IM Picky",
+      "body_html": "Does IM Picky visit every resort that you build a course on? I've built one and have loads of money, so bought some land is Wales and built a course. He hasn't visited yet and the highglighted boundaries that show the extra available land are not appearing. Any ideas?",
+      "body_text": "Does IM Picky visit every resort that you build a course on? I've built one and have loads of money, so bought some land is Wales and built a course. He hasn't visited yet and the highglighted boundaries that show the extra available land are not appearing. Any ideas?",
+      "first_seen_capture": "20060516054118",
+      "last_seen_capture": "20060516054118",
+      "seen_in_captures": [
+        "20060516054118"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054118id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=94bda03cd28d4a92cb118dfd457538ef&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "f03992256d43bbeaadcce79bd368ba82",
+      "author": "camelot_de",
+      "author_id": "8286563",
+      "date": "Aug-30-03 09:03 AM PDT",
+      "subject": "Re: IM Picky",
+      "body_html": "Picky will only appear when your fun rating reaches a certain level.  If your fun level is too low and your golfers not so happy then Picky wont turn up.  Always keep a watch on your fun level to make sure that it isnt dropping too much.  When the fun level gets to a certain number then Picky will turn up at whatever course you are actively building.",
+      "body_text": "Picky will only appear when your fun rating reaches a certain level. If your fun level is too low and your golfers not so happy then Picky wont turn up. Always keep a watch on your fun level to make sure that it isnt dropping too much. When the fun level gets to a certain number then Picky will turn up at whatever course you are actively building.",
+      "first_seen_capture": "20060516054118",
+      "last_seen_capture": "20060516054118",
+      "seen_in_captures": [
+        "20060516054118"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054118id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=94bda03cd28d4a92cb118dfd457538ef&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "8742acfb3c2b9a6739cbfef69b5edf7d",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Sep-02-03 05:00 PM PDT",
+      "subject": "Re: IM Picky",
+      "body_html": "Usually when you buy another peice of property, you get the entire plot. There is nothing left to sell.",
+      "body_text": "Usually when you buy another peice of property, you get the entire plot. There is nothing left to sell.",
+      "first_seen_capture": "20060516054118",
+      "last_seen_capture": "20060516054118",
+      "seen_in_captures": [
+        "20060516054118"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054118id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=94bda03cd28d4a92cb118dfd457538ef&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

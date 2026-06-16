@@ -1,0 +1,47 @@
+{
+  "threadID": "3a1b8d311e96198889f76d2967c7d561",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "how to put pctures on game",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516052946",
+  "last_capture": "20070727230326",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516052946",
+      "wayback_url": "https://web.archive.org/web/20060516052946id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3a1b8d311e96198889f76d2967c7d561&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230326",
+      "wayback_url": "https://web.archive.org/web/20070727230326id_/http://simgolf.ea.com/bbs/messages.php?threadID=3a1b8d311e96198889f76d2967c7d561&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "7bde90bbeb33f553890547be1c35e19d",
+      "author": "murfsgolf",
+      "author_id": "10857684",
+      "date": "Dec-27-03 12:21 AM PDT",
+      "subject": "how to put pctures on game",
+      "body_html": "I'm trying to spice pics to game and am having problems Any advice?<BR>\nPat",
+      "body_text": "I'm trying to spice pics to game and am having problems Any advice? Pat",
+      "first_seen_capture": "20060516052946",
+      "last_seen_capture": "20070727230326",
+      "seen_in_captures": [
+        "20060516052946",
+        "20070727230326"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052946id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3a1b8d311e96198889f76d2967c7d561&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

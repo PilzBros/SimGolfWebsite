@@ -1,0 +1,67 @@
+{
+  "threadID": "b7b05d12505e372271b673a59ecd62a1",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "A few questions from a new player",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053400",
+  "last_capture": "20070301063609",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053400",
+      "wayback_url": "https://web.archive.org/web/20060516053400id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=b7b05d12505e372271b673a59ecd62a1&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070301063609",
+      "wayback_url": "https://web.archive.org/web/20070301063609id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=b7b05d12505e372271b673a59ecd62a1&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "14294dc10594bfc368f4ee7fec474621",
+      "author": "skycutter",
+      "author_id": "4038262",
+      "date": "Apr-04-04 08:39 PM PDT",
+      "subject": "A few questions from a new player",
+      "body_html": "Hi all.\n\n<P>\nI bought a copy of the jewelcase version of SimGolf last week and I've been playing it all weekend. Lots of fun! I can't understand why I never bought it until now.\n\n<P>\nAnyway, I get the impression that I've missed out on the SimGolfer web site. Sounds like it had a lot of good stuff.\n\n<P>\nIs there a way to edit the bio of your *.pro golfers?<BR>\nCan you create/edit the *.chr characters for themes (or are they the same as the *.pro files but with a different extension)?<BR>\nWere there any thrid party editors for this sort of thing?\n\n<P>\n<BR>\nThanks",
+      "body_text": "Hi all. I bought a copy of the jewelcase version of SimGolf last week and I've been playing it all weekend. Lots of fun! I can't understand why I never bought it until now. Anyway, I get the impression that I've missed out on the SimGolfer web site. Sounds like it had a lot of good stuff. Is there a way to edit the bio of your *.pro golfers? Can you create/edit the *.chr characters for themes (or are they the same as the *.pro files but with a different extension)? Were there any thrid party editors for this sort of thing? Thanks",
+      "first_seen_capture": "20060516053400",
+      "last_seen_capture": "20070301063609",
+      "seen_in_captures": [
+        "20060516053400",
+        "20070301063609"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053400id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=b7b05d12505e372271b673a59ecd62a1&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "id": "51a35f2f2a31b41d32a8246cd89d52a8",
+      "author": "Gregez1986",
+      "author_id": "6467997",
+      "date": "Apr-06-04 07:07 PM PDT",
+      "subject": "Re: A few questions from a new player",
+      "body_html": "There was a story editor written by someone. I can't think of any other tools that were released. Characters are different from pros. You can edit characters from within the game. You have to edit pros and celebrities from their respective files. To create a new theme, just create a new folder within the 'Themes' folder, and call this folder what you want the name of the theme to be, eg. 'Greg', or whatever. In SimGolf, pick your theme and start a new course. You can create new characters and save them, and they will be saved within your theme. If you want the story editor let me know.",
+      "body_text": "There was a story editor written by someone. I can't think of any other tools that were released. Characters are different from pros. You can edit characters from within the game. You have to edit pros and celebrities from their respective files. To create a new theme, just create a new folder within the 'Themes' folder, and call this folder what you want the name of the theme to be, eg. 'Greg', or whatever. In SimGolf, pick your theme and start a new course. You can create new characters and save them, and they will be saved within your theme. If you want the story editor let me know.",
+      "first_seen_capture": "20060516053400",
+      "last_seen_capture": "20070301063609",
+      "seen_in_captures": [
+        "20060516053400",
+        "20070301063609"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053400id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=b7b05d12505e372271b673a59ecd62a1&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ]
+}

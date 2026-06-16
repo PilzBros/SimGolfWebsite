@@ -1,0 +1,60 @@
+{
+  "threadID": "943f9910ca4f49008b584fe4fcc305e1",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "new course",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20070302054422",
+  "last_capture": "20070302054422",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070302054422",
+      "wayback_url": "https://web.archive.org/web/20070302054422id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=943f9910ca4f49008b584fe4fcc305e1&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "aed99d5ed87eb1918e05a060112c9236",
+      "author": "simsoccer5",
+      "author_id": "11182387",
+      "date": "Feb-10-04 11:25 PM PST",
+      "subject": "new course",
+      "body_html": "hi all, i just put my first course out to down load. um if you guys\\gals wouldn't mind playing it and telling me what you think I would appreciate the help. its called \"Prime Time Pines Championship\". \n\n<P>\nthank you",
+      "body_text": "hi all, i just put my first course out to down load. um if you guys\\gals wouldn't mind playing it and telling me what you think I would appreciate the help. its called \"Prime Time Pines Championship\". thank you",
+      "first_seen_capture": "20070302054422",
+      "last_seen_capture": "20070302054422",
+      "seen_in_captures": [
+        "20070302054422"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20070302054422id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=943f9910ca4f49008b584fe4fcc305e1&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "id": "d0e6e593948ed6eac024505f3fe23a7c",
+      "author": "snoopy_rv",
+      "author_id": "10117850",
+      "date": "Feb-12-04 10:57 AM PST",
+      "subject": "Re: new course",
+      "body_html": "Hi! I will check it out!\n\n<P>\nHow can I put my courses on here for others to download?",
+      "body_text": "Hi! I will check it out! How can I put my courses on here for others to download?",
+      "first_seen_capture": "20070302054422",
+      "last_seen_capture": "20070302054422",
+      "seen_in_captures": [
+        "20070302054422"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20070302054422id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=943f9910ca4f49008b584fe4fcc305e1&directoryID=63&startRow=1&openItemID=item.63"
+    }
+  ]
+}

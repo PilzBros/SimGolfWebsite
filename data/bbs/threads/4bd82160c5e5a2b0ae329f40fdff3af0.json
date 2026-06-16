@@ -1,0 +1,79 @@
+{
+  "threadID": "4bd82160c5e5a2b0ae329f40fdff3af0",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Question on designing",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516055421",
+  "last_capture": "20060516055421",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516055421",
+      "wayback_url": "https://web.archive.org/web/20060516055421id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4bd82160c5e5a2b0ae329f40fdff3af0&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "d9bb73a6e82f7cd1e3f5b2b6402c1cfa",
+      "author": "lackoftalent",
+      "author_id": "7101628",
+      "date": "Jan-21-03 01:13 PM PDT",
+      "subject": "Question on designing",
+      "body_html": "Do the designers use sandbox mode or standard mode, and does anyone use this board anymore.",
+      "body_text": "Do the designers use sandbox mode or standard mode, and does anyone use this board anymore.",
+      "first_seen_capture": "20060516055421",
+      "last_seen_capture": "20060516055421",
+      "seen_in_captures": [
+        "20060516055421"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055421id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4bd82160c5e5a2b0ae329f40fdff3af0&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "95b5edadb054cb91b6e982a40032db35",
+      "author": "GolfMasterHomegrown",
+      "author_id": "6406354",
+      "date": "Jan-23-03 01:11 AM PDT",
+      "subject": "Re: Question on designing",
+      "body_html": "It really is just a matter of taste.  Sandbox allows for more freedom and faster building because money just isn't an issue.  While others would say it just isn't fun unless it's a challenge.  Whatever floats your boat.\n\n<P>\nSimGolf has been marked down to $20 in my area.  That indicates it's already a \"bargain\" (read older) game.  People have just moved on.  I mean, there's only so many golf courses you can build. :)",
+      "body_text": "It really is just a matter of taste. Sandbox allows for more freedom and faster building because money just isn't an issue. While others would say it just isn't fun unless it's a challenge. Whatever floats your boat. SimGolf has been marked down to $20 in my area. That indicates it's already a \"bargain\" (read older) game. People have just moved on. I mean, there's only so many golf courses you can build. :)",
+      "first_seen_capture": "20060516055421",
+      "last_seen_capture": "20060516055421",
+      "seen_in_captures": [
+        "20060516055421"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055421id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4bd82160c5e5a2b0ae329f40fdff3af0&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "9c7addf8c44c2fb875f25bdeb4483139",
+      "author": "darkflight",
+      "author_id": "9836164",
+      "date": "Jul-08-03 02:41 PM PDT",
+      "subject": "How many golf courses?",
+      "body_html": "1, 000, 000+?<BR>\n>:)",
+      "body_text": "1, 000, 000+? >:)",
+      "first_seen_capture": "20060516055421",
+      "last_seen_capture": "20060516055421",
+      "seen_in_captures": [
+        "20060516055421"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055421id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4bd82160c5e5a2b0ae329f40fdff3af0&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

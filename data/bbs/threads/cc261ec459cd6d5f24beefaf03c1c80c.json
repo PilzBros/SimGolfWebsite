@@ -1,0 +1,67 @@
+{
+  "threadID": "cc261ec459cd6d5f24beefaf03c1c80c",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Help on expanding",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516052922",
+  "last_capture": "20070727230558",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516052922",
+      "wayback_url": "https://web.archive.org/web/20060516052922id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=cc261ec459cd6d5f24beefaf03c1c80c&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230558",
+      "wayback_url": "https://web.archive.org/web/20070727230558id_/http://simgolf.ea.com/bbs/messages.php?threadID=cc261ec459cd6d5f24beefaf03c1c80c&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "47b85792a5f3c9e710ada190a7771e61",
+      "author": "Ragnarok_jan",
+      "author_id": "10915300",
+      "date": "Jan-01-04 09:08 AM PDT",
+      "subject": "Help on expanding",
+      "body_html": "Hi there folks..\n\n<P>\nI have already bought all of the 9 expanding grounds, but I still need space.... Can i get more?<BR>\nThe thing is that I.M Picky still comes to play the course saying \" that i can expand if he bla bla\", but isn\u00b4t that useless if I still cannot expand more than the 9 spaces i have could from the beginning?\n\n<P>\nThanks for any replies\n\n<P>\nJan<BR>\nDenmark",
+      "body_text": "Hi there folks.. I have already bought all of the 9 expanding grounds, but I still need space.... Can i get more? The thing is that I.M Picky still comes to play the course saying \" that i can expand if he bla bla\", but isn\u00b4t that useless if I still cannot expand more than the 9 spaces i have could from the beginning? Thanks for any replies Jan Denmark",
+      "first_seen_capture": "20060516052922",
+      "last_seen_capture": "20070727230558",
+      "seen_in_captures": [
+        "20060516052922",
+        "20070727230558"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052922id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=cc261ec459cd6d5f24beefaf03c1c80c&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "8496b1fb4bc6c01b9ec1cd994bec7699",
+      "author": "Bluesbro858",
+      "author_id": "10952544",
+      "date": "Jan-13-04 01:05 PM PDT",
+      "subject": "Re: Help on expanding",
+      "body_html": "I do not believe you can get more ... just be careful as you design. Try to look a few holes ahead to best use your land.",
+      "body_text": "I do not believe you can get more ... just be careful as you design. Try to look a few holes ahead to best use your land.",
+      "first_seen_capture": "20060516052922",
+      "last_seen_capture": "20070727230558",
+      "seen_in_captures": [
+        "20060516052922",
+        "20070727230558"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052922id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=cc261ec459cd6d5f24beefaf03c1c80c&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

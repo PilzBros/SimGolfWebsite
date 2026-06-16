@@ -1,0 +1,98 @@
+{
+  "threadID": "3ad3e0c4db1b76c5550ddfb0c749254d",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "help me! i'm trapped in a well",
+  "post_count": 4,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054853",
+  "last_capture": "20060516054853",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054853",
+      "wayback_url": "https://web.archive.org/web/20060516054853id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3ad3e0c4db1b76c5550ddfb0c749254d&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "7174b397b4a27d519300d1a8f086897f",
+      "author": "bobwfinley",
+      "author_id": "4501224",
+      "date": "May-25-03 01:55 PM PDT",
+      "subject": "help me! i'm trapped in a well",
+      "body_html": "i just installed the 1.03 patch and it wou't work. i'm new to computers and what do i have to do to get the patch to work. and how do u unzip files?:hat:hat",
+      "body_text": "i just installed the 1.03 patch and it wou't work. i'm new to computers and what do i have to do to get the patch to work. and how do u unzip files?:hat:hat",
+      "first_seen_capture": "20060516054853",
+      "last_seen_capture": "20060516054853",
+      "seen_in_captures": [
+        "20060516054853"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054853id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3ad3e0c4db1b76c5550ddfb0c749254d&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "9098e5b83ef460da5bd4b268d2d265a2",
+      "author": "bobwfinley",
+      "author_id": "4501224",
+      "date": "May-25-03 01:58 PM PDT",
+      "subject": "Re: help me! i'm trapped in a well",
+      "body_html": "also where do i put the patch, like in what folder",
+      "body_text": "also where do i put the patch, like in what folder",
+      "first_seen_capture": "20060516054853",
+      "last_seen_capture": "20060516054853",
+      "seen_in_captures": [
+        "20060516054853"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054853id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3ad3e0c4db1b76c5550ddfb0c749254d&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "60c9ec81f961eb5f88fd8c0be8938b91",
+      "author": "lackoftalent",
+      "author_id": "7101628",
+      "date": "May-27-03 10:41 AM PDT",
+      "subject": "Re: help me! i'm trapped in a well",
+      "body_html": "In the main SImgolf folder and overwrite the old files with the new",
+      "body_text": "In the main SImgolf folder and overwrite the old files with the new",
+      "first_seen_capture": "20060516054853",
+      "last_seen_capture": "20060516054853",
+      "seen_in_captures": [
+        "20060516054853"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054853id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3ad3e0c4db1b76c5550ddfb0c749254d&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "119b5d3842ed05d4f1d66bbb0327f75b",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "May-28-03 07:13 PM PDT",
+      "subject": "Re: help me! i'm trapped in a well",
+      "body_html": "You will need winzip to unzip the file. there is a link on simgolfer.co.uk to the winzip site. After downloading and installing it, all you should have to do is double click on the patch file and it will unzip into the correct folder itself, as long as you installed Simgolf through the default settings.",
+      "body_text": "You will need winzip to unzip the file. there is a link on simgolfer.co.uk to the winzip site. After downloading and installing it, all you should have to do is double click on the patch file and it will unzip into the correct folder itself, as long as you installed Simgolf through the default settings.",
+      "first_seen_capture": "20060516054853",
+      "last_seen_capture": "20060516054853",
+      "seen_in_captures": [
+        "20060516054853"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054853id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=3ad3e0c4db1b76c5550ddfb0c749254d&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ]
+}

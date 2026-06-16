@@ -1,0 +1,79 @@
+{
+  "threadID": "000f36af66f3a4334e5f44ea5a1c15b1",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Invisible Tee?",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054210",
+  "last_capture": "20060516054210",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054210",
+      "wayback_url": "https://web.archive.org/web/20060516054210id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=000f36af66f3a4334e5f44ea5a1c15b1&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "f692d630670b25b0b4e120ce4c060daa",
+      "author": "Clappers66",
+      "author_id": "10146305",
+      "date": "Aug-20-03 04:20 PM PDT",
+      "subject": "Invisible Tee?",
+      "body_html": "Built and activated 2 holes ok. Built tee and green for 3rd hole and pressed 'h' to activate but the TEE icon is still darkened. When I click it tells me that I have already built a tee for the 4th hole so when I click the GREEN icon it tries to create another hole from the same TEE as before. I end up with 15 greens all off the same tee. Have tried everything and am desperate.  Thx",
+      "body_text": "Built and activated 2 holes ok. Built tee and green for 3rd hole and pressed 'h' to activate but the TEE icon is still darkened. When I click it tells me that I have already built a tee for the 4th hole so when I click the GREEN icon it tries to create another hole from the same TEE as before. I end up with 15 greens all off the same tee. Have tried everything and am desperate. Thx",
+      "first_seen_capture": "20060516054210",
+      "last_seen_capture": "20060516054210",
+      "seen_in_captures": [
+        "20060516054210"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054210id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=000f36af66f3a4334e5f44ea5a1c15b1&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "e7de9ad459a972eab182264e53d2c105",
+      "author": "_pittzu",
+      "author_id": "9455512",
+      "date": "Aug-21-03 04:26 PM PDT",
+      "subject": "Re: Invisible Tee?",
+      "body_html": "Have you tried deleting the tee? If not, do it, and reopen the hole. Or hit the # 4 and delete the tee it takes you to.",
+      "body_text": "Have you tried deleting the tee? If not, do it, and reopen the hole. Or hit the # 4 and delete the tee it takes you to.",
+      "first_seen_capture": "20060516054210",
+      "last_seen_capture": "20060516054210",
+      "seen_in_captures": [
+        "20060516054210"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054210id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=000f36af66f3a4334e5f44ea5a1c15b1&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "4ca8dbaf42efdc3a070557e0e658667e",
+      "author": "Clappers66",
+      "author_id": "10146305",
+      "date": "Aug-22-03 11:53 AM PDT",
+      "subject": "Re: Invisible Tee?",
+      "body_html": "_pittzu, you are a star man. Solved!!\n\n<P>\nThanx a lot.",
+      "body_text": "_pittzu, you are a star man. Solved!! Thanx a lot.",
+      "first_seen_capture": "20060516054210",
+      "last_seen_capture": "20060516054210",
+      "seen_in_captures": [
+        "20060516054210"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054210id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=000f36af66f3a4334e5f44ea5a1c15b1&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

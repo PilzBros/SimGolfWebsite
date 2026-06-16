@@ -1,0 +1,79 @@
+{
+  "threadID": "d1b7b5a64cb12a1a73dcffd41b59c507",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Imagination Holes",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516055425",
+  "last_capture": "20060516055425",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516055425",
+      "wayback_url": "https://web.archive.org/web/20060516055425id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d1b7b5a64cb12a1a73dcffd41b59c507&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "aba739f48ec98429c73fe7a52f47f3cb",
+      "author": "SChinchilla",
+      "author_id": "7344512",
+      "date": "Aug-19-02 05:53 AM PDT",
+      "subject": "Imagination Holes",
+      "body_html": "How do you make the holes have imagination, accuracy, and length? What do you have to do to make them show up on the SGA evaluation?",
+      "body_text": "How do you make the holes have imagination, accuracy, and length? What do you have to do to make them show up on the SGA evaluation?",
+      "first_seen_capture": "20060516055425",
+      "last_seen_capture": "20060516055425",
+      "seen_in_captures": [
+        "20060516055425"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055425id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d1b7b5a64cb12a1a73dcffd41b59c507&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "9c2ee9b36078bdbd81f816e0657d32f0",
+      "author": "simjez",
+      "author_id": "6531850",
+      "date": "Aug-19-02 07:43 AM PDT",
+      "subject": "Re: Imagination Holes",
+      "body_html": "HI\n\n<P>\nThis is what Sid Meier had to say (don't ask me why it wasn't included in the manual!):\n\n<P>\n\"About Golfer Abilities by Sid Meier<BR>\nImproving the skill ratings of your holes is really one of the most subtle and interesting parts of the game. The shot analysis function really helps a lot here. I've discovered a few techniques that seem to help improve a hole's skill ratings. \n\n<P>\nThe three skill ratings that you get for your holes (length, accuracy, and imagination) are the same skills that your golfers may or may not have. What the game does is compare the average score of players who have the length skill against the players who don't have the length skill - this determines the length skill rating of a hole. To make it easy, imagine all the players with the length skill scored a 4 and all the players without the skill scored a 5, the length skill rating of the hole would be 1.00 \n\n<P>\nSo how do I improve the length skill rating? Well I've noticed that players without the length skill hit the ball about 150-180 yards and players with the length skill hit it 200 yards or more if I have a driving range; so if I add a little hill to my hole across the fairway about 150 or so yards from the tee my short hitters will hit on the upslope and their balls will stop. My longer hitters will get the ball past the crest of the hill and roll down the hill for extra distance. If I'm feeling really sneaky, I'll use some Firm Fairway on the backside of the hill to get extra roll! \n\n<P>\nThe accuracy skill works the same way: comparing the scores of the accurate golfers vs. the golfers without the accuracy skill. Surrounding your green with water is the classic way to reward the accurate golf shot, and it seems to work quite well in SimGolf. Just don't make it too hard or your members get real upset. \n\n<P>\nThe imagination rating is the really tricky one. Golfers with the imagination skill are able to \"shape\" their shots: curve them right-to-left or left-to-right, as well as hit the high backspin shot. No imagination golfers can only hit it straight. So a hole that rewards imagination will usually have a curved fairway that requires a hook or a draw shot. The green may be protected by a hazard in front, requiring the player to use the high backspin shot to hold the green. Of course, once you start combining a bunch of these features in one hole, things get really interesting. \n\n<P>\nA real challenge in SimGolf is to design a \"Classic\" hole, which is a hole that has all three skill ratings (length, accuracy, and imagination) of 1.00 or greater.\"\n\n<P>\nYou can find a good deal more useful information and tips at <A HREF=\"http://www.surplusmachinery.com/simgolf/\" TARGET=\"_blank\">http://www.surplusmachinery.com/simgolf/</A><BR>\nand in the FREE unauthorised guide at <A HREF=\"http://www.simgolfer.co.uk/downloadfiles.html#guide\" TARGET=\"_blank\">http://www.simgolfer.co.uk/downloadfiles.html#guide</A>\n\n<P>\nHTH - Simjez<BR>",
+      "body_text": "HI This is what Sid Meier had to say (don't ask me why it wasn't included in the manual!): \"About Golfer Abilities by Sid Meier Improving the skill ratings of your holes is really one of the most subtle and interesting parts of the game. The shot analysis function really helps a lot here. I've discovered a few techniques that seem to help improve a hole's skill ratings. The three skill ratings that you get for your holes (length, accuracy, and imagination) are the same skills that your golfers may or may not have. What the game does is compare the average score of players who have the length skill against the players who don't have the length skill - this determines the length skill rating of a hole. To make it easy, imagine all the players with the length skill scored a 4 and all the players without the skill scored a 5, the length skill rating of the hole would be 1.00 So how do I improve the length skill rating? Well I've noticed that players without the length skill hit the ball about 150-180 yards and players with the length skill hit it 200 yards or more if I have a driving range; so if I add a little hill to my hole across the fairway about 150 or so yards from the tee my short hitters will hit on the upslope and their balls will stop. My longer hitters will get the ball past the crest of the hill and roll down the hill for extra distance. If I'm feeling really sneaky, I'll use some Firm Fairway on the backside of the hill to get extra roll! The accuracy skill works the same way: comparing the scores of the accurate golfers vs. the golfers without the accuracy skill. Surrounding your green with water is the classic way to reward the accurate golf shot, and it seems to work quite well in SimGolf. Just don't make it too hard or your members get real upset. The imagination rating is the really tricky one. Golfers with the imagination skill are able to \"shape\" their shots: curve them right-to-left or left-to-right, as well as hit the high backspin shot. No imagination golfers can only hit it straight. So a hole that rewards imagination will usually have a curved fairway that requires a hook or a draw shot. The green may be protected by a hazard in front, requiring the player to use the high backspin shot to hold the green. Of course, once you start combining a bunch of these features in one hole, things get really interesting. A real challenge in SimGolf is to design a \"Classic\" hole, which is a hole that has all three skill ratings (length, accuracy, and imagination) of 1.00 or greater.\" You can find a good deal more useful information and tips at http://www.surplusmachinery.com/simgolf/ and in the FREE unauthorised guide at http://www.simgolfer.co.uk/downloadfiles.html#guide HTH - Simjez",
+      "first_seen_capture": "20060516055425",
+      "last_seen_capture": "20060516055425",
+      "seen_in_captures": [
+        "20060516055425"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055425id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d1b7b5a64cb12a1a73dcffd41b59c507&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "f8356e9e787c586c9e599f8165cb0415",
+      "author": "calmhere",
+      "author_id": "167499",
+      "date": "Mar-23-04 09:32 PM PDT",
+      "subject": "Re: Manual???",
+      "body_html": "The place you mentioned to get an unofficial manual is no longer existant.  Is there somewhere else?  P.S.  Thanks for the length, accuracy, and imagination info.",
+      "body_text": "The place you mentioned to get an unofficial manual is no longer existant. Is there somewhere else? P.S. Thanks for the length, accuracy, and imagination info.",
+      "first_seen_capture": "20060516055425",
+      "last_seen_capture": "20060516055425",
+      "seen_in_captures": [
+        "20060516055425"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055425id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d1b7b5a64cb12a1a73dcffd41b59c507&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

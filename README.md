@@ -158,6 +158,20 @@ recovered HTML.
 landing/index pages (no `messages.php`), so there is no archived chat thread
 content to recover — recorded honestly in `MISSING.md` rather than papered over.
 
+**What the recovery produced.** 225 thread captures across 153 unique threadIDs
+(4 categories — *SimGolf Clubhouse*, *Course Designers Corner*, *Story Room*,
+*Help*) yielding **503 posts**, plus 143 listing and 82 chat-landing captures —
+450 raw BBS pages in all, every one with sha256 provenance in
+`forum_manifest.json`. The cross-snapshot diff ran over the 52 thread-pages that
+Wayback captured at more than one timestamp and found **0 deleted posts and 3
+edits** (each edit's prior version preserved in the thread JSON). That low number
+is itself the finding, not a gap: nearly every thread capture dates from
+2006–2007, by which point the board was **read-only** (the listing pages say so —
+"User in read-only mode"), so the forum was frozen and almost nothing changed
+between snapshots. **369** threadIDs are referenced by captured pages but were
+never themselves captured by Wayback; they're listed in `MISSING.md` so the loss
+is explicit.
+
 ## How recovery works (and why it's done this way)
 
 - **Raw bytes, not toolbar HTML.** Every file is fetched through the Wayback

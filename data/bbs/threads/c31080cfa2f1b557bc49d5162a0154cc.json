@@ -1,0 +1,79 @@
+{
+  "threadID": "c31080cfa2f1b557bc49d5162a0154cc",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "What do i need to do to make a good golf course???",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516055400",
+  "last_capture": "20060516055400",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055400",
+      "wayback_url": "https://web.archive.org/web/20060516055400id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c31080cfa2f1b557bc49d5162a0154cc&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "57e38fea5b0085c06886e57b3cdc95e0",
+      "author": "Jow88",
+      "author_id": "7369965",
+      "date": "Aug-24-02 04:48 AM PDT",
+      "subject": "What do i need to do to make a good golf course???",
+      "body_html": "I Make a golf course but i can't like it i have it to cramped up, but when i make more space it looks even worse help please.",
+      "body_text": "I Make a golf course but i can't like it i have it to cramped up, but when i make more space it looks even worse help please.",
+      "first_seen_capture": "20060516055400",
+      "last_seen_capture": "20060516055400",
+      "seen_in_captures": [
+        "20060516055400"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055400id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c31080cfa2f1b557bc49d5162a0154cc&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "id": "0768147752990b4bad6a1fc76d6c8e68",
+      "author": "GolfMasterHomegrown",
+      "author_id": "6406354",
+      "date": "Aug-26-02 08:08 AM PDT",
+      "subject": "Re: What do i need to do to make a good golf course???",
+      "body_html": "See my answer to your post in the Help Forum.  Please don't cross- or double-post.  Thanks.",
+      "body_text": "See my answer to your post in the Help Forum. Please don't cross- or double-post. Thanks.",
+      "first_seen_capture": "20060516055400",
+      "last_seen_capture": "20060516055400",
+      "seen_in_captures": [
+        "20060516055400"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055400id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c31080cfa2f1b557bc49d5162a0154cc&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "id": "8dcace1cee6a14b26aa6b1947058de21",
+      "author": "GolfMasterHomegrown",
+      "author_id": "6406354",
+      "date": "Aug-26-02 08:09 AM PDT",
+      "subject": "Re: What do i need to do to make a good golf course???",
+      "body_html": "You could also try downloading some courses made by other people and see what they have done to make a \"good course\".",
+      "body_text": "You could also try downloading some courses made by other people and see what they have done to make a \"good course\".",
+      "first_seen_capture": "20060516055400",
+      "last_seen_capture": "20060516055400",
+      "seen_in_captures": [
+        "20060516055400"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055400id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c31080cfa2f1b557bc49d5162a0154cc&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "threadID": "c529d82264163229061ad6e31fdad962",
+  "directoryID": "63",
+  "category": "SimGolf Clubhouse",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Rybolton's SIMGolf Mods Site Launched.",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054828",
+  "last_capture": "20060516054828",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054828",
+      "wayback_url": "https://web.archive.org/web/20060516054828id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c529d82264163229061ad6e31fdad962&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ],
+  "posts": [
+    {
+      "id": "13aa085cc880ff421ec21eea6f37aedf",
+      "author": "Rybolton",
+      "author_id": "5951959",
+      "date": "Apr-11-03 01:56 AM PDT",
+      "subject": "Rybolton's SIMGolf Mods Site Launched.",
+      "body_html": "Come visit my site.<BR>\n<A HREF=\"http://home.attbi.com/~bolton/index.htm\" TARGET=\"_blank\">http://home.attbi.com/~bolton/index.htm</A>",
+      "body_text": "Come visit my site. http://home.attbi.com/~bolton/index.htm",
+      "first_seen_capture": "20060516054828",
+      "last_seen_capture": "20060516054828",
+      "seen_in_captures": [
+        "20060516054828"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054828id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c529d82264163229061ad6e31fdad962&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "114ccd29b7df55ff5ee1df153121b7af",
+      "author": "ldcameraman",
+      "author_id": "8996022",
+      "date": "Apr-24-03 09:14 PM PDT",
+      "subject": "Re: Rybolton's SIMGolf Mods Site Launched.",
+      "body_html": "I had a chance to take a quick look at your site. It looks very interesting, and I'll probably be back to it soon.",
+      "body_text": "I had a chance to take a quick look at your site. It looks very interesting, and I'll probably be back to it soon.",
+      "first_seen_capture": "20060516054828",
+      "last_seen_capture": "20060516054828",
+      "seen_in_captures": [
+        "20060516054828"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054828id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c529d82264163229061ad6e31fdad962&directoryID=63&startRow=26&openItemID=item.63"
+    },
+    {
+      "id": "b4b5c3aa855a2f06dc0228ef800abf70",
+      "author": "Gregez1986",
+      "author_id": "6467997",
+      "date": "Jun-03-03 05:51 AM PDT",
+      "subject": "Re: Rybolton's SIMGolf Mods Site Launched.",
+      "body_html": "Great work. You should be congratulated on your work. I don't know of any other site that offers 'new' stuff for SimGolf. It is a shame you took off the snow set of tiles. <A HREF=\"http://www.geocities.com\" TARGET=\"_blank\">http://www.geocities.com</A> allows 15 meg space, while <A HREF=\"http://www.anycities.com\" TARGET=\"_blank\">http://www.anycities.com</A> allows for 50, in case this helps.",
+      "body_text": "Great work. You should be congratulated on your work. I don't know of any other site that offers 'new' stuff for SimGolf. It is a shame you took off the snow set of tiles. http://www.geocities.com allows 15 meg space, while http://www.anycities.com allows for 50, in case this helps.",
+      "first_seen_capture": "20060516054828",
+      "last_seen_capture": "20060516054828",
+      "seen_in_captures": [
+        "20060516054828"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054828id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c529d82264163229061ad6e31fdad962&directoryID=63&startRow=26&openItemID=item.63"
+    }
+  ]
+}

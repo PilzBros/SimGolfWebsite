@@ -1,0 +1,60 @@
+{
+  "threadID": "395e11a0cab1b0475c1e9d56339d4fbd",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: Want 2 DL a good course",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516055335",
+  "last_capture": "20060516055335",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055335",
+      "wayback_url": "https://web.archive.org/web/20060516055335id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=395e11a0cab1b0475c1e9d56339d4fbd&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "63c06fb0cfa058966f92b5f71a0f8ee2",
+      "author": "zeromorph",
+      "author_id": "7081217",
+      "date": "Apr-12-03 02:26 AM PDT",
+      "subject": "Re: Want 2 DL a good course",
+      "body_html": "<A HREF=\"http://www.simgolfer.co.uk\" TARGET=\"_blank\">http://www.simgolfer.co.uk</A> is a good site to visit, plenty of courses and other cool stuff <IMG SRC=\"images/icon_emot_wink.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">",
+      "body_text": "http://www.simgolfer.co.uk is a good site to visit, plenty of courses and other cool stuff",
+      "first_seen_capture": "20060516055335",
+      "last_seen_capture": "20060516055335",
+      "seen_in_captures": [
+        "20060516055335"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055335id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=395e11a0cab1b0475c1e9d56339d4fbd&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "id": "36069c086232eb3738bdf15bbb1aaeba",
+      "author": "Gorat",
+      "author_id": "8985870",
+      "date": "Mar-01-03 09:48 PM PDT",
+      "subject": "Want 2 DL a good course",
+      "body_html": "Exchange isn't working for me for some reason. :(  I just get some pop up screen with an X on the bottom, nuthin happens.\n\n<P>\nI want to download a course or two. I learn best from example. Any other good websites (with GOOD courses) that I can download? \n\n<P>\nNew to the game and just like to check out some other peoples work. \n\n<P>\nThanks.",
+      "body_text": "Exchange isn't working for me for some reason. :( I just get some pop up screen with an X on the bottom, nuthin happens. I want to download a course or two. I learn best from example. Any other good websites (with GOOD courses) that I can download? New to the game and just like to check out some other peoples work. Thanks.",
+      "first_seen_capture": "20060516055335",
+      "last_seen_capture": "20060516055335",
+      "seen_in_captures": [
+        "20060516055335"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055335id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=395e11a0cab1b0475c1e9d56339d4fbd&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ]
+}

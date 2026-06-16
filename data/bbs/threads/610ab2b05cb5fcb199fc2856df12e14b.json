@@ -1,0 +1,127 @@
+{
+  "threadID": "610ab2b05cb5fcb199fc2856df12e14b",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: Can't download from exchange",
+  "post_count": 5,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053125",
+  "last_capture": "20070727230300",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053125",
+      "wayback_url": "https://web.archive.org/web/20060516053125id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=610ab2b05cb5fcb199fc2856df12e14b&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230300",
+      "wayback_url": "https://web.archive.org/web/20070727230300id_/http://simgolf.ea.com/bbs/messages.php?threadID=610ab2b05cb5fcb199fc2856df12e14b&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "c379974371245f063f91f86ef37b06dc",
+      "author": "palriaan",
+      "author_id": "5986940",
+      "date": "Feb-14-04 08:53 PM PDT",
+      "subject": "Re: Can't download from exchange",
+      "body_html": "It's happenend to me as well and I sent a notice to the support team.  They have replied and<BR>\nwanted all my details to check my account. I am waiting for them to get back to me.",
+      "body_text": "It's happenend to me as well and I sent a notice to the support team. They have replied and wanted all my details to check my account. I am waiting for them to get back to me.",
+      "first_seen_capture": "20060516053125",
+      "last_seen_capture": "20070727230300",
+      "seen_in_captures": [
+        "20060516053125",
+        "20070727230300"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053125id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=610ab2b05cb5fcb199fc2856df12e14b&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "b177afd243992d3bda08d0eb4f326e12",
+      "author": "TerGrenIsone",
+      "author_id": "11140615",
+      "date": "Feb-16-04 01:46 PM PDT",
+      "subject": "Re: Can't download from exchange",
+      "body_html": "ME TOO, very irritating :(",
+      "body_text": "ME TOO, very irritating :(",
+      "first_seen_capture": "20060516053125",
+      "last_seen_capture": "20070727230300",
+      "seen_in_captures": [
+        "20060516053125",
+        "20070727230300"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053125id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=610ab2b05cb5fcb199fc2856df12e14b&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "d151d603c12258efa25d5409cac438c2",
+      "author": "Projectslife",
+      "author_id": "8331818",
+      "date": "Feb-21-04 01:40 PM PDT",
+      "subject": "Re: Can't download from exchange",
+      "body_html": "I'm getting the same message. I contacted EA, They didn't respond.",
+      "body_text": "I'm getting the same message. I contacted EA, They didn't respond.",
+      "first_seen_capture": "20060516053125",
+      "last_seen_capture": "20070727230300",
+      "seen_in_captures": [
+        "20060516053125",
+        "20070727230300"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053125id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=610ab2b05cb5fcb199fc2856df12e14b&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "6622048f3bb15e5129feed8811b09695",
+      "author": "Tshookman",
+      "author_id": "11058332",
+      "date": "Jan-27-04 05:29 AM PDT",
+      "subject": "Can't download from exchange",
+      "body_html": "When i try to download a course form the exchange it says \"you must be logged in as a product-registered user to download.....\" and the maxis box says maxis error code 1. I downloaded one course before so i know it works. I've tried going in a nd re-logging in and it tells me i'm a product registered user...anybody know what i can do to download the courses....?",
+      "body_text": "When i try to download a course form the exchange it says \"you must be logged in as a product-registered user to download.....\" and the maxis box says maxis error code 1. I downloaded one course before so i know it works. I've tried going in a nd re-logging in and it tells me i'm a product registered user...anybody know what i can do to download the courses....?",
+      "first_seen_capture": "20060516053125",
+      "last_seen_capture": "20070727230300",
+      "seen_in_captures": [
+        "20060516053125",
+        "20070727230300"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053125id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=610ab2b05cb5fcb199fc2856df12e14b&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "7b609d2e3d898719b7d38f6b317d6b63",
+      "author": "phire_ball",
+      "author_id": "9936231",
+      "date": "Jan-27-04 08:35 PM PDT",
+      "subject": "Re: Can't download from exchange",
+      "body_html": "This happens to me as well. I have no idea how to make it work????",
+      "body_text": "This happens to me as well. I have no idea how to make it work????",
+      "first_seen_capture": "20060516053125",
+      "last_seen_capture": "20070727230300",
+      "seen_in_captures": [
+        "20060516053125",
+        "20070727230300"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053125id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=610ab2b05cb5fcb199fc2856df12e14b&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

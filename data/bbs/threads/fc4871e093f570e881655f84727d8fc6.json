@@ -1,0 +1,67 @@
+{
+  "threadID": "fc4871e093f570e881655f84727d8fc6",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "GRAND SLAM????",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516052827",
+  "last_capture": "20070727230313",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516052827",
+      "wayback_url": "https://web.archive.org/web/20060516052827id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fc4871e093f570e881655f84727d8fc6&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727230313",
+      "wayback_url": "https://web.archive.org/web/20070727230313id_/http://simgolf.ea.com/bbs/messages.php?threadID=fc4871e093f570e881655f84727d8fc6&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "ce7f8177396bc62d87cf90c2065f1cdf",
+      "author": "JandreOrig",
+      "author_id": "11057325",
+      "date": "Jan-20-04 10:52 PM PDT",
+      "subject": "GRAND SLAM????",
+      "body_html": "how does one create a grand slam course?",
+      "body_text": "how does one create a grand slam course?",
+      "first_seen_capture": "20060516052827",
+      "last_seen_capture": "20070727230313",
+      "seen_in_captures": [
+        "20060516052827",
+        "20070727230313"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052827id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fc4871e093f570e881655f84727d8fc6&directoryID=66&startRow=1&openItemID=item.66"
+    },
+    {
+      "id": "34eea7cfd2b25133fcc2c0b27d3a2501",
+      "author": "phire_ball",
+      "author_id": "9936231",
+      "date": "Jan-21-04 05:23 PM PDT",
+      "subject": "Re: GRAND SLAM????",
+      "body_html": "You must have 18 classic holes.",
+      "body_text": "You must have 18 classic holes.",
+      "first_seen_capture": "20060516052827",
+      "last_seen_capture": "20070727230313",
+      "seen_in_captures": [
+        "20060516052827",
+        "20070727230313"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516052827id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fc4871e093f570e881655f84727d8fc6&directoryID=66&startRow=1&openItemID=item.66"
+    }
+  ]
+}

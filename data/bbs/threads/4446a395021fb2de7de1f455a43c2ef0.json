@@ -1,0 +1,60 @@
+{
+  "threadID": "4446a395021fb2de7de1f455a43c2ef0",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Question about trees",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516055404",
+  "last_capture": "20060516055404",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055404",
+      "wayback_url": "https://web.archive.org/web/20060516055404id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4446a395021fb2de7de1f455a43c2ef0&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "55ee82455302477676b8eeaf081548cd",
+      "author": "GUISLAIN",
+      "author_id": "5885483",
+      "date": "Aug-17-02 09:07 AM PDT",
+      "subject": "Question about trees",
+      "body_html": "Hello everybody, I've a question about trees on courses.<BR>\nI often create holes with right or left dogleg (par 4 or par 5) and of course trees on both sides of the fairway after the start.<BR>\nThe problem is that if I play directly to the hole (I cut), the ball is passing over the trees,even if they are close to the start.<BR>\nHow can I avoid that ? Is it a special type of tree for this case ? Is it normal ?<BR>\nBecause in this case, my par 4 becomes a par 3 without difficulties...that is not the goal...  :o)<BR>\nCould you help me ?<BR>\nThanks in advance\n\n<P>\nMarc<BR>",
+      "body_text": "Hello everybody, I've a question about trees on courses. I often create holes with right or left dogleg (par 4 or par 5) and of course trees on both sides of the fairway after the start. The problem is that if I play directly to the hole (I cut), the ball is passing over the trees,even if they are close to the start. How can I avoid that ? Is it a special type of tree for this case ? Is it normal ? Because in this case, my par 4 becomes a par 3 without difficulties...that is not the goal... :o) Could you help me ? Thanks in advance Marc",
+      "first_seen_capture": "20060516055404",
+      "last_seen_capture": "20060516055404",
+      "seen_in_captures": [
+        "20060516055404"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055404id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4446a395021fb2de7de1f455a43c2ef0&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "id": "f0e1e23d3b6cf3222026e282c046556d",
+      "author": "PhilRidley",
+      "author_id": "1041214",
+      "date": "Aug-18-02 01:53 AM PDT",
+      "subject": "Re: Question about trees",
+      "body_html": "If it's a problem on a particular hole then place something like a rock face right next to the tee to block that direction off and force the golfers to hit down the fairway.  It's a bit frustrating that sometimes trees will stop golfers from cutting the corners and other times they'll hit straight into the forest, emerging at the green about 6 shots later and extremely angry.  The AI can be really stupid at times!\n\n<P>\nAnother tip to bear in mind is not to make the dogleg too sharp.  The hole doesn't need to bend much to be rated as a dogleg.  If you have a 400 yard par 4 (following the fairway) and the direct route through the trees is 380 yards then the golfers are unlikely to try to cut the corner.<BR>",
+      "body_text": "If it's a problem on a particular hole then place something like a rock face right next to the tee to block that direction off and force the golfers to hit down the fairway. It's a bit frustrating that sometimes trees will stop golfers from cutting the corners and other times they'll hit straight into the forest, emerging at the green about 6 shots later and extremely angry. The AI can be really stupid at times! Another tip to bear in mind is not to make the dogleg too sharp. The hole doesn't need to bend much to be rated as a dogleg. If you have a 400 yard par 4 (following the fairway) and the direct route through the trees is 380 yards then the golfers are unlikely to try to cut the corner.",
+      "first_seen_capture": "20060516055404",
+      "last_seen_capture": "20060516055404",
+      "seen_in_captures": [
+        "20060516055404"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516055404id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=4446a395021fb2de7de1f455a43c2ef0&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ]
+}

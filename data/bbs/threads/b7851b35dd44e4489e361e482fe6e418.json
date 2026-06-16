@@ -1,0 +1,87 @@
+{
+  "threadID": "b7851b35dd44e4489e361e482fe6e418",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Trees?",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053556",
+  "last_capture": "20060516055314",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053556",
+      "wayback_url": "https://web.archive.org/web/20060516053556id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=b7851b35dd44e4489e361e482fe6e418&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516055314",
+      "wayback_url": "https://web.archive.org/web/20060516055314id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=b7851b35dd44e4489e361e482fe6e418&directoryID=64&startRow=26&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "3e6d16c0aaad7f5fda899ef292f96245",
+      "author": "_D_enni_B_oy",
+      "author_id": "7622641",
+      "date": "Apr-12-03 06:45 AM PDT",
+      "subject": "Trees?",
+      "body_html": "It is one tree i have seen but i dont know how to get....it is that tree tath have hanging leves/flowers (you can see one @ the 12 green on the augusta course).How do i get those ?",
+      "body_text": "It is one tree i have seen but i dont know how to get....it is that tree tath have hanging leves/flowers (you can see one @ the 12 green on the augusta course).How do i get those ?",
+      "first_seen_capture": "20060516053556",
+      "last_seen_capture": "20060516055314",
+      "seen_in_captures": [
+        "20060516053556",
+        "20060516055314"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053556id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=b7851b35dd44e4489e361e482fe6e418&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "6936e01c882f85ab244bdd9cb38316be",
+      "author": "Rybolton",
+      "author_id": "5951959",
+      "date": "Apr-12-03 07:42 AM PDT",
+      "subject": "Re: Trees?",
+      "body_html": "Add different benches to some of your scenic trees and those trees will appear.",
+      "body_text": "Add different benches to some of your scenic trees and those trees will appear.",
+      "first_seen_capture": "20060516053556",
+      "last_seen_capture": "20060516055314",
+      "seen_in_captures": [
+        "20060516053556",
+        "20060516055314"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053556id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=b7851b35dd44e4489e361e482fe6e418&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "id": "e62d0e1767a3a93de00684f46cd1013d",
+      "author": "_D_enni_B_oy",
+      "author_id": "7622641",
+      "date": "Apr-13-03 12:08 PM PDT",
+      "subject": "Re: Trees?",
+      "body_html": "OK thanks...but if i want 2 do a forrest will i have 2 add benches 2 all trees...if so then it will be a path allover the forrest?",
+      "body_text": "OK thanks...but if i want 2 do a forrest will i have 2 add benches 2 all trees...if so then it will be a path allover the forrest?",
+      "first_seen_capture": "20060516053556",
+      "last_seen_capture": "20060516055314",
+      "seen_in_captures": [
+        "20060516053556",
+        "20060516055314"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053556id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=b7851b35dd44e4489e361e482fe6e418&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

@@ -1,0 +1,98 @@
+{
+  "threadID": "45eae024ceb133f69df68089c2440c2d",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "golf.exe has encountered a problem and needs to close. We are sorry for the inconvenience.",
+  "post_count": 4,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054034",
+  "last_capture": "20060516054034",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054034",
+      "wayback_url": "https://web.archive.org/web/20060516054034id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=45eae024ceb133f69df68089c2440c2d&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "c2da735c3d24b2b5a48bd988e6c003d3",
+      "author": "Sveners",
+      "author_id": "10057282",
+      "date": "Aug-04-03 09:35 PM PDT",
+      "subject": "golf.exe has encountered a problem and needs to close. We are sorry for the inconvenience.",
+      "body_html": "Any suggestion? i get this message whenever i try to play a tournament on a 13+ hole course, im running XP, is this Sim Golf's problem or my PC's?? Help!",
+      "body_text": "Any suggestion? i get this message whenever i try to play a tournament on a 13+ hole course, im running XP, is this Sim Golf's problem or my PC's?? Help!",
+      "first_seen_capture": "20060516054034",
+      "last_seen_capture": "20060516054034",
+      "seen_in_captures": [
+        "20060516054034"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054034id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=45eae024ceb133f69df68089c2440c2d&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "b6fe7bf3806255cf129e309fb968f2a6",
+      "author": "simjez",
+      "author_id": "6531850",
+      "date": "Aug-05-03 09:57 AM PDT",
+      "subject": "Re: golf.exe has encountered a problem and needs to close. We are sorry for the inconvenience.",
+      "body_html": "Hve you installed the patch??<BR>\nIf so, it may be caused by the \"too many saved games\" bug - try reducing the number of saved games below 20.\n\n<P>\nHTH - Simjez",
+      "body_text": "Hve you installed the patch?? If so, it may be caused by the \"too many saved games\" bug - try reducing the number of saved games below 20. HTH - Simjez",
+      "first_seen_capture": "20060516054034",
+      "last_seen_capture": "20060516054034",
+      "seen_in_captures": [
+        "20060516054034"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054034id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=45eae024ceb133f69df68089c2440c2d&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "615b6ec81da85cd5d071531189de4137",
+      "author": "pookiepikey",
+      "author_id": "9161164",
+      "date": "Aug-23-03 08:34 AM PDT",
+      "subject": "Re: golf.exe has encountered a problem and needs to close. We are sorry for the inconvenience.",
+      "body_html": "I don't think it's anything to do with the golf.exe.  I think it's to do with the amount of memory Win XP requires - at least 300 MB to run XP alone.",
+      "body_text": "I don't think it's anything to do with the golf.exe. I think it's to do with the amount of memory Win XP requires - at least 300 MB to run XP alone.",
+      "first_seen_capture": "20060516054034",
+      "last_seen_capture": "20060516054034",
+      "seen_in_captures": [
+        "20060516054034"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054034id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=45eae024ceb133f69df68089c2440c2d&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "a065e55eedb2f8c057d99f376be8aa1d",
+      "author": "turonnah",
+      "author_id": "10252308",
+      "date": "Sep-16-03 09:25 AM PDT",
+      "subject": "Re: golf.exe has encountered a problem and needs to close. We are sorry for the inconvenience.",
+      "body_html": "I've found the only way to get my game to work is to re-install the patch before each game.  Maybe this will help?",
+      "body_text": "I've found the only way to get my game to work is to re-install the patch before each game. Maybe this will help?",
+      "first_seen_capture": "20060516054034",
+      "last_seen_capture": "20060516054034",
+      "seen_in_captures": [
+        "20060516054034"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054034id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=45eae024ceb133f69df68089c2440c2d&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}

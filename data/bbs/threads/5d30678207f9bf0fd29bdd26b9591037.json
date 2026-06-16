@@ -1,0 +1,87 @@
+{
+  "threadID": "5d30678207f9bf0fd29bdd26b9591037",
+  "directoryID": "65",
+  "category": "Story Room",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Re: So what exactly is the purpose of Stories ?",
+  "post_count": 3,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 2,
+  "first_capture": "20060516053317",
+  "last_capture": "20070727225956",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20060516053317",
+      "wayback_url": "https://web.archive.org/web/20060516053317id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=5d30678207f9bf0fd29bdd26b9591037&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727225956",
+      "wayback_url": "https://web.archive.org/web/20070727225956id_/http://simgolf.ea.com/bbs/messages.php?threadID=5d30678207f9bf0fd29bdd26b9591037&directoryID=65&startRow=1&openItemID=item.65"
+    }
+  ],
+  "posts": [
+    {
+      "id": "163ab65b5e8bf85e65608da82c5c71f8",
+      "author": "Stymnus",
+      "author_id": "236534",
+      "date": "Feb-17-02 05:09 PM PDT",
+      "subject": "Re: So what exactly is the purpose of Stories ?",
+      "body_html": "Depending upon if you are running 1.02 beta or not, they provide landmarks in one of two ways:\n\n<P>\nPre-1.02: A happy ending provides a landmark dropped from the sky onto the course somewhere near your happy-ending golfers. Ivana donates landmarks if she likes your course, but the way landmarks are donated is kind of broken if you have stories in your theme.  'Donated' landmarks are only valid if your happy endings have not already given you one, or if Ivana herself hasn't already donated one before.  And they cost money to place.\n\n<P>\n1.02: The landmark is registered as free in your total landmarks.  You can place one, then you can buy others if you choose (I still think this is way too cheap in the beta!).  If the story completes again, you get another free one.  Also, Ivana can donate free landmarks if she likes your course.",
+      "body_text": "Depending upon if you are running 1.02 beta or not, they provide landmarks in one of two ways: Pre-1.02: A happy ending provides a landmark dropped from the sky onto the course somewhere near your happy-ending golfers. Ivana donates landmarks if she likes your course, but the way landmarks are donated is kind of broken if you have stories in your theme. 'Donated' landmarks are only valid if your happy endings have not already given you one, or if Ivana herself hasn't already donated one before. And they cost money to place. 1.02: The landmark is registered as free in your total landmarks. You can place one, then you can buy others if you choose (I still think this is way too cheap in the beta!). If the story completes again, you get another free one. Also, Ivana can donate free landmarks if she likes your course.",
+      "first_seen_capture": "20060516053317",
+      "last_seen_capture": "20070727225956",
+      "seen_in_captures": [
+        "20060516053317",
+        "20070727225956"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053317id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=5d30678207f9bf0fd29bdd26b9591037&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "id": "12cebd4913c7e6e7ed4d05642832485f",
+      "author": "KombatKarl",
+      "author_id": "576271",
+      "date": "Feb-17-02 07:28 AM PDT",
+      "subject": "So what exactly is the purpose of Stories ?",
+      "body_html": "I haven't been able to figure out what the purpose of stories are as a gameplay feature. I have a half dozen hearts in the upper left corner. I know they mean happy endings, but what is their function with the gameplay?",
+      "body_text": "I haven't been able to figure out what the purpose of stories are as a gameplay feature. I have a half dozen hearts in the upper left corner. I know they mean happy endings, but what is their function with the gameplay?",
+      "first_seen_capture": "20060516053317",
+      "last_seen_capture": "20070727225956",
+      "seen_in_captures": [
+        "20060516053317",
+        "20070727225956"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053317id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=5d30678207f9bf0fd29bdd26b9591037&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "id": "6a7bf866417f240938c111abd4f6850d",
+      "author": "MortenMolf",
+      "author_id": "7194564",
+      "date": "Jul-29-02 04:01 PM PDT",
+      "subject": "Re: So what exactly is the purpose of Stories ?",
+      "body_html": "And besides, the golfers who complete a story, will always come back.",
+      "body_text": "And besides, the golfers who complete a story, will always come back.",
+      "first_seen_capture": "20060516053317",
+      "last_seen_capture": "20070727225956",
+      "seen_in_captures": [
+        "20060516053317",
+        "20070727225956"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516053317id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=5d30678207f9bf0fd29bdd26b9591037&directoryID=65&startRow=1&openItemID=item.65"
+    }
+  ]
+}

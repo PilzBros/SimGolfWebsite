@@ -1,0 +1,60 @@
+{
+  "threadID": "f14ace145b30829380d04cc2c7431410",
+  "directoryID": "66",
+  "category": "Help",
+  "title": "SimGolf BBS - Messages",
+  "subject": "Will there be 2?",
+  "post_count": 2,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20060516054105",
+  "last_capture": "20060516054105",
+  "captures": [
+    {
+      "startRow": "26",
+      "capture_timestamp": "20060516054105",
+      "wayback_url": "https://web.archive.org/web/20060516054105id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=f14ace145b30829380d04cc2c7431410&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ],
+  "posts": [
+    {
+      "id": "574b3627229ab050ec15c93f6cd8a2e3",
+      "author": "du_jammin21",
+      "author_id": "9858677",
+      "date": "Jul-24-03 08:30 PM PDT",
+      "subject": "Will there be 2?",
+      "body_html": "I love SimsGolf....I was curious to find out if there will be a SimsGolf 2?",
+      "body_text": "I love SimsGolf....I was curious to find out if there will be a SimsGolf 2?",
+      "first_seen_capture": "20060516054105",
+      "last_seen_capture": "20060516054105",
+      "seen_in_captures": [
+        "20060516054105"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054105id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=f14ace145b30829380d04cc2c7431410&directoryID=66&startRow=26&openItemID=item.66"
+    },
+    {
+      "id": "e879e7f17f5760a792775a10554917e1",
+      "author": "Timeshocker",
+      "author_id": "832657",
+      "date": "Jul-30-03 11:41 PM PDT",
+      "subject": "Re: Will there be 2?",
+      "body_html": "Since they never bothered to finish making SG1, I find it hard to believe there will be a sequel.",
+      "body_text": "Since they never bothered to finish making SG1, I find it hard to believe there will be a sequel.",
+      "first_seen_capture": "20060516054105",
+      "last_seen_capture": "20060516054105",
+      "seen_in_captures": [
+        "20060516054105"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20060516054105id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=f14ace145b30829380d04cc2c7431410&directoryID=66&startRow=26&openItemID=item.66"
+    }
+  ]
+}
