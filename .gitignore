@@ -10,3 +10,8 @@ __pycache__/
 # Large media bound for the files. R2 subdomain — provenance is in manifest.json,
 # the bytes are NOT committed. See README "Storage decision".
 /_r2_staging/
+
+# PIL-66 finalize runtime artifacts (transient)
+tools/.finalize.lock/
+tools/.finalize.done
+tools/finalize.log
