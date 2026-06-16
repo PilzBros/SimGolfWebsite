@@ -1,7 +1,1338 @@
 {
-  "generated_utc": "2026-06-16T15:36:49Z",
+  "generated_utc": "2026-06-16T16:22:18Z",
   "source": "simgolf.ea.com Exchange story listings (Wayback Machine)",
   "note": "Stories have no standalone detail page; these rows are parsed from the surviving listing pages.",
-  "count": 0,
-  "stories": []
+  "count": 266,
+  "stories": [
+    {
+      "id": 1,
+      "title": "The Quirky Golfers",
+      "author": "ZeeGolfer"
+    },
+    {
+      "id": 2,
+      "title": "A Secret, Not Believable",
+      "author": "whatnot60mhz"
+    },
+    {
+      "id": 4,
+      "title": "The Joke",
+      "author": "planetsmashers"
+    },
+    {
+      "id": 8,
+      "title": "Dog Day Afternoon",
+      "author": "mlsq42"
+    },
+    {
+      "id": 9,
+      "title": "The Dude Ranch of our Discontent",
+      "author": "patchneeded"
+    },
+    {
+      "id": 10,
+      "title": "If you know what I mean.",
+      "author": "mlsq42"
+    },
+    {
+      "id": 11,
+      "title": "See you in court.",
+      "author": "mlsq42"
+    },
+    {
+      "id": 12,
+      "title": "Fan Base",
+      "author": "mlsq42"
+    },
+    {
+      "id": 13,
+      "title": "Conspiracy Theory",
+      "author": "mlsq42"
+    },
+    {
+      "id": 14,
+      "title": "Bush",
+      "author": "ADirtyRumour"
+    },
+    {
+      "id": 16,
+      "title": "The Balloon",
+      "author": "dodger8000"
+    },
+    {
+      "id": 17,
+      "title": "Graduation",
+      "author": "whatnot60mhz"
+    },
+    {
+      "id": 18,
+      "title": "The Two Rivals",
+      "author": "GIGGAS2"
+    },
+    {
+      "id": 19,
+      "title": "Found Love On MTV",
+      "author": "kurst"
+    },
+    {
+      "id": 21,
+      "title": "Scuba Time",
+      "author": "Aileena"
+    },
+    {
+      "id": 24,
+      "title": "golf is great.",
+      "author": "Tee_Shot_Tom191"
+    },
+    {
+      "id": 28,
+      "title": "Vicious Feral Wildlife!",
+      "author": "patchneeded"
+    },
+    {
+      "id": 32,
+      "title": "Uno, duo, trey",
+      "author": "mlsq42"
+    },
+    {
+      "id": 34,
+      "title": "True Urban Myth",
+      "author": "mlsq42"
+    },
+    {
+      "id": 35,
+      "title": "You're not going to believe this...",
+      "author": "mlsq42"
+    },
+    {
+      "id": 39,
+      "title": "Hamlet",
+      "author": "ADirtyRumour"
+    },
+    {
+      "id": 40,
+      "title": "Questions Only",
+      "author": "mlsq42"
+    },
+    {
+      "id": 41,
+      "title": "Would you...",
+      "author": "mlsq42"
+    },
+    {
+      "id": 42,
+      "title": "Flog is more accurate",
+      "author": "mlsq42"
+    },
+    {
+      "id": 43,
+      "title": "One More Thing",
+      "author": "mlsq42"
+    },
+    {
+      "id": 44,
+      "title": "g",
+      "author": "phr34k"
+    },
+    {
+      "id": 49,
+      "title": "sdg",
+      "author": "Toddworld"
+    },
+    {
+      "id": 50,
+      "title": "Daughters Boyfriend",
+      "author": "SimMarine"
+    },
+    {
+      "id": 51,
+      "title": "An Odd Couple",
+      "author": "brknlf"
+    },
+    {
+      "id": 53,
+      "title": "Youth Sleuth",
+      "author": "brknlf"
+    },
+    {
+      "id": 54,
+      "title": "Modern Gangsters",
+      "author": "brknlf"
+    },
+    {
+      "id": 55,
+      "title": "Wild Animals",
+      "author": "brknlf"
+    },
+    {
+      "id": 56,
+      "title": "Zero Wing",
+      "author": "eep002"
+    },
+    {
+      "id": 71,
+      "title": "Porno Film",
+      "author": "ADirtyRumour"
+    },
+    {
+      "id": 74,
+      "title": "Duet- Istanbul",
+      "author": "mlsq42"
+    },
+    {
+      "id": 75,
+      "title": "Sex, Crime and more Sex",
+      "author": "mlsq42"
+    },
+    {
+      "id": 76,
+      "title": "Duet- New York State of Mind",
+      "author": "mlsq42"
+    },
+    {
+      "id": 79,
+      "title": "Pet Time",
+      "author": "everworlder_2001"
+    },
+    {
+      "id": 82,
+      "title": "Candy Sharing",
+      "author": "Washingtron"
+    },
+    {
+      "id": 83,
+      "title": "Long Lost Son",
+      "author": "Washingtron"
+    },
+    {
+      "id": 84,
+      "title": "Fun,More Fun!",
+      "author": "1esk"
+    },
+    {
+      "id": 86,
+      "title": "Confidence Scam Florida",
+      "author": "Washingtron"
+    },
+    {
+      "id": 87,
+      "title": "The Hilarity of Small Talk - Dentist",
+      "author": "Washingtron"
+    },
+    {
+      "id": 88,
+      "title": "Shady People",
+      "author": "GolfAnt"
+    },
+    {
+      "id": 91,
+      "title": "The Missing Lucky Golf Ball",
+      "author": "Aileena"
+    },
+    {
+      "id": 104,
+      "title": "Happy",
+      "author": "urza_the_planeswalker"
+    },
+    {
+      "id": 105,
+      "title": "my life",
+      "author": "1esk"
+    },
+    {
+      "id": 106,
+      "title": "Babes",
+      "author": "thefuglies"
+    },
+    {
+      "id": 107,
+      "title": "Stoners on the course",
+      "author": "buddmann10"
+    },
+    {
+      "id": 108,
+      "title": "Death by an Angel",
+      "author": "bradfornat"
+    },
+    {
+      "id": 109,
+      "title": "The Victim",
+      "author": "Sparklies2k1"
+    },
+    {
+      "id": 110,
+      "title": "EQ Hook-Up",
+      "author": "Sparklies2k1"
+    },
+    {
+      "id": 121,
+      "title": "Come Back to My Place",
+      "author": "nighttimerabbit"
+    },
+    {
+      "id": 123,
+      "title": "Credit to Eddie Murphy",
+      "author": "smille1052"
+    },
+    {
+      "id": 141,
+      "title": "Sim Wrestling",
+      "author": "KBEXPRESS"
+    },
+    {
+      "id": 142,
+      "title": "Criminal Intent",
+      "author": "pbear99dan"
+    },
+    {
+      "id": 144,
+      "title": "Love on the Links",
+      "author": "Spidey12345"
+    },
+    {
+      "id": 181,
+      "title": "I hate Golf",
+      "author": "WizkidkteUFAF"
+    },
+    {
+      "id": 182,
+      "title": "Two Crazy Dogs",
+      "author": "WizkidkteUFAF"
+    },
+    {
+      "id": 202,
+      "title": "Movie Stars",
+      "author": "WizkidkteUFAF"
+    },
+    {
+      "id": 203,
+      "title": "One Flew Over the KOOKY's NEST",
+      "author": "KBEXPRESS"
+    },
+    {
+      "id": 223,
+      "title": "Mathematical Mystery Tour",
+      "author": "YoungPG"
+    },
+    {
+      "id": 262,
+      "title": "The Big Cheese",
+      "author": "fordfankyle"
+    },
+    {
+      "id": 282,
+      "title": "Doofus Central",
+      "author": "Pond11"
+    },
+    {
+      "id": 302,
+      "title": "Life of Crime",
+      "author": "BigKourt"
+    },
+    {
+      "id": 322,
+      "title": "Going Ape",
+      "author": "mrtee073"
+    },
+    {
+      "id": 342,
+      "title": "Let's get married!",
+      "author": "jenjensiiim"
+    },
+    {
+      "id": 362,
+      "title": "Indecent Affair",
+      "author": "ADirtyRumour"
+    },
+    {
+      "id": 382,
+      "title": "Internet 2.0",
+      "author": "MasterSim3K"
+    },
+    {
+      "id": 402,
+      "title": "I think therefore I am... SIM",
+      "author": "BigKourt"
+    },
+    {
+      "id": 403,
+      "title": "Golfmousey",
+      "author": "Krinkles"
+    },
+    {
+      "id": 404,
+      "title": "An older guy's story",
+      "author": "Krinkles"
+    },
+    {
+      "id": 422,
+      "title": "Bella Goth!",
+      "author": "Krinkles"
+    },
+    {
+      "id": 442,
+      "title": "Our Story",
+      "author": "BeckleHeckle"
+    },
+    {
+      "id": 443,
+      "title": "Fruit Invasion",
+      "author": "brakiscool"
+    },
+    {
+      "id": 462,
+      "title": "Famous Golf Courses",
+      "author": "EnduringFreedom"
+    },
+    {
+      "id": 482,
+      "title": "Jedi Knights",
+      "author": "WizkidkteUFAF"
+    },
+    {
+      "id": 502,
+      "title": "I'm glad you love my course",
+      "author": "Krinkles"
+    },
+    {
+      "id": 522,
+      "title": "Two Lovers",
+      "author": "WizkidkteUFAF"
+    },
+    {
+      "id": 523,
+      "title": "Big Balls",
+      "author": "Max_Power16"
+    },
+    {
+      "id": 542,
+      "title": "Anything",
+      "author": "mrboddygolf"
+    },
+    {
+      "id": 543,
+      "title": "No Bathrooms",
+      "author": "Jizmak3"
+    },
+    {
+      "id": 544,
+      "title": "Star Whores",
+      "author": "Max_Power16"
+    },
+    {
+      "id": 562,
+      "title": "An older guy's story #2",
+      "author": "Krinkles"
+    },
+    {
+      "id": 563,
+      "title": "The former champ",
+      "author": "EvenFLow215"
+    },
+    {
+      "id": 564,
+      "title": "Favorite Band",
+      "author": "muitnymike"
+    },
+    {
+      "id": 582,
+      "title": "the bin laden theory",
+      "author": "bigmh26"
+    },
+    {
+      "id": 602,
+      "title": "Love at First Bite",
+      "author": "Calphalon"
+    },
+    {
+      "id": 642,
+      "title": "Trekkies",
+      "author": "ekid2005"
+    },
+    {
+      "id": 682,
+      "title": "The female genitalia",
+      "author": "Greenguy62587"
+    },
+    {
+      "id": 723,
+      "title": "Afterlife",
+      "author": "McGrey"
+    },
+    {
+      "id": 742,
+      "title": "Central on big courses.",
+      "author": "Krinkles"
+    },
+    {
+      "id": 782,
+      "title": "Romeo and Juliet Present",
+      "author": "DY86"
+    },
+    {
+      "id": 783,
+      "title": "Hangin Around",
+      "author": "DY86"
+    },
+    {
+      "id": 802,
+      "title": "We can work something out",
+      "author": "collegestudent"
+    },
+    {
+      "id": 842,
+      "title": "Simpsons",
+      "author": "Baron_Scot92"
+    },
+    {
+      "id": 843,
+      "title": "Yankees suck",
+      "author": "Baron_Scot92"
+    },
+    {
+      "id": 844,
+      "title": "Love me tender",
+      "author": "malekiss"
+    },
+    {
+      "id": 845,
+      "title": "Simpsons Trivia",
+      "author": "Baron_Scot92"
+    },
+    {
+      "id": 882,
+      "title": "Information Tech",
+      "author": "Goldenfir"
+    },
+    {
+      "id": 902,
+      "title": "Sex Life",
+      "author": "Aerofan"
+    },
+    {
+      "id": 942,
+      "title": "Simpsons Trivia II",
+      "author": "Baron_Scot92"
+    },
+    {
+      "id": 962,
+      "title": "Simpsons Trivia III",
+      "author": "Baron_Scot92"
+    },
+    {
+      "id": 982,
+      "title": "I'm back!!!!",
+      "author": "mlsq42"
+    },
+    {
+      "id": 983,
+      "title": "Super Mortal",
+      "author": "Master_of_Anvils"
+    },
+    {
+      "id": 1002,
+      "title": "Simpsons Trivia - Moe",
+      "author": "Baron_Scot92"
+    },
+    {
+      "id": 1022,
+      "title": "The sex change.",
+      "author": "iamitemhead"
+    },
+    {
+      "id": 1023,
+      "title": "I Spy",
+      "author": "iamitemhead"
+    },
+    {
+      "id": 1042,
+      "title": "Simpsons Trivia - Marge",
+      "author": "Baron_Scot92"
+    },
+    {
+      "id": 1062,
+      "title": "Simpsons Trivia - Mr Burns",
+      "author": "Baron_Scot92"
+    },
+    {
+      "id": 1082,
+      "title": "Cats 4 eva",
+      "author": "Bratty1013"
+    },
+    {
+      "id": 1083,
+      "title": "Homage to Papa John",
+      "author": "atlashill"
+    },
+    {
+      "id": 1084,
+      "title": "Messy",
+      "author": "JMG44"
+    },
+    {
+      "id": 1102,
+      "title": "Treasure Island",
+      "author": "Thermonuke"
+    },
+    {
+      "id": 1122,
+      "title": "Simpsons Fun",
+      "author": "mikeboozz"
+    },
+    {
+      "id": 1123,
+      "title": "Just Having a Little Fun",
+      "author": "JMG44"
+    },
+    {
+      "id": 1124,
+      "title": "Captain's Log",
+      "author": "willowptarmigan"
+    },
+    {
+      "id": 1142,
+      "title": "Judge Evil vs. Phill",
+      "author": "Mime107"
+    },
+    {
+      "id": 1162,
+      "title": "British as we know it.",
+      "author": "Simgolf_11"
+    },
+    {
+      "id": 1163,
+      "title": "British as we know it. 2",
+      "author": "Simgolf_11"
+    },
+    {
+      "id": 1164,
+      "title": "The Cable Modem",
+      "author": "Icecoldman"
+    },
+    {
+      "id": 1182,
+      "title": "Hate world",
+      "author": "millwood"
+    },
+    {
+      "id": 1202,
+      "title": "British as we know it. 3",
+      "author": "Simgolf_11"
+    },
+    {
+      "id": 1222,
+      "title": "British as we know it. 4",
+      "author": "Simgolf_11"
+    },
+    {
+      "id": 1242,
+      "title": "Puff the magic dragon",
+      "author": "KI0052"
+    },
+    {
+      "id": 1283,
+      "title": "Politico",
+      "author": "TsungZhutang"
+    },
+    {
+      "id": 1302,
+      "title": "Sexy",
+      "author": "nludwig19"
+    },
+    {
+      "id": 1322,
+      "title": "Jurrasic Park",
+      "author": "DeathskytheDuo"
+    },
+    {
+      "id": 1342,
+      "title": "American Empire Decline (French)",
+      "author": "BionicBen"
+    },
+    {
+      "id": 1362,
+      "title": "The Pot Of Gold",
+      "author": "SubLazer"
+    },
+    {
+      "id": 1382,
+      "title": "A Golf Car",
+      "author": "SimGolferNumbur1"
+    },
+    {
+      "id": 1383,
+      "title": "Movie Star Talk",
+      "author": "SimGolferNumbur1"
+    },
+    {
+      "id": 1402,
+      "title": "Are We There Yet",
+      "author": "Trofalger"
+    },
+    {
+      "id": 1422,
+      "title": "Love at First Bite",
+      "author": "velsim"
+    },
+    {
+      "id": 1442,
+      "title": "Buy My Stuff!",
+      "author": "SimGolferNumbur1"
+    },
+    {
+      "id": 1462,
+      "title": "Grandpa",
+      "author": "allstar52489"
+    },
+    {
+      "id": 1482,
+      "title": "The life of a golfer",
+      "author": "Rybolton"
+    },
+    {
+      "id": 1483,
+      "title": "Hows Life Treating Ya",
+      "author": "Gary_Golf_121"
+    },
+    {
+      "id": 1502,
+      "title": "The Designer",
+      "author": "allstar52489"
+    },
+    {
+      "id": 1522,
+      "title": "The St. Louis Cardinals Baseball game vs. Cubs",
+      "author": "JMG44"
+    },
+    {
+      "id": 1542,
+      "title": "Lobo",
+      "author": "ozjesting"
+    },
+    {
+      "id": 1562,
+      "title": "Onward to Victory",
+      "author": "ozjesting"
+    },
+    {
+      "id": 1582,
+      "title": "Krinkles is back",
+      "author": "Krinkles"
+    },
+    {
+      "id": 1602,
+      "title": "The Jungle",
+      "author": "sgaharlequin"
+    },
+    {
+      "id": 1622,
+      "title": "Work Relationship",
+      "author": "justmeee"
+    },
+    {
+      "id": 1642,
+      "title": "Suck Me",
+      "author": "justmeee"
+    },
+    {
+      "id": 1643,
+      "title": "Lets Go",
+      "author": "justmeee"
+    },
+    {
+      "id": 1662,
+      "title": "Club Stealer",
+      "author": "TK_Devourer"
+    },
+    {
+      "id": 1682,
+      "title": "Beautiful Thing",
+      "author": "FatherHubert"
+    },
+    {
+      "id": 1704,
+      "title": "cutting the strings",
+      "author": "kbigmo"
+    },
+    {
+      "id": 1722,
+      "title": "Star Wars Diving",
+      "author": "leeianwurn"
+    },
+    {
+      "id": 1723,
+      "title": "SimGolf",
+      "author": "gelderscheblom"
+    },
+    {
+      "id": 1724,
+      "title": "Cars",
+      "author": "Tadonka"
+    },
+    {
+      "id": 1742,
+      "title": "se lost love",
+      "author": "tralala81"
+    },
+    {
+      "id": 1762,
+      "title": "Ready, Willing AND Able",
+      "author": "justmeee"
+    },
+    {
+      "id": 1782,
+      "title": "aaa",
+      "author": "kabclan"
+    },
+    {
+      "id": 1783,
+      "title": "Friendship Forged",
+      "author": "Michael1204"
+    },
+    {
+      "id": 1802,
+      "title": "New Record",
+      "author": "fanothaft"
+    },
+    {
+      "id": 1822,
+      "title": "One time...",
+      "author": "munzee"
+    },
+    {
+      "id": 1862,
+      "title": "The Truth",
+      "author": "moseley1323"
+    },
+    {
+      "id": 1882,
+      "title": "My Pet",
+      "author": "Dragonball2990"
+    },
+    {
+      "id": 1903,
+      "title": "the mysteries of the golf course",
+      "author": "zhang_jiao"
+    },
+    {
+      "id": 1922,
+      "title": "Haunting on the Links",
+      "author": "Tilandra"
+    },
+    {
+      "id": 1923,
+      "title": "White Sale",
+      "author": "Tilandra"
+    },
+    {
+      "id": 1924,
+      "title": "Payday Blues",
+      "author": "Tilandra"
+    },
+    {
+      "id": 1942,
+      "title": "the lovers story",
+      "author": "zhang_jiao"
+    },
+    {
+      "id": 1982,
+      "title": "For love of Pizza",
+      "author": "Tilandra"
+    },
+    {
+      "id": 2002,
+      "title": "A Model Story",
+      "author": "propupdate"
+    },
+    {
+      "id": 2022,
+      "title": "The Cheerleader 1",
+      "author": "gemini2779"
+    },
+    {
+      "id": 2023,
+      "title": "The Cheerleader 2",
+      "author": "gemini2779"
+    },
+    {
+      "id": 2024,
+      "title": "The Cheerleader 3",
+      "author": "gemini2779"
+    },
+    {
+      "id": 2042,
+      "title": "A good excuse",
+      "author": "Ickle_Ronnie"
+    },
+    {
+      "id": 2043,
+      "title": "May the force will be with you",
+      "author": "Ickle_Ronnie"
+    },
+    {
+      "id": 2062,
+      "title": "Lost Golfball",
+      "author": "Ickle_Ronnie"
+    },
+    {
+      "id": 2063,
+      "title": "Beauty Tips",
+      "author": "Ickle_Ronnie"
+    },
+    {
+      "id": 2064,
+      "title": "American Werewolf",
+      "author": "Ickle_Ronnie"
+    },
+    {
+      "id": 2082,
+      "title": "I stalked him too!",
+      "author": "BUHFLAI"
+    },
+    {
+      "id": 2102,
+      "title": "Secret Agent",
+      "author": "KamikazePilot"
+    },
+    {
+      "id": 2122,
+      "title": "Star Trek & Golf",
+      "author": "propupdate"
+    },
+    {
+      "id": 2142,
+      "title": "A quick relationship",
+      "author": "Jow88"
+    },
+    {
+      "id": 2162,
+      "title": "hey",
+      "author": "olelele"
+    },
+    {
+      "id": 2182,
+      "title": "Polsk jjzyk",
+      "author": "olelele"
+    },
+    {
+      "id": 2202,
+      "title": "Lord of the rings - The fellowship of the ring",
+      "author": "Ickle_Ronnie"
+    },
+    {
+      "id": 2222,
+      "title": "Behind the bush",
+      "author": "Spy_Net"
+    },
+    {
+      "id": 2242,
+      "title": "Exterminate",
+      "author": "Lord_Melchett"
+    },
+    {
+      "id": 2302,
+      "title": "v",
+      "author": "gottheboom"
+    },
+    {
+      "id": 2322,
+      "title": "The PS2 Comes Alive!",
+      "author": "Skata22"
+    },
+    {
+      "id": 2342,
+      "title": "LA Familia",
+      "author": "LukeGHS87"
+    },
+    {
+      "id": 2382,
+      "title": "Happy Club Guy",
+      "author": "Jcranjel"
+    },
+    {
+      "id": 2402,
+      "title": "Tiger Woods meets Lion Irons",
+      "author": "ashjcc"
+    },
+    {
+      "id": 2542,
+      "title": "Security",
+      "author": "Polytten"
+    },
+    {
+      "id": 2543,
+      "title": "Practical jokes.",
+      "author": "Polytten"
+    },
+    {
+      "id": 2563,
+      "title": "Buddy & Laddie VIII - Reality",
+      "author": "Ickle_Ronnie"
+    },
+    {
+      "id": 2582,
+      "title": "Burning Desire",
+      "author": "ChrisJClegg"
+    },
+    {
+      "id": 2602,
+      "title": "HLA! HLA!",
+      "author": "mlsq42"
+    },
+    {
+      "id": 2622,
+      "title": "Behind the bush!",
+      "author": "Gib89"
+    },
+    {
+      "id": 2642,
+      "title": "Binge drinking",
+      "author": "Serokahn"
+    },
+    {
+      "id": 2662,
+      "title": "The Meaning of Life",
+      "author": "pepsi104"
+    },
+    {
+      "id": 2663,
+      "title": "Dreams",
+      "author": "pepsi104"
+    },
+    {
+      "id": 2682,
+      "title": "Rap Star",
+      "author": "dankster24"
+    },
+    {
+      "id": 2702,
+      "title": "Romance",
+      "author": "resreges"
+    },
+    {
+      "id": 2722,
+      "title": "The Golf Of The Living Dead",
+      "author": "HylianLink"
+    },
+    {
+      "id": 7743,
+      "title": "The longest Day",
+      "author": "I_Wuv_Sims2"
+    },
+    {
+      "id": 7745,
+      "title": "Cheese in the Microwave",
+      "author": "ForeBam"
+    },
+    {
+      "id": 7746,
+      "title": "Lost time",
+      "author": "ForeBam"
+    },
+    {
+      "id": 7747,
+      "title": "Revenge of the Nerds",
+      "author": "ForeBam"
+    },
+    {
+      "id": 7748,
+      "title": "The Matrix has you",
+      "author": "ForeBam"
+    },
+    {
+      "id": 7749,
+      "title": "The Pepsi Generation",
+      "author": "ForeBam"
+    },
+    {
+      "id": 7750,
+      "title": "Fifteen Minute Nap",
+      "author": "ForeBam"
+    },
+    {
+      "id": 7751,
+      "title": "Cat Strings",
+      "author": "ForeBam"
+    },
+    {
+      "id": 7802,
+      "title": "Le Golf",
+      "author": "MDUda"
+    },
+    {
+      "id": 7823,
+      "title": "The Monther Ship Doomed",
+      "author": "Links_Man_2003"
+    },
+    {
+      "id": 7882,
+      "title": "Drama Class",
+      "author": "atlashill"
+    },
+    {
+      "id": 7902,
+      "title": "the day of a boy",
+      "author": "booboonic"
+    },
+    {
+      "id": 7962,
+      "title": "The freakiest movie",
+      "author": "detective_strongbad"
+    },
+    {
+      "id": 7982,
+      "title": "Poketropolis Episode 1- Genesis",
+      "author": "Duffy1234567890"
+    },
+    {
+      "id": 8002,
+      "title": "Kansas State Wildcats",
+      "author": "bjones89"
+    },
+    {
+      "id": 8022,
+      "title": "The bargain",
+      "author": "steffo_1"
+    },
+    {
+      "id": 8042,
+      "title": "Beatless Part 1",
+      "author": "mutilated"
+    },
+    {
+      "id": 8062,
+      "title": "Beatless Part 2",
+      "author": "mutilated"
+    },
+    {
+      "id": 8082,
+      "title": "Music Lesson",
+      "author": "gregycwa"
+    },
+    {
+      "id": 8102,
+      "title": "Gibberish talk",
+      "author": "honkwomp"
+    },
+    {
+      "id": 8122,
+      "title": "Baby you can drive my car",
+      "author": "mutilated"
+    },
+    {
+      "id": 8142,
+      "title": "The High-Tech Curve",
+      "author": "darkflight"
+    },
+    {
+      "id": 8182,
+      "title": "Quickstep and Sidekick",
+      "author": "mutilated"
+    },
+    {
+      "id": 8202,
+      "title": "Star Wars",
+      "author": "Shoecarney"
+    },
+    {
+      "id": 8203,
+      "title": "Wife in Labor",
+      "author": "Shoecarney"
+    },
+    {
+      "id": 8222,
+      "title": "Shining - Jack Meets Grady",
+      "author": "gowizards"
+    },
+    {
+      "id": 8242,
+      "title": "Cursed",
+      "author": "strawberriesandwhippedcream"
+    },
+    {
+      "id": 8262,
+      "title": "StarWars 2",
+      "author": "Shoecarney"
+    },
+    {
+      "id": 8263,
+      "title": "Rednecks on golf",
+      "author": "Shoecarney"
+    },
+    {
+      "id": 8282,
+      "title": "Third Period Report",
+      "author": "strawberriesandwhippedcream"
+    },
+    {
+      "id": 8302,
+      "title": "Who Has the Rights",
+      "author": "DodgerAce"
+    },
+    {
+      "id": 8322,
+      "title": "Squirrel Love",
+      "author": "DodgerAce"
+    },
+    {
+      "id": 8342,
+      "title": "Cow Herder",
+      "author": "strawberriesandwhippedcream"
+    },
+    {
+      "id": 8362,
+      "title": "Golf Lessons",
+      "author": "DodgerAce"
+    },
+    {
+      "id": 8382,
+      "title": "Cameron or Kylie",
+      "author": "Silky_BB"
+    },
+    {
+      "id": 8383,
+      "title": "Paranoiamen 5000",
+      "author": "medinaanidem"
+    },
+    {
+      "id": 8402,
+      "title": "Canine Kharma",
+      "author": "Roseanne523"
+    },
+    {
+      "id": 8422,
+      "title": "The Inventor",
+      "author": "ragingwildebeest"
+    },
+    {
+      "id": 8442,
+      "title": "The Animals",
+      "author": "Itama"
+    },
+    {
+      "id": 8462,
+      "title": "Comics in Style",
+      "author": "esb1994"
+    },
+    {
+      "id": 8482,
+      "title": "Characters",
+      "author": "ScytherJ"
+    },
+    {
+      "id": 8483,
+      "title": "Blonde Jokes",
+      "author": "ScytherJ"
+    },
+    {
+      "id": 8502,
+      "title": "Telling Jokes",
+      "author": "0123_abcd"
+    },
+    {
+      "id": 8522,
+      "title": "golf day",
+      "author": "babyantics"
+    },
+    {
+      "id": 8542,
+      "title": "Porn Film",
+      "author": "RobRuim"
+    },
+    {
+      "id": 8563,
+      "title": "Plum or Prune",
+      "author": "ProEd007"
+    },
+    {
+      "id": 8582,
+      "title": "the game",
+      "author": "big_marc"
+    },
+    {
+      "id": 8622,
+      "title": "The Girl",
+      "author": "ChrisVan226"
+    },
+    {
+      "id": 8642,
+      "title": "Murder",
+      "author": "uyar"
+    },
+    {
+      "id": 8682,
+      "title": "Curves",
+      "author": "richtricked"
+    },
+    {
+      "id": 8702,
+      "title": "The NiGhTmArE",
+      "author": "Cosmo1973mouse"
+    },
+    {
+      "id": 8722,
+      "title": "When Good Things go Bad",
+      "author": "Larrygolp"
+    },
+    {
+      "id": 8743,
+      "title": "PS2",
+      "author": "arronn"
+    },
+    {
+      "id": 8763,
+      "title": "Rockstar meets Opera Singer",
+      "author": "Tarten_Trixie_Mad_On_Sims"
+    },
+    {
+      "id": 8783,
+      "title": "Big Buts",
+      "author": "JLJNJE"
+    },
+    {
+      "id": 8803,
+      "title": "my computer",
+      "author": "golf_guy_100"
+    },
+    {
+      "id": 8823,
+      "title": "love me or love me not",
+      "author": "momgolf"
+    },
+    {
+      "id": 8843,
+      "title": "male blow job",
+      "author": "goll1966"
+    },
+    {
+      "id": 8863,
+      "title": "Name that Tune",
+      "author": "BearySport"
+    },
+    {
+      "id": 8924,
+      "title": "Peggy's Round",
+      "author": "dbelll"
+    },
+    {
+      "id": 8943,
+      "title": "Guess Who",
+      "author": "robemichael"
+    },
+    {
+      "id": 8963,
+      "title": "Sillytime",
+      "author": "MaxisWren"
+    },
+    {
+      "id": 8983,
+      "title": "The Queer Eye for the Straight guy",
+      "author": "RN2STRONG4U"
+    },
+    {
+      "id": 9003,
+      "title": "A day at the Course",
+      "author": "_golfrules_"
+    }
+  ]
 }

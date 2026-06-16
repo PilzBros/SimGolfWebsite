@@ -4,40 +4,36 @@
 			<title>SimGolf: Exchange: Search Courses Results</title> 
 			<link rel="stylesheet" type="text/css" href="/mainstyle.css">
 			<script language="javascript" type="text/javascript">
-				
-				// Global variable(s)
-				var gbPreloadFlag = false;
-				
-				// Change navbar images.  (rollovers)
-				function changeNavbarImages(xsImageName, xsSuffix) {
-					var vsCurSection = "exchange";
-					
-					if(xsImageName != vsCurSection && gbPreloadFlag) {
-						document.images[xsImageName].src = "/shared/images/navbar/" + xsImageName + xsSuffix + ".gif";
-					}
-				}
-		
-				// Preload navbar images for rollovers.  This is included in this file because rollovers are used primarily only on
-				// navigation buttons, which every pages has.
-				function preloadImages() {
-					var vaFilenames = new Array( "home", "about", "exchange", "chatbbs", "downloads", "register", "help", "sitemap", "eacom", "eastore");
-					var vsPrefix = "/shared/images/navbar/";
-					var vsSuffix = "over.gif";
-					if (document.images) {
-						for (var i=0; i < vaFilenames.length; i++) {
-							var voTheImage = new Image();
-							voTheImage.src = vsPrefix + vaFilenames[i] + vsSuffix;
-						}
-					}
-					gbPreloadFlag = true;	// Set global variable
-				}
-				function main() {
-					preloadImages();
-		  						
-				}
-				
-			</script>
+			// Global variable(s)
+			var gbPreloadFlag = false;
 			
+			// Change navbar images.  (rollovers)
+			function changeNavbarImages(xsImageName, xsSuffix) {
+				var vsCurSection = "exchange";
+				
+				if(xsImageName != vsCurSection && gbPreloadFlag) {
+					document.images[xsImageName].src = "/shared/images/navbar/" + xsImageName + xsSuffix + ".gif";
+				}
+			}
+			
+			// Preload navbar images for rollovers.  This is included in this file because rollovers are used primarily only on
+			// navigation buttons, which every pages has.
+			function preloadImages() {
+				var vaFilenames = new Array( "home", "about", "exchange", "chatbbs", "downloads", "register", "help", "sitemap", "eacom", "eastore");
+				var vsPrefix = "/shared/images/navbar/";
+				var vsSuffix = "over.gif";
+				if (document.images) {
+					for (var i=0; i < vaFilenames.length; i++) {
+						var voTheImage = new Image();
+						voTheImage.src = vsPrefix + vaFilenames[i] + vsSuffix;
+					}
+				}
+				gbPreloadFlag = true;	// Set global variable
+			}
+			function main() {
+				preloadImages();
+							}
+			</script>
 								</head>
 		
 		<body marginheight="2" topmargin="2" marginwidth="4" leftmargin="4" style="margin:2; padding:2" onload="main();" >
@@ -49,7 +45,7 @@
 		<td>
 			<a href="/"><img src="/shared/images/navbar/simgolflogo.gif" border="0" width="188" height="68" alt=""></a></td>
 		<td>
-			<a href="/registration/start.php" ONMOUSEOVER="changeNavbarImages('register','over');" ONMOUSEOUT="changeNavbarImages('register','');" ONMOUSEUP="changeNavbarImages('register','');"><img src="/shared/images/navbar/register.gif" border="0" name="register" alt="Register" width="140" height="68"></a></td>
+			<a href="/news/register.php" ONMOUSEOVER="changeNavbarImages('register','over');" ONMOUSEOUT="changeNavbarImages('register','');" ONMOUSEUP="changeNavbarImages('register','');"><img src="/shared/images/navbar/register.gif" border="0" name="register" alt="Register" width="140" height="68"></a></td>
 		<td>
 			<a href="/help/" ONMOUSEOVER="changeNavbarImages('help','over');" ONMOUSEOUT="changeNavbarImages('help','');"><img src="/shared/images/navbar/help.gif" border="0" name="help" alt="Help" width="84" height="68"></a></td>
 		<td>
@@ -62,11 +58,11 @@
 </table>
 <!-- End (top) Toolbar Section -->
 		
-		<table border="0" cellspacing="0" cellpadding="0">
+		<table width="764" border="0" cellspacing="0" cellpadding="0">
 		<tr>
-			<td><img src="/shared/images/spacer.gif" alt="" width="163" height="1"></td>
-			<td><img src="/shared/images/spacer.gif" alt="" width="600" height="1"></td>
-			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="1"></td>
+			<td width="163"><img src="/shared/images/spacer.gif" alt="" width="163" height="1"></td>
+			<td width="600"><img src="/shared/images/spacer.gif" alt="" width="600" height="1"></td>
+			<td width="1"><img src="/shared/images/spacer.gif" alt="" width="1" height="1"></td>
 		</tr>
 		<tr>
 			<td valign="top" rowspan="2">
@@ -98,30 +94,19 @@
 
 			</td>
 			<td valign="top" align="center">
-		
-		<!-- Begin Banner Section [banner.php] -->
-		<table border="0" cellspacing="0" cellpadding="0">
-		<tr>
-			<td>
-				<script language="JavaScript1.1">
-				<!--
-				adSetBucketMN ('93017887');
-				adSetTarget("_new");
-				htmlAdWH('93017887', '468', '60');
-				//-->
-				</script>
-				<noscript>
-				
-				</noscript>
-			</td>
-			<td><img src="/shared/images/banner/rightbanner.gif" alt="" width="6" height="60" border="0"></td>
-		</tr>
-		<tr>
-			<td valign="top" colspan=2><img src="/shared/images/banner/bottombanner.gif" alt="" width="474" height="6" border="0"></td>
-		</tr>
-		</table>
-		<!-- End Banner Section -->
-
+				<!-- Begin Banner Section -->
+				<table border="0" cellspacing="0" cellpadding="0">
+				<tr>
+					<td>
+						<script language="JavaScript1.1" src="/images_common/bannerad_1of2.js"></script>
+					</td>
+					<td><img src="/shared/images/banner/rightbanner.gif" alt="" width="6" height="60" border="0"></td>
+				</tr>
+				<tr>
+					<td valign="top" colspan=2><img src="/shared/images/banner/bottombanner.gif" alt="" width="474" height="6" border="0"></td>
+				</tr>
+				</table>
+				<!-- End Banner Section -->
 			</td>
 			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="76"></td>
 		</tr>
@@ -134,7 +119,7 @@
 					<A href="/" target="_top"><font size="2" face="Arial,Helvetica,sans-serif" color="#000099"><b>SimGolf</b></font></a>
 					<font size="2" face="Arial,Helvetica,sans-serif" color="#3666b4"><b> : </b></font>
 					<A href="/exchange" target="_top"><font size="2" face="Arial,Helvetica,sans-serif" color="#000099"><b>SimGolf Exchange</b></font></a>
-					<font size="2" face="Arial,Helvetica,sans-serif" color="#3666b4"><b> : </b></font>
+					<font size="2" face="arial,helvetica" color="#3666b4"><b> : </b></font><a href="search.php?&sea_avatar_id=6046699"><font size="2" face="arial,helvetica" color="#000099"><b>Search Courses</b></font></a>					<font size="2" face="Arial,Helvetica,sans-serif" color="#3666b4"><b> : </b></font>
 					<font size="2" face="Arial,Helvetica,sans-serif" color="#999999"><b>Search Results</b></font>
 				</td>
 			</tr>
@@ -169,9 +154,8 @@
 														<tr>
 															<td>
 															
-	<span class="ContentBoxHeader">Newest &amp; Hottest</span><br>
+	<span class="ContentBoxHeader">Hottest</span><br>
 	<font size="1">
-	<a href="/exchange/courses/results.php?resultOrderBy=CREATION_DATE&resultOrderByDirection=desc">Newest Courses</a><br>
 	<a href="/exchange/courses/results.php?resultOrderBy=RANKING_AVERAGE&resultOrderByDirection=desc">Highest-Rated Courses</a><br>
 	<a href="/exchange/courses/results.php?resultOrderBy=DOWNLOAD_COUNT&resultOrderByDirection=desc">Most-Downloaded Courses</a><br>
 	<a href="/exchange/courses/results.php?searchType=RANDOM">Random Courses</a><br>
@@ -187,12 +171,6 @@
 	<a href="/exchange/courses/results.php?resultOrderBy=SKILL_RATING&resultOrderByDirection=desc">Highest Skill Courses</a><br>
 	<a href="/exchange/courses/results.php?resultOrderBy=SKILL_RATING&resultOrderByDirection=asc">Lowest Skill Courses</a><br>
 	<a href="/exchange/courses/results.php?resultOrderBy=IMAGINATION&resultOrderByDirection=desc">Most Imaginative Courses</a><br>
-	</font>
-	
-	<p>
-	<span class="ContentBoxHeader">Other</span><br>
-	<font size="1">
-	<a href="/exchange/courses/results.php?searchType=MYUPLOADS">My Courses</a><br>
 	</font>
 															</td>
 														</tr>
@@ -252,7 +230,7 @@
 														<form action="results.php" method="get">
 														<tr>
 															<td valign="top">
-																<img src="images/coursesbutton.gif" alt="" align="middle">&nbsp; Showing courses <b>1</b> - <b>7</b> of <b>7</b> found
+																<img src="images/coursesbutton.gif" alt="" align="middle">&nbsp; Showing courses <b>1</b> - <b>10</b> of <b>1,521</b> found
 																	<p>
 																<table width="348" border="0" cellspacing="0" cellpadding="0"><!-- Navigation table -->
 																	<tr valign="middle">
@@ -267,7 +245,7 @@
 																			results per page
 																		</td>
 																		<td width="83" align="right">Page:&nbsp;</td>
-																		<td width="52"><img src="../images/prevbutton_off.gif" width="26" height="24" border="0" alt=""><img src="../images/nextbutton_off.gif" width="26" height="24" border="0" alt=""></td>
+																		<td width="52"><img src="../images/prevbutton_off.gif" width="26" height="24" border="0" alt=""><input type="image" name="next" src="../images/nextbutton_on.gif" width="26" height="24" border="0" alt=""></td>
 																	</tr>
 																</table>
 																	</td>
@@ -275,155 +253,221 @@
 															<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
 														<tr>
 															<td style="word-wrap: break-word; width: 348;">
-																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/B/BrewHaGolfman/CSE/BrewHaGolfman_4e696f6272617261204e6174696f6e616c204368616d70696f6e73686970/BrewHaGolfman_4e696f6272617261204e6174696f6e616c204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
-																<span class="Name">Niobrara National Championship</span><br>
-																<b>Created By:</b> <a href="results.php?search_avatar_id=6046699">BrewHaGolfman</a><br>
-																<b>Type:</b> Park<br>
-																<b>Holes:</b> 18<br>
-																<b>Par:</b> 72<br>
-																<b>Total Downloads:</b> 10<br>
-																<b>User Rating:</b> Not yet rated<br>
-																<b>Description:</b> Play A Round of Golf on the Scenic Sandhills of North Central Nebraska along the beautiful Niobrara ...<br>
-															</td>
-														</tr>
-														<tr>
-															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
-														</tr>
-														<tr align="right">
-															<td>	<a onclick="window.open('../detail/2704.html', 'cse_detail_2704', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/2704.html">View course details</a>
-	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=2704&asset_type=CSE', 'course_download_2704', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=2704&asset_type=CSE">Download this course (94 Kb)</a>
-			</td>
-														</tr><!-- End of search results item -->
-																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
-														<tr>
-															<td style="word-wrap: break-word; width: 348;">
-																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/B/BrewHaGolfman/CSE/BrewHaGolfman_4c6566746f7665722053616c6d6f6e204368616d70696f6e73686970/BrewHaGolfman_4c6566746f7665722053616c6d6f6e204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
-																<span class="Name">Leftover Salmon Championship</span><br>
-																<b>Created By:</b> <a href="results.php?search_avatar_id=6046699">BrewHaGolfman</a><br>
-																<b>Type:</b> Links<br>
-																<b>Holes:</b> 18<br>
-																<b>Par:</b> 72<br>
-																<b>Total Downloads:</b> 20<br>
-																<b>User Rating:</b> Not yet rated<br>
-																<b>Description:</b> This Is my new favorite course, A Coastal links course with quite a few classics, but it is built mo...<br>
-															</td>
-														</tr>
-														<tr>
-															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
-														</tr>
-														<tr align="right">
-															<td>	<a onclick="window.open('../detail/2481.html', 'cse_detail_2481', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/2481.html">View course details</a>
-	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=2481&asset_type=CSE', 'course_download_2481', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=2481&asset_type=CSE">Download this course (94 Kb)</a>
-			</td>
-														</tr><!-- End of search results item -->
-																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
-														<tr>
-															<td style="word-wrap: break-word; width: 348;">
-																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/B/BrewHaGolfman/CSE/BrewHaGolfman_54686520537472696e672043686565736520496e636964656e74204368616d70696f6e73686970/BrewHaGolfman_54686520537472696e672043686565736520496e636964656e74204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
-																<span class="Name">The String Cheese Incident Championship</span><br>
-																<b>Created By:</b> <a href="results.php?search_avatar_id=6046699">BrewHaGolfman</a><br>
-																<b>Type:</b> Park<br>
-																<b>Holes:</b> 18<br>
-																<b>Par:</b> 71<br>
-																<b>Total Downloads:</b> 26<br>
-																<b>User Rating:</b> Not yet rated<br>
-																<b>Description:</b> This course was designed on difficult.  It has a 98 SGA rating(Two Holes lack variety)  14 or 15 cla...<br>
-															</td>
-														</tr>
-														<tr>
-															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
-														</tr>
-														<tr align="right">
-															<td>	<a onclick="window.open('../detail/2202.html', 'cse_detail_2202', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/2202.html">View course details</a>
-	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=2202&asset_type=CSE', 'course_download_2202', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=2202&asset_type=CSE">Download this course (94 Kb)</a>
-			</td>
-														</tr><!-- End of search results item -->
-																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
-														<tr>
-															<td style="word-wrap: break-word; width: 348;">
-																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/B/BrewHaGolfman/CSE/BrewHaGolfman_33272773204172652057696c6420476f6c6620436c7562/BrewHaGolfman_33272773204172652057696c6420476f6c6620436c7562_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
-																<span class="Name">3's Are Wild Golf Club</span><br>
-																<b>Created By:</b> <a href="results.php?search_avatar_id=6046699">BrewHaGolfman</a><br>
-																<b>Type:</b> Desert<br>
-																<b>Holes:</b> 9<br>
-																<b>Par:</b> 27<br>
-																<b>Total Downloads:</b> 19<br>
-																<b>User Rating:</b> Not yet rated<br>
-																<b>Description:</b> Here is a very... VERY!!! Tricky 9 hole par 3 course... I suggest a 100% golfer to play this puppy a...<br>
-															</td>
-														</tr>
-														<tr>
-															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
-														</tr>
-														<tr align="right">
-															<td>	<a onclick="window.open('../detail/1481.html', 'cse_detail_1481', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/1481.html">View course details</a>
-	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=1481&asset_type=CSE', 'course_download_1481', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=1481&asset_type=CSE">Download this course (94 Kb)</a>
-			</td>
-														</tr><!-- End of search results item -->
-																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
-														<tr>
-															<td style="word-wrap: break-word; width: 348;">
-																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/B/BrewHaGolfman/CSE/BrewHaGolfman_54686520426967205775204368616d70696f6e73686970/BrewHaGolfman_54686520426967205775204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
-																<span class="Name">The Big Wu Championship</span><br>
-																<b>Created By:</b> <a href="results.php?search_avatar_id=6046699">BrewHaGolfman</a><br>
+																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/t/twoshoesstu/CSE/twoshoesstu_5275696d736967204368616d70696f6e73686970/twoshoesstu_5275696d736967204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
+																<span class="Name">Ruimsig Championship</span><br>
+																<b>Created By:</b> <a href="results.php?search_avatar_id=11248472">twoshoesstu</a><br>
 																<b>Type:</b> Tropical<br>
 																<b>Holes:</b> 18<br>
 																<b>Par:</b> 72<br>
-																<b>Total Downloads:</b> 172<br>
+																<b>Total Downloads:</b> 288<br>
 																<b>User Rating:</b> Not yet rated<br>
-																<b>Description:</b> This is the Big Daddy of my courses... The Big Wu... 18 complete classics and there is no way you'll...<br>
+																<b>Description:</b> Approximation of a Gary Player designed course found on the outskirts of Johannesburg. Venue for 200...<br>
 															</td>
 														</tr>
 														<tr>
 															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
 														</tr>
 														<tr align="right">
-															<td>	<a onclick="window.open('../detail/1422.html', 'cse_detail_1422', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/1422.html">View course details</a>
-	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=1422&asset_type=CSE', 'course_download_1422', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=1422&asset_type=CSE">Download this course (94 Kb)</a>
+															<td>	<a onclick="window.open('../detail/18999.html', 'cse_detail_18999', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/18999.html">View course details</a>
+	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18999&asset_type=CSE', 'course_download_18999', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18999&asset_type=CSE">Download course (94 Kb)</a>
 			</td>
 														</tr><!-- End of search results item -->
 																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
 														<tr>
 															<td style="word-wrap: break-word; width: 348;">
-																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/B/BrewHaGolfman/CSE/BrewHaGolfman_5468652047726561742057656e74204368616d70696f6e73686970/BrewHaGolfman_5468652047726561742057656e74204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
-																<span class="Name">The Great Went Championship</span><br>
-																<b>Created By:</b> <a href="results.php?search_avatar_id=6046699">BrewHaGolfman</a><br>
+																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/T/TIGERWOODSJR/CSE/TIGERWOODSJR_50696e656f616b20466f72657374204368616d70696f6e73686970/TIGERWOODSJR_50696e656f616b20466f72657374204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
+																<span class="Name">Pineoak Forest Championship</span><br>
+																<b>Created By:</b> <a href="results.php?search_avatar_id=11440253">TIGERWOODSJR</a><br>
+																<b>Type:</b> Park<br>
+																<b>Holes:</b> 18<br>
+																<b>Par:</b> 71<br>
+																<b>Total Downloads:</b> 243<br>
+																<b>User Rating:</b> Not yet rated<br>
+																<b>Description:</b> this is the complete course, of my first uploaded course, its a great course and you'll have bags of...<br>
+															</td>
+														</tr>
+														<tr>
+															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
+														</tr>
+														<tr align="right">
+															<td>	<a onclick="window.open('../detail/18998.html', 'cse_detail_18998', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/18998.html">View course details</a>
+	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18998&asset_type=CSE', 'course_download_18998', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18998&asset_type=CSE">Download course (94 Kb)</a>
+			</td>
+														</tr><!-- End of search results item -->
+																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
+														<tr>
+															<td style="word-wrap: break-word; width: 348;">
+																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/c/cdawg802477/CSE/cdawg802477_436865726f6b65652048696c6c73204368616d70696f6e73686970/cdawg802477_436865726f6b65652048696c6c73204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
+																<span class="Name">Cherokee Hills Championship</span><br>
+																<b>Created By:</b> <a href="results.php?search_avatar_id=6991267">cdawg802477</a><br>
+																<b>Type:</b> Park<br>
+																<b>Holes:</b> 18<br>
+																<b>Par:</b> 70<br>
+																<b>Total Downloads:</b> 192<br>
+																<b>User Rating:</b> Not yet rated<br>
+																<b>Description:</b> This is a difficult course for the average golfer. Its a very beautiful course as well.<br>
+															</td>
+														</tr>
+														<tr>
+															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
+														</tr>
+														<tr align="right">
+															<td>	<a onclick="window.open('../detail/18978.html', 'cse_detail_18978', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/18978.html">View course details</a>
+	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18978&asset_type=CSE', 'course_download_18978', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18978&asset_type=CSE">Download course (94 Kb)</a>
+			</td>
+														</tr><!-- End of search results item -->
+																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
+														<tr>
+															<td style="word-wrap: break-word; width: 348;">
+																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/h/huskerfan1994/CSE/huskerfan1994_4e617363617220436f75727365204368616d70696f6e73686970/huskerfan1994_4e617363617220436f75727365204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
+																<span class="Name">Nascar Course Championship</span><br>
+																<b>Created By:</b> <a href="results.php?search_avatar_id=11156320">huskerfan1994</a><br>
+																<b>Type:</b> Park<br>
+																<b>Holes:</b> 18<br>
+																<b>Par:</b> 77<br>
+																<b>Total Downloads:</b> 143<br>
+																<b>User Rating:</b> Not yet rated<br>
+																<b>Description:</b> Called the Nascar Course cause there are a lot of left turns in it. Enjoy this course.<br>
+															</td>
+														</tr>
+														<tr>
+															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
+														</tr>
+														<tr align="right">
+															<td>	<a onclick="window.open('../detail/18959.html', 'cse_detail_18959', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/18959.html">View course details</a>
+	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18959&asset_type=CSE', 'course_download_18959', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18959&asset_type=CSE">Download course (94 Kb)</a>
+			</td>
+														</tr><!-- End of search results item -->
+																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
+														<tr>
+															<td style="word-wrap: break-word; width: 348;">
+																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/h/huskerfan1994/CSE/huskerfan1994_436f756e7479204b696e6361696465204368616d70696f6e73686970/huskerfan1994_436f756e7479204b696e6361696465204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
+																<span class="Name">County Kincaide Championship</span><br>
+																<b>Created By:</b> <a href="results.php?search_avatar_id=11156320">huskerfan1994</a><br>
+																<b>Type:</b> Links<br>
+																<b>Holes:</b> 18<br>
+																<b>Par:</b> 73<br>
+																<b>Total Downloads:</b> 116<br>
+																<b>User Rating:</b> Not yet rated<br>
+																<b>Description:</b> A hilly, challeging course for the Sim Golfer, for the expert, low 60's is possilbe.<br>
+															</td>
+														</tr>
+														<tr>
+															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
+														</tr>
+														<tr align="right">
+															<td>	<a onclick="window.open('../detail/18958.html', 'cse_detail_18958', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/18958.html">View course details</a>
+	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18958&asset_type=CSE', 'course_download_18958', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18958&asset_type=CSE">Download course (94 Kb)</a>
+			</td>
+														</tr><!-- End of search results item -->
+																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
+														<tr>
+															<td style="word-wrap: break-word; width: 348;">
+																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/T/TIGERWOODSJR/CSE/TIGERWOODSJR_50696e65636f6e6520466f7265737420476f6c6620436c7562/TIGERWOODSJR_50696e65636f6e6520466f7265737420476f6c6620436c7562_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
+																<span class="Name">Pinecone Forest Golf Club</span><br>
+																<b>Created By:</b> <a href="results.php?search_avatar_id=11440253">TIGERWOODSJR</a><br>
+																<b>Type:</b> Park<br>
+																<b>Holes:</b> 9<br>
+																<b>Par:</b> 35<br>
+																<b>Total Downloads:</b> 96<br>
+																<b>User Rating:</b> Not yet rated<br>
+																<b>Description:</b> Half A course and flat but still great<br>
+															</td>
+														</tr>
+														<tr>
+															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
+														</tr>
+														<tr align="right">
+															<td>	<a onclick="window.open('../detail/18939.html', 'cse_detail_18939', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/18939.html">View course details</a>
+	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18939&asset_type=CSE', 'course_download_18939', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18939&asset_type=CSE">Download course (94 Kb)</a>
+			</td>
+														</tr><!-- End of search results item -->
+																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
+														<tr>
+															<td style="word-wrap: break-word; width: 348;">
+																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/s/snaphooks/CSE/snaphooks_546865204761756e746c6574204368616d70696f6e73686970/snaphooks_546865204761756e746c6574204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
+																<span class="Name">The Gauntlet Championship</span><br>
+																<b>Created By:</b> <a href="results.php?search_avatar_id=11432866">snaphooks</a><br>
 																<b>Type:</b> Links<br>
 																<b>Holes:</b> 18<br>
 																<b>Par:</b> 72<br>
-																<b>Total Downloads:</b> 51<br>
+																<b>Total Downloads:</b> 118<br>
 																<b>User Rating:</b> Not yet rated<br>
-																<b>Description:</b> THE GREAT WENT!!! 18 Hole par 72 championship course with 17 classic holes... (There is one Par 3 th...<br>
+																<b>Description:</b> Challenging links course<br>
 															</td>
 														</tr>
 														<tr>
 															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
 														</tr>
 														<tr align="right">
-															<td>	<a onclick="window.open('../detail/1181.html', 'cse_detail_1181', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/1181.html">View course details</a>
-	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=1181&asset_type=CSE', 'course_download_1181', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=1181&asset_type=CSE">Download this course (94 Kb)</a>
+															<td>	<a onclick="window.open('../detail/18938.html', 'cse_detail_18938', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/18938.html">View course details</a>
+	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18938&asset_type=CSE', 'course_download_18938', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18938&asset_type=CSE">Download course (94 Kb)</a>
 			</td>
 														</tr><!-- End of search results item -->
 																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
 														<tr>
 															<td style="word-wrap: break-word; width: 348;">
-																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/B/BrewHaGolfman/CSE/BrewHaGolfman_546572726170696e2053746174696f6e204368616d70696f6e73686970/BrewHaGolfman_546572726170696e2053746174696f6e204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
-																<span class="Name">Terrapin Station Championship</span><br>
-																<b>Created By:</b> <a href="results.php?search_avatar_id=6046699">BrewHaGolfman</a><br>
-																<b>Type:</b> Park<br>
+																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/j/jonnyH91/CSE/jonnyH91_49736c616e642050616c6d73204368616d70696f6e73686970/jonnyH91_49736c616e642050616c6d73204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
+																<span class="Name">Island Palms Championship</span><br>
+																<b>Created By:</b> <a href="results.php?search_avatar_id=11427526">jonnyH91</a><br>
+																<b>Type:</b> Tropical<br>
 																<b>Holes:</b> 18<br>
-																<b>Par:</b> 72<br>
-																<b>Total Downloads:</b> 77<br>
+																<b>Par:</b> 62<br>
+																<b>Total Downloads:</b> 130<br>
 																<b>User Rating:</b> Not yet rated<br>
-																<b>Description:</b> A Grand Slam Par 72 Course with 16 Classic Holes. A Total Skill Rating of 109.7 and fun over 200%. T...<br>
+																<b>Description:</b> This wil test your accuracy as well as your all round skills<br>
 															</td>
 														</tr>
 														<tr>
 															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
 														</tr>
 														<tr align="right">
-															<td>	<a onclick="window.open('../detail/842.html', 'cse_detail_842', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/842.html">View course details</a>
-	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=842&asset_type=CSE', 'course_download_842', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=842&asset_type=CSE">Download this course (94 Kb)</a>
+															<td>	<a onclick="window.open('../detail/18918.html', 'cse_detail_18918', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/18918.html">View course details</a>
+	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18918&asset_type=CSE', 'course_download_18918', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18918&asset_type=CSE">Download course (94 Kb)</a>
+			</td>
+														</tr><!-- End of search results item -->
+																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
+														<tr>
+															<td style="word-wrap: break-word; width: 348;">
+																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/W/Wolf3397/CSE/Wolf3397_4368726973746d61732050696e6573204368616d70696f6e73686970/Wolf3397_4368726973746d61732050696e6573204368616d70696f6e73686970_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
+																<span class="Name">Christmas Pines Championship</span><br>
+																<b>Created By:</b> <a href="results.php?search_avatar_id=11365746">Wolf3397</a><br>
+																<b>Type:</b> Park<br>
+																<b>Holes:</b> 18<br>
+																<b>Par:</b> 72<br>
+																<b>Total Downloads:</b> 114<br>
+																<b>User Rating:</b> Not yet rated<br>
+																<b>Description:</b> This course has a few tough holes to challenge most plyers and a few fun holes also. I think this co...<br>
+															</td>
+														</tr>
+														<tr>
+															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
+														</tr>
+														<tr align="right">
+															<td>	<a onclick="window.open('../detail/18899.html', 'cse_detail_18899', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/18899.html">View course details</a>
+	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18899&asset_type=CSE', 'course_download_18899', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18899&asset_type=CSE">Download course (94 Kb)</a>
+			</td>
+														</tr><!-- End of search results item -->
+																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr><!-- Begin one search results item -->
+														<tr>
+															<td style="word-wrap: break-word; width: 348;">
+																<table border="0" cellspacing="0" cellpadding="1" align="right"><tr><td bgcolor="#004d24"><img src="/sg_exchange/D/Dlshade/CSE/Dlshade_4f6365616e272773204564676520476f6c6620436c7562/Dlshade_4f6365616e272773204564676520476f6c6620436c7562_thumb.jpg" width="80" height="60" alt="" border="0"></td></tr></table>
+																<span class="Name">Ocean's Edge Golf Club</span><br>
+																<b>Created By:</b> <a href="results.php?search_avatar_id=11390922">Dlshade</a><br>
+																<b>Type:</b> Park<br>
+																<b>Holes:</b> 6<br>
+																<b>Par:</b> 24<br>
+																<b>Total Downloads:</b> 87<br>
+																<b>User Rating:</b> Not yet rated<br>
+																<b>Description:</b> Still in the works<br>
+															</td>
+														</tr>
+														<tr>
+															<td><img src="/images_common/onepixel.gif" width="1" height="5" border="0" alt=""></td>
+														</tr>
+														<tr align="right">
+															<td>	<a onclick="window.open('../detail/18898.html', 'cse_detail_18898', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=637,height=471'); return(false)" href="../detail/18898.html">View course details</a>
+	<img src="/images_common/onepixel.gif" width="30" height="1" border="0" alt="">			<a onclick="window.open('/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18898&asset_type=CSE', 'course_download_18898', 'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=518,height=450'); return(false)" href="/teleport/simgolf/dl_start.php?gsHeaderType=windowed&sg_course_id=18898&asset_type=CSE">Download course (94 Kb)</a>
 			</td>
 														</tr><!-- End of search results item -->
 																<tr><td align="center"><hr width="348" size="1" color="#004d24"></td></tr>
@@ -431,14 +475,14 @@
 															<td>
 																<table width="348" border="0" cellspacing="0" cellpadding="0">
 																	<tr align="right" valign="middle">
-																		<td width="296">Page:&nbsp;</td><td width="52"><img src="../images/prevbutton_off.gif" width="26" height="24" border="0" alt=""><img src="../images/nextbutton_off.gif" width="26" height="24" border="0" alt=""></td>
+																		<td width="296">Page:&nbsp;</td><td width="52"><img src="../images/prevbutton_off.gif" width="26" height="24" border="0" alt=""><input type="image" name="next" src="../images/nextbutton_on.gif" width="26" height="24" border="0" alt=""></td>
 																	</tr>
 																</table>
 															</td>
 														</tr>
 																<input type="hidden" name="startrow" value="1">
 														<input type="hidden" name="maxrows_previous" value="10">
-														<input type="hidden" name="search_avatar_id" value="6046699">
+														<input type="hidden" name="sea_avatar_id" value="6046699" />
 														</form>
 														<tr><td><img src="/shared/images/spacer.gif" alt="" width=1 height=5></td></tr>
 													</table>
@@ -477,7 +521,7 @@
 		<tr>
 			<td width="183"></td>
 			<td width="580" align="center" valign="middle">
-				<a href="http://www.esrb.org/code" target="_blank"><img src="/shared/images/footer/RPint.gif" alt="" hspace="5" vspace="0" border="0" width="87" height="50"></a>
+				<a href="http://www.esrb.com" target="_blank"><img src="/shared/images/footer/esrbe.gif" hspace="5" vspace="0" border="0" width="48" height="68" alt="Comic Mischief, Gambling"></a>
 				&nbsp;&nbsp;&nbsp;<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><img src="/shared/images/footer/priv.jpg" alt="Privacy Policy" hspace="5" vspace="0" border="0" width="116" height="43"></a>
 			</td>
 		</tr>
@@ -493,8 +537,7 @@
 		</tr>
 		</table>
 		
-		
-		
+		<script language="JavaScript1.1" src="/images_common/bannerad_2of2.js"></script>
 		</body>
 		</html>
 			
