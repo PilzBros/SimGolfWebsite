@@ -482,3 +482,34 @@ served from storage. All other home/downloads links resolve.
 
 <!-- templates-missing:end -->
 
+<!-- linkcheck-missing:start -->
+## Link-check: confirmed gaps (PIL-68)
+
+_Maintained alongside `tools/known_missing.txt` and `tools/linkcheck.py`._
+
+The full link-check found these references to things genuinely not in the archive.
+They are recorded here and in `tools/known_missing.txt` so the link-check can pass
+honestly instead of papering over a real break.
+
+### Forum emoticons never captured
+
+Posts used `icon_emot_wink.gif` (9 references) and `icon_emot_tongue.gif` (1), but the
+Wayback Machine never captured either — both are absent from all 19,625 domain captures
+in the CDX index (only `icon_emot_happy.gif` and `icon_emot_sad.gif` were archived). The
+post `<img>` references are preserved as written; the GIFs are lost. PIL-68 corrected the
+relative paths to `/bbs/images/…`, so the two emoticons that *do* exist now render.
+
+### Chat board (`/chatbbs`) has no landing page
+
+The toolbar and site map link to `/chatbbs/`, but Wayback only captured the chat board's
+login/landing chrome (images), never a usable index or any chat-thread content (see the
+PIL-65 forum gaps above). The links are kept so the original site structure stays visible;
+there is no page behind them.
+
+### Inert login endpoint
+
+The home page's `index.php?login=true` is the 2002 login action — a server-side feature
+with no static target. Preserved as historical, not a recoverable page.
+
+<!-- linkcheck-missing:end -->
+

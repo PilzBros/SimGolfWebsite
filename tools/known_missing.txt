@@ -1,0 +1,32 @@
+# known_missing.txt — references the link-check (tools/linkcheck.py --known-missing)
+# treats as DOCUMENTED gaps rather than failures. Each is a link to something that
+# is genuinely not in the archive, with the reason. These are the honest gaps; the
+# prose record lives in MISSING.md. One URL substring per line; '#' starts a comment.
+#
+# Add nothing here to "make the check pass" — only entries that are real, verified,
+# and documented losses. If an entry stops matching any link, linkcheck flags it as
+# stale so this file can't silently rot.
+
+# --- Forum emoticons never captured by the Wayback Machine -------------------
+# Posts used these EA emoticons, but they are absent from all 19,625 domain
+# captures in the CDX index (only icon_emot_happy.gif and icon_emot_sad.gif were
+# ever archived). The <img> references are preserved as written; the GIFs are lost.
+/bbs/images/icon_emot_wink.gif
+/bbs/images/icon_emot_tongue.gif
+
+# --- Chat board (/chatbbs) landing never recovered ---------------------------
+# Wayback only captured /chatbbs landing/login chrome (images), never a usable
+# index or any chat thread content (PIL-65). The nav/sitemap links to /chatbbs/
+# are kept so the original structure is visible, but there is no page behind them.
+/chatbbs/
+
+# --- R2-pending large media --------------------------------------------------
+# The 41 MB demo exceeds the repo commit threshold; provenance is in manifest.json
+# and it is destined for the files. R2 subdomain (PIL-64). The /dloads/ link is
+# kept so it resolves the moment the binary is uploaded.
+SimGolfDemo.exe
+
+# --- Inert dynamic endpoints (live DB features, no static target) ------------
+# The 2002 login action. Login/registration were server-side features with nothing
+# behind them in a static archive; the link is preserved as historical.
+/index.php?login=

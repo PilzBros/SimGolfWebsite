@@ -19,9 +19,10 @@ into faithful BBS templates — so `hugo server` renders the period site with it
 original layout, working rollovers, and navigation, with no PHP and no framesets.
 
 The scaffold + asset mirror (PIL-64), the forum recovery (PIL-65), the
-Exchange/Teleport course archive (PIL-66), and the Hugo shell + verbatim skin +
-page/BBS templates (PIL-67) are in place. SEO and redirects are tracked as
-separate work under the parent reconstruction ([PIL-63](/PIL/issues/PIL-63)).
+Exchange/Teleport course archive (PIL-66), the Hugo shell + verbatim skin +
+page/BBS templates (PIL-67), and the findability + link-integrity pass — SEO,
+sitemap, Cloudflare redirects/headers, and a full link-check (PIL-68) — make up
+the reconstruction ([PIL-63](/PIL/issues/PIL-63)).
 
 ## Layout
 
@@ -46,6 +47,11 @@ simgolf-archive/
     exchange_recover.py  # Exchange + Teleport course/story recovery (PIL-66)
     build_bbs.py         # parse reply-tree depth + generate BBS content stubs (PIL-67)
     build_pages.py       # lift static-page content cells into Hugo content (PIL-67)
+    add_seo.py           # inject title/description/canonical/OG/Twitter/JSON-LD into public/ (PIL-68)
+    gen_sitemap.py       # build public/sitemap.xml + robots.txt over the whole output (PIL-68)
+    gen_redirects.py     # generate static/_redirects, static/_headers, and the .php redirect shims (PIL-68)
+    linkcheck.py         # verify every internal link, asset, and citation anchor resolves (PIL-68)
+    known_missing.txt    # documented gaps linkcheck treats as known, not failures (PIL-68)
     cdx/                  # cached CDX index from Wayback (provenance)
     forum_raw/           # raw bbs HTML, every threadID×startRow×snapshot (PIL-65 source bytes)
     page_raw/            # raw static-page captures, moved here by build_pages.py (provenance)
@@ -54,6 +60,10 @@ simgolf-archive/
     bbs/threads/         # structured forum threads (PIL-65)
     bbs/index.json       # category -> thread index (PIL-65)
     bbs/depth/           # {post_id: reply depth} per thread, parsed by build_bbs.py (PIL-67)
+  static/_redirects      # Cloudflare Pages redirect rules (PIL-68; generated)
+  static/_headers        # Cloudflare Pages response headers — forces text/html on .php (PIL-68; generated)
+  static/bbs/messages.php, static/bbs/start.php  # client-side redirect shims for old forum URLs (PIL-68)
+  static/downloads/getfile_pri.php               # client-side redirect shim for old download URLs (PIL-68)
   manifest.json          # provenance for every recovered site file (origin + capture + sha256)
   forum_manifest.json    # provenance for every recovered bbs capture (origin + capture + sha256)
   MISSING.md             # anything in scope that had a capture but couldn't be recovered
@@ -112,6 +122,101 @@ hugo server                    # preview at http://localhost:1313/
 
 Both build tools are stdlib-only and idempotent. `build_pages.py` reads from
 `static/` or, once it has moved them, from `tools/page_raw/`.
+
+## Findability & link integrity (PIL-68)
+
+Three post-build tools make the archive findable and prove nothing is broken.
+They run over `public/` *after* `hugo`, because that is the only place that sees
+every page — the templated pages **and** the ~860 Exchange/Teleport captures Hugo
+copies verbatim from `static/`. All are stdlib-only, idempotent, and safe to
+re-run.
+
+- **`add_seo.py`** injects a marker-guarded block (`<!-- seo:start -->` …
+  `<!-- seo:end -->`) into every page's `<head>`: a meta description, a canonical
+  URL, Open Graph + Twitter Card tags, and a JSON-LD `WebPage` node that declares
+  the page an archival reproduction. It leaves the original 2002 `<title>` alone.
+  Re-running replaces the block in place rather than stacking duplicates.
+- **`gen_sitemap.py`** walks `public/` and writes a complete `public/sitemap.xml`
+  (Hugo's own sitemap only lists the templated pages) plus `public/robots.txt`.
+- **`gen_redirects.py`** writes the Cloudflare files and the redirect shims (below).
+
+### Keeping the old dynamic URLs alive
+
+The 2002 site addressed its forum and downloads with query strings
+(`/bbs/messages.php?threadID=…&directoryID=…`, `/downloads/getfile_pri.php?filename=…`).
+PIL-67 flattened those to clean static paths, but people cite the old URLs.
+
+Cloudflare Pages' `_redirects` **cannot** map them: it matches on the path only
+and ignores the query string ([docs](https://developers.cloudflare.com/pages/configuration/redirects/),
+"Query Parameters: not supported"). A rule for `/bbs/messages.php` would fire for
+*every* thread and discard the `threadID`. So query-bearing URLs are handled by
+**client-side redirect shims** placed at the original `.php` paths — a tiny
+HTML+JS page that reads the query and `location.replace()`s to the flat path:
+
+```
+/bbs/messages.php          ?threadID=<hex>&directoryID=<dir>  ->  /bbs/<dir>/<hex>/
+/bbs/start.php             ?openItemID=item.<dir>             ->  /bbs/<dir>/
+/downloads/getfile_pri.php ?filename=<name>                   ->  /dloads/<name>
+```
+
+This is host-portable (works on any static host), not Cloudflare-specific. The
+Exchange shims (`detail/index.php` → `detail/N.html`, `results.php` →
+`browse/<slug>.html`) depend on the Exchange slug rules ([PIL-66](/PIL/issues/PIL-66))
+and are generated once that work lands.
+
+`static/_headers` forces `Content-Type: text/html` on `*.php`, because Cloudflare
+Pages otherwise serves unknown extensions without a usable content type — which
+would make the archived `.php` pages (and these shims) download instead of render.
+
+### Link-check
+
+`linkcheck.py` parses every built page and verifies that internal links, self-
+hosted assets (GIF/JPEG/CSS/JS/EXE/ZIP/.cse/.pro), and `#fragment` citation
+anchors all resolve. It exits non-zero on any undocumented breakage, so it doubles
+as a CI gate. Outbound links to other domains (EA, ESRB, the Internet Archive) are
+the original 2002 links we preserve; they are inventoried, not failed (use
+`--check-external` to HEAD-probe them).
+
+Genuine, verified losses — emoticon GIFs Wayback never captured, the `/chatbbs/`
+landing, the R2-pending demo, inert login endpoints — are listed in
+`tools/known_missing.txt` and reported as **known gaps**, not failures. Nothing is
+added there to paper over a real break; an entry that stops matching is flagged as
+stale.
+
+```bash
+python3 tools/linkcheck.py --known-missing tools/known_missing.txt
+python3 tools/linkcheck.py --summary            # group broken targets by type
+python3 tools/linkcheck.py --check-external      # also HEAD-probe outbound links
+```
+
+## Building & deploying
+
+The repo is **local only** — do not push or deploy without Austin's go. When the
+time comes, the full build is:
+
+```bash
+python3 tools/gen_redirects.py                       # refresh _redirects/_headers/shims (committed)
+hugo --gc --cleanDestinationDir                       # render to public/
+python3 tools/gen_sitemap.py --base-url "$SITE_URL"   # sitemap.xml + robots.txt
+python3 tools/add_seo.py     --base-url "$SITE_URL"   # inject SEO into every page
+python3 tools/linkcheck.py --known-missing tools/known_missing.txt   # gate: must PASS
+```
+
+`SITE_URL` is the production origin used for canonical/OG/sitemap URLs. It
+defaults to `https://simgolf-archive.pages.dev` (the hostname Cloudflare Pages
+assigns); set it to the custom domain once one is chosen. It is deliberately not
+the dead original (`simgolf.ea.com`).
+
+**Cloudflare Pages settings:**
+
+| Setting | Value |
+| --- | --- |
+| Build command | `python3 tools/gen_redirects.py && hugo && python3 tools/gen_sitemap.py --base-url "$SITE_URL" && python3 tools/add_seo.py --base-url "$SITE_URL"` |
+| Build output directory | `public` |
+| Environment variables | `HUGO_VERSION` (e.g. `0.131.0`), `SITE_URL` (your domain) |
+
+Large media on the `files.` R2 subdomain (the 41 MB demo) is served via R2, not
+committed — see **Storage decision** below.
 
 ## Running the downloader
 
