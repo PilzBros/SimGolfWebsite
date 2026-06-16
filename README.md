@@ -114,6 +114,11 @@ are shown without links rather than as dead `.php` endpoints.
 
 ### Building
 
+> These two `build_*` scripts **regenerate content from the raw captures**. Their
+> output is already committed, so you do **not** run them to build or deploy — only
+> when you re-scrape and want to rebuild the BBS/page content. For a normal build
+> see [Building & deploying](#building--deploying) (`hugo`, or `bash tools/build.sh`).
+
 ```bash
 python3 tools/build_bbs.py     # (re)generate BBS depth data + content stubs
 python3 tools/build_pages.py   # (re)generate static-page content from captures
@@ -192,29 +197,50 @@ python3 tools/linkcheck.py --check-external      # also HEAD-probe outbound link
 
 ## Building & deploying
 
-The repo is **local only** — do not push or deploy without Austin's go. When the
-time comes, the full build is:
+**The minimal deploy is one command: `hugo`.** The redirect rules, the `_headers`
+file, and the client-side `.php` shims are all committed under `static/`, so Hugo
+copies them into `public/` on its own. A plain `hugo` build (output dir `public`)
+gives you a faithful, working site with the old dynamic URLs redirecting — that is
+all Cloudflare Pages needs to serve it.
+
+Two more passes are *optional enhancements*, not requirements:
+
+- `tools/add_seo.py` — injects meta description / canonical / OG / Twitter /
+  JSON-LD into every page's `<head>`.
+- `tools/gen_sitemap.py` — writes a complete `sitemap.xml` + `robots.txt`.
+
+They run as a pass over the built `public/` instead of living in Hugo templates
+for one reason: **~870 Exchange/Teleport pages are verbatim 2002 HTML served
+straight from `static/`.** Hugo never templates those pages (that is what keeps
+them pixel-faithful), so per-page `<head>` SEO and a sitemap that covers them can
+only be applied *after* the build. That is the whole reason the pipeline is more
+than one step.
+
+The other two scripts are not deploy steps at all: `tools/linkcheck.py` is a QA
+gate (run it in CI), and `tools/gen_redirects.py` only *regenerates* the committed
+redirect files — you run it after a re-scrape changes Exchange slugs, never on a
+normal build.
+
+So there are exactly two honest choices, and both are a single command:
 
 ```bash
-python3 tools/gen_redirects.py                       # refresh _redirects/_headers/shims (committed)
-hugo --gc --cleanDestinationDir                       # render to public/
-python3 tools/gen_sitemap.py --base-url "$SITE_URL"   # sitemap.xml + robots.txt
-python3 tools/add_seo.py     --base-url "$SITE_URL"   # inject SEO into every page
-python3 tools/linkcheck.py --known-missing tools/known_missing.txt   # gate: must PASS
+hugo                      # minimal: faithful site, redirects work, no SEO/sitemap
+bash tools/build.sh       # everything: hugo + sitemap + SEO + link-check gate
 ```
 
-`SITE_URL` is the production origin used for canonical/OG/sitemap URLs. It
-defaults to `https://simgolf-archive.pages.dev` (the hostname Cloudflare Pages
-assigns); set it to the custom domain once one is chosen. It is deliberately not
-the dead original (`simgolf.ea.com`).
+`SITE_URL` (used by the SEO/sitemap passes for canonical/OG URLs) defaults to
+`https://simgolf-archive.pages.dev`; set it to your custom domain once chosen. It
+is deliberately not the dead original (`simgolf.ea.com`).
 
 **Cloudflare Pages settings:**
 
 | Setting | Value |
 | --- | --- |
-| Build command | `python3 tools/gen_redirects.py && hugo && python3 tools/gen_sitemap.py --base-url "$SITE_URL" && python3 tools/add_seo.py --base-url "$SITE_URL"` |
+| Build command | `bash tools/build.sh` — or just `hugo` for the minimal site |
 | Build output directory | `public` |
 | Environment variables | `HUGO_VERSION` (e.g. `0.131.0`), `SITE_URL` (your domain) |
+
+The repo is now pushed to **[github.com/austinpilz/SimGolfWebsite](https://github.com/austinpilz/SimGolfWebsite)** (private); deploying to Cloudflare is your call.
 
 Large media on the `files.` R2 subdomain (the 41 MB demo) is served via R2, not
 committed — see **Storage decision** below.
