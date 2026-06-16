@@ -227,23 +227,26 @@ def parse_course_detail(cid, html):
 
 def parse_story_rows(html):
     """Stories have no detail page; the listing rows are the only record of their
-    names. Each row links to the teleport story download by sg_story_id and shows
-    the title in <span class="Name"> and the author after 'Created By:'."""
+    names. Each story block opens with the title in <span class="Name">, then
+    `Created By: <a>author</a>`, and ends with one or more teleport download links
+    carrying sg_story_id (the id appears twice per story — a thumbnail link and
+    the download link). Anchor on the Name span (exactly one per story) and scope
+    the author + id lookup to that story's block, so titles, authors, and ids stay
+    aligned and ids are not double-counted."""
     rows = []
-    # Split on each story-download link so a title/author pair stays with its id.
-    chunks = re.split(r"(sg_story_id=\d+)", html)
-    for i in range(1, len(chunks), 2):
-        sid = chunks[i].split("=", 1)[1]
-        ctx = chunks[i - 1][-1200:] + chunks[i + 1][:400] if i + 1 < len(chunks) else chunks[i - 1][-1200:]
-        nm = re.findall(r'<span class="Name">(.*?)</span>', ctx, re.S)
-        au = re.findall(r"Created By:</b>\s*([^<]+)<", ctx)
-        if not nm:
+    names = list(re.finditer(r'<span class="Name">(.*?)</span>', html, re.S))
+    for k, m in enumerate(names):
+        title = re.sub(r"\s+", " ", m.group(1)).strip()
+        end = names[k + 1].start() if k + 1 < len(names) else len(html)
+        block = html[m.end():end]
+        sid = re.search(r"sg_story_id=(\d+)", block)
+        if not sid:
             continue
-        rows.append({
-            "id": int(sid),
-            "title": re.sub(r"\s+", " ", nm[-1]).strip(),
-            "author": (au[-1].strip() if au else None),
-        })
+        # Author sits inside the Created By anchor (or as bare text if unlinked).
+        au = re.search(r"Created By:</b>\s*(?:<a[^>]*>)?\s*([^<]+?)\s*(?:</a>)?\s*<",
+                       block)
+        author = au.group(1).strip() if au and au.group(1).strip() else None
+        rows.append({"id": int(sid.group(1)), "title": title, "author": author})
     return rows
 
 
