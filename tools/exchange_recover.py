@@ -569,7 +569,16 @@ def _write_missing(rep_skipped, failures, courses=None):
              "was ever captured. The Exchange preserves each course's *metadata and "
              "screenshot*, not its playable file.\n")
     L.append("- **`/exchanimages/*`** — 28 captures in the CDX index, all HTTP 302 "
-             "redirects. No 200 response was ever stored, so nothing is recoverable.\n\n")
+             "redirects. No 200 response was ever stored, so nothing is recoverable.\n")
+    L.append("- **Listing pages past the first.** The live site paginated each "
+             "`results.php` browse view 25 rows at a time via a `startRow` query "
+             "parameter, but of the 2,438 `results.php` captures in the CDX index "
+             "none carry a `startRow` beyond the first page — Wayback only ever "
+             "archived the opening screenful of each sort/filter. The deeper pages "
+             "are referenced-but-uncaptured. This loses no course *data*: course "
+             "records are recovered from the id-keyed detail pages "
+             "(`detail/<id>.html`), not from listing pagination, so a course absent "
+             "from an archived first page is still captured via its detail page.\n\n")
     if courses:
         stat, sample = _screenshot_gap(courses)
         if stat["thumb"]["ref"] or stat["full"]["ref"]:
