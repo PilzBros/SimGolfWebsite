@@ -1,0 +1,77 @@
+
+/* Style sheet for Browser pages*/
+
+A:link { color: #AB0200}
+A:visited { color: #AB0200}
+A:hover {color:#333333;}
+
+BODY		
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-weight: bold;
+	font-size: 8pt;
+	background: #ffffff;
+	color: #000000;
+}
+
+.DocText
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-weight: bold;
+	font-size: 8pt;
+	color: #000000;
+}
+
+.DescText
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-weight: bold;
+	font-size: 8pt;
+	color: #386698;
+}
+
+.DataText
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-weight: normal;
+	font-size: 7pt;
+	color: #000000;
+}
+
+.HeaderText
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-weight: normal; 
+	font-size: 12pt;
+	color: #0000FF;
+}
+
+.BlueBorderBox
+{
+	border-style:  solid;
+	border-width:   1;
+	background: #ffffff;
+	layer-background-color: #ffffff;
+	border-color: #406488;
+	color: #000000;
+}
+
+.NoBorderBox
+{
+	border-style:  solid;
+	border-width:   1;
+	background: #ffffff;
+	layer-background-color: #ffffff;
+	border-color: #ffffff;
+	color: #000000;
+}
+
+
+.GrayBorderBox
+{
+	border-style:  solid;
+	border-width:   1;
+	background: #dddddd;
+	border-color: #999999;
+}
+

@@ -1,0 +1,139 @@
+BODY
+{	
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	background-color:white;
+}
+
+TD,TH, P
+{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+}
+
+A:link { color:#1E5201 }
+A:visited { color:#1E5201 }
+
+.PageHeader
+{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 14pt;
+	font-weight: bold;
+	color: #000000;
+}
+
+.ContentBoxHeader
+{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	font-weight: bold;
+	color: #004d24;
+}
+
+.ContentBox
+{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	color: #000000;
+}
+
+.ContentBoxFooter
+{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	font-style: italic;
+}
+
+.Caption
+{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 12pt;
+	color: #000000;
+}
+
+.FinePrint
+{
+	font-family:Arial, Helvetica, sans-serif;
+	font-size: 8pt;
+}
+
+/* Style parameters for Exchange */
+
+.Name
+{
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 10pt;
+	font-weight: bold;
+	color: #1E5201;
+}
+
+/* Style parameters for Registration pages*/
+.Normal
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-size: 10pt;
+	color: #000000;
+}
+
+.NormalBold
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-size: 10pt;
+	font-weight: bold;
+	color: #000000;
+}
+
+.NormalItalic
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-size: 10pt;
+	font-style: italic;
+	color: #000000;
+}
+
+.NormalRed
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-size: 10pt;
+	color: #AB0200;
+}
+
+.NormalBoldRed
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-weight: bold;
+	font-size: 10pt;
+	color: #AB0200;
+}
+
+
+.Title
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-weight: bold;
+	font-size: 12pt;
+	color: #113399;
+}
+
+
+.Legal
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-size: 8pt;
+	color: #000000;
+}
+
+.LegalBold
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-weight: bold;
+	font-size: 8pt;
+	color: #000000;
+}
+
+.RedLegal
+{
+	font-family: "Arial", "Helvetica", sans-serif;
+	font-size: 8pt;
+	color: #AB0200;
+}

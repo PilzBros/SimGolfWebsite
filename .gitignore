@@ -1,0 +1,8 @@
+# Hugo build output
+/public/
+/resources/_gen/
+.hugo_build.lock
+
+# Large media bound for the files. R2 subdomain — provenance is in manifest.json,
+# the bytes are NOT committed. See README "Storage decision".
+/_r2_staging/
