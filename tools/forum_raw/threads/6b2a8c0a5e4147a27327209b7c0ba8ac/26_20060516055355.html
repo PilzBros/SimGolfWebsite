@@ -1,0 +1,669 @@
+
+		<html>
+		<head>
+			<title>SimGolf BBS - Messages</title> 
+			<link rel="stylesheet" type="text/css" href="/mainstyle.css">
+			<script language="javascript" type="text/javascript">
+			// Global variable(s)
+			var gbPreloadFlag = false;
+			
+			// Change navbar images.  (rollovers)
+			function changeNavbarImages(xsImageName, xsSuffix) {
+				var vsCurSection = "chatbbs";
+				
+				if(xsImageName != vsCurSection && gbPreloadFlag) {
+					document.images[xsImageName].src = "/shared/images/navbar/" + xsImageName + xsSuffix + ".gif";
+				}
+			}
+			
+			// Preload navbar images for rollovers.  This is included in this file because rollovers are used primarily only on
+			// navigation buttons, which every pages has.
+			function preloadImages() {
+				var vaFilenames = new Array( "home", "about", "exchange", "chatbbs", "downloads", "register", "help", "sitemap", "eacom", "eastore");
+				var vsPrefix = "/shared/images/navbar/";
+				var vsSuffix = "over.gif";
+				if (document.images) {
+					for (var i=0; i < vaFilenames.length; i++) {
+						var voTheImage = new Image();
+						voTheImage.src = vsPrefix + vaFilenames[i] + vsSuffix;
+					}
+				}
+				gbPreloadFlag = true;	// Set global variable
+			}
+			function main() {
+				preloadImages();
+							}
+			</script>
+								</head>
+		
+		<body marginheight="2" topmargin="2" marginwidth="4" leftmargin="4" style="margin:2; padding:2" onload="main();" >
+		
+		
+<!-- Begin (top) Toolbar Section [toolbar.php]-->
+<table border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td>
+			<a href="/"><img src="/shared/images/navbar/simgolflogo.gif" border="0" width="188" height="68" alt=""></a></td>
+		<td>
+			<a href="/news/register.php" ONMOUSEOVER="changeNavbarImages('register','over');" ONMOUSEOUT="changeNavbarImages('register','');" ONMOUSEUP="changeNavbarImages('register','');"><img src="/shared/images/navbar/register.gif" border="0" name="register" alt="Register" width="140" height="68"></a></td>
+		<td>
+			<a href="/help/" ONMOUSEOVER="changeNavbarImages('help','over');" ONMOUSEOUT="changeNavbarImages('help','');"><img src="/shared/images/navbar/help.gif" border="0" name="help" alt="Help" width="84" height="68"></a></td>
+		<td>
+			<a href="/sitemap/" ONMOUSEOVER="changeNavbarImages('sitemap','over');" ONMOUSEOUT="changeNavbarImages('sitemap','');"><img src="/shared/images/navbar/sitemap.gif" border="0" name="sitemap" alt="Site Map" width="106" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com" target="_blank" ONMOUSEOVER="changeNavbarImages('eacom','over');" ONMOUSEOUT="changeNavbarImages('eacom','');" ONMOUSEUP="changeNavbarImages('eacom','');"><img src="/shared/images/navbar/eacom.gif" border="0" name="eacom" alt="EA.com" width="96" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com/storeEntry.jsp?sSku=14349&sDestinationURL=DETAIL&sEntryPoint=EXPSITE" target="_blank" ONMOUSEOVER="changeNavbarImages('eastore','over');" ONMOUSEOUT="changeNavbarImages('eastore','');" ONMOUSEUP="changeNavbarImages('eastore','');"><img src="/shared/images/navbar/eastore.gif" border="0" name="eastore" alt="EA Store" width="136" height="68"></a></td>
+	</tr>
+</table>
+<!-- End (top) Toolbar Section -->
+		
+		<table width="764" border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td width="163"><img src="/shared/images/spacer.gif" alt="" width="163" height="1"></td>
+			<td width="600"><img src="/shared/images/spacer.gif" alt="" width="600" height="1"></td>
+			<td width="1"><img src="/shared/images/spacer.gif" alt="" width="1" height="1"></td>
+		</tr>
+		<tr>
+			<td valign="top" rowspan="2">
+		
+		<!-- Begin Navbar Section [navbar.php] -->
+
+			<!-- HOME BUTTON -->
+			<a href="/" ONMOUSEOVER="changeNavbarImages('home','over');"  onmouseout="changeNavbarImages('home','');"><img src="/shared/images/navbar/home.gif" border="0" name="home" alt="Home" width="145" height="66"></a><br>
+
+			<!-- ABOUT BUTTON -->
+			<a href="/about/" ONMOUSEOVER="changeNavbarImages('about','over');" onmouseout="changeNavbarImages('about','');"><img src="/shared/images/navbar/about.gif" border="0" name="about" alt="About" width="145" height="60"></a><br>
+
+			<!-- exchange BUTTON -->
+			<a href="/exchange/" ONMOUSEOVER="changeNavbarImages('exchange','over');"  onmouseout="changeNavbarImages('exchange','');"><img src="/shared/images/navbar/exchange.gif" border="0" name="exchange" alt="Exchange" width="145" height="55"></a><br>
+
+			<!-- chatbbs BUTTON -->
+			<a href="/chatbbs/" ONMOUSEOVER="changeNavbarImages('chatbbs','over');"  onmouseout="changeNavbarImages('chatbbs','');"><img src="/shared/images/navbar/chatbbsdown.gif" border="0" name="chatbbs" alt="Chat/BBS" width="145" height="52"></a><br>
+
+			<!-- downloads BUTTON -->
+			<a href="/dloads/" ONMOUSEOVER="changeNavbarImages('downloads','over');"  onmouseout="changeNavbarImages('downloads','');"><img src="/shared/images/navbar/downloads.gif" border="0" name="downloads" alt="Downloads" width="145" height="75"></a><br>
+
+			<!-- firaxis logo -->
+			<a href="http://www.firaxis.com" target="_blank"><img src="/shared/images/navbar/firaxislogo.gif" border="0" alt="Firaxis" width="145" height="64"></a><br>
+
+			<!-- maxis logo -->
+			<a href="http://www.maxis.com" target="_blank"><img src="/shared/images/navbar/maxislogo.gif" border="0" alt="Maxis" width="145" height="64"></a><br>
+
+		<!-- End Navbar Section -->
+
+			</td>
+			<td valign="top" align="center">
+				<!-- Begin Banner Section -->
+				<table border="0" cellspacing="0" cellpadding="0">
+				<tr>
+					<td>
+						<script language="JavaScript1.1" src="/images_common/bannerad_1of2.js"></script>
+					</td>
+					<td><img src="/shared/images/banner/rightbanner.gif" alt="" width="6" height="60" border="0"></td>
+				</tr>
+				<tr>
+					<td valign="top" colspan=2><img src="/shared/images/banner/bottombanner.gif" alt="" width="474" height="6" border="0"></td>
+				</tr>
+				</table>
+				<!-- End Banner Section -->
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="76"></td>
+		</tr>
+		<tr>
+			<td valign="top" align="left">
+		
+<table width="580" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td width="430">
+		<font face="Arial, Helvetica, Sans-serif" size="2">
+		<span class="Title">SimGolf BBS - Messages</span>
+		</font>
+		</td>
+		
+		<td width="150" align="right" valign="top" nowrap><A HREF="search.php?&openItemID=item.64" TARGET="_self"><IMG SRC="images/icon_search.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP">Search the Forum</A></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<A HREF="start.php?&openItemID=item.64&startRow=26">Start page</A> &gt; <A HREF="start.php?&openItemID=item.64&startRow=26#6b2a8c0a5e4147a27327209b7c0ba8ac">Course Designers Corner</A> &gt; "How about some curves in the tiles."		</td>
+	</tr>
+</table>
+
+<p>		<a name="bbsTop"></a>
+		
+<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#dcf9346211f5acd59f2f08c885e48e9c" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="565" COLSPAN="6" class="wrap" style="width: 565px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 565;display: block;"><A class="Link" HREF="#dcf9346211f5acd59f2f08c885e48e9c" TARGET="_self">How about some curves in the tiles.</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR class="stats">Read 336 times</NOBR> <NOBR>(Rsmith798)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Jun-12-02 11:22 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#8e43e86ddf354bb4cd3b98748eefc785" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545" COLSPAN="5" class="wrap" style="width: 545px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 545;display: block;"><A class="Link" HREF="#8e43e86ddf354bb4cd3b98748eefc785" TARGET="_self">I was thinking the same thing, maybe even a tile that runs diagnol so if you have a d...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(Drewser32)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Jun-13-02 01:40 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="7"></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#d258fffe8c71ce9a0f805989b864d596" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="525" COLSPAN="4" class="wrap" style="width: 525px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 525;display: block;"><A class="Link" HREF="#d258fffe8c71ce9a0f805989b864d596" TARGET="_self">Both nice ideas.
+Many fans want more micro-management in their designs.
+I think tha...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(UKsimgolfer)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Jun-13-02 07:05 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="6"></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up_down.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#e025343690821c23bf183fc4c4ef9524" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="505" COLSPAN="3" class="wrap" style="width: 505px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 505;display: block;"><A class="Link" HREF="#e025343690821c23bf183fc4c4ef9524" TARGET="_self">By the same token, it is important to maintain the simplicity inherent in the current...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(simjez)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Jun-13-02 07:52 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="2" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALT=""></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="#09eb5b27e0102063f4f4bdc8a6a7a3ec" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="485" COLSPAN="2" class="wrap" style="width: 485px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 485;display: block;"><A class="Link" HREF="#09eb5b27e0102063f4f4bdc8a6a7a3ec" TARGET="_self">If you want my thoughts, I have played games where you can make half-tiles. They wern...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(Squirt8)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Jun-21-02 05:42 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20"><IMG SRC="images/icon_tree_end.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="#48db7866155588fe5fbbdcbe6ab33d04" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="485" COLSPAN="2" class="wrap" style="width: 485px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 485;display: block;"><A class="Link" HREF="#48db7866155588fe5fbbdcbe6ab33d04" TARGET="_self">Do you think that adding a few more shapes to fairway and bunker tiles would create a...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(I_LUV_GAMES)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Jun-22-02 01:36 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#5eb321a8db1bbacff494a007f72a4b32" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="505" COLSPAN="3" class="wrap" style="width: 505px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 505;display: block;"><A class="Link" HREF="#5eb321a8db1bbacff494a007f72a4b32" TARGET="_self">I was watching the U.S. Open on tv, and I was thinking about this game. I think that...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(I_LUV_GAMES)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Jun-22-02 01:33 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="2"></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#b7046e193f4534dfa0587932117fd742" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="485" COLSPAN="2" class="wrap" style="width: 485px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 485;display: block;"><A class="Link" HREF="#b7046e193f4534dfa0587932117fd742" TARGET="_self">What they could do for bunkers is maybe have the option of creating a bunker that spa...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(AndyRaeside)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Jul-25-02 06:06 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="1"></TD><TD WIDTH="20"><IMG SRC="images/icon_tree_end.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="#9841fc2352b10de7e5d2ecbc5f91fbf1" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="465"  class="wrap" style="width: 465px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 465;display: block;"><A class="Link" HREF="#9841fc2352b10de7e5d2ecbc5f91fbf1" TARGET="_self">How about the bunker be a quarter the size it is now, then let us place it to make ou...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(Rybolton)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Sep-08-02 02:25 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+</TABLE>				<P>
+	<P>
+	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20" VALIGN="top"><A NAME="dcf9346211f5acd59f2f08c885e48e9c"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="553">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="428"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=6402893&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Rsmith798</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=6402893&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Jun-12-02 11:22 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:403px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">How about some curves in the tiles. </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="559" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 553;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:553;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										It is really annoying to always have to use squares and tiles. Come up with a little natural curve software, can it be that hard?										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="8e43e86ddf354bb4cd3b98748eefc785"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=2599&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Drewser32</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=2599&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Jun-13-02 01:40 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: How about some curves in the tiles. </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										I was thinking the same thing, maybe even a tile that runs diagnol so if you have a diagnol hole is doesnt have that weird look.										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="d258fffe8c71ce9a0f805989b864d596"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=6050733&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">UKsimgolfer</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=6050733&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Jun-13-02 07:05 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: How about some curves in the tiles. </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										Both nice ideas.<BR>
+Many fans want more micro-management in their designs.<BR>
+I think that when you click on the icon to place fairway, you should have a list of available shapes to use. the same for green, rough, bunkers etc. this would give much more detailed and realistic courses.<BR>
+Maybe for SimGolf 2, eh?
+
+<P>
+I think what we have got to remember, is that this is Firaxis' 1st attempt at a Golf simulation. They have tested the water, and I think they have had a good response. They didn't know how well SimGolf would be received. Yes, the game is bugged and the general design has a "few" niggles. Hopefully Firaxis will see what a large and demanding fan base SimGolf has, and would develop the series. Making SG2 much more detailed in design, and also hopefully will make the actual management of the course and its finances more extensive. Sandbox mode should be for design only. They should have a 2nd level which is like the normal game at the moment. And a professional level. where the costs are more realistic, and the month to month running of the Course is the aim. 
+
+<P>
+Look at how SimCity developed from its 1st incarnation to its latest release. We (the SimGolf fan base) might have a lot to look forward to. (fingers crossed, Firaxis)
+
+<P>
+simgolfer.co.uk										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="e025343690821c23bf183fc4c4ef9524"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=6531850&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">simjez</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=6531850&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Jun-13-02 07:52 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: How about some curves in the tiles. </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										By the same token, it is important to maintain the simplicity inherent in the current design process. I can think of a few games which, IMHO, have suffered in their "sequel" versions because of trying to put in too many options. For me, RRT 2 was one - the original Railroad Tycoon, while graphically crude, was beautifully simple to run, whereas I could never be bothered to go through the whole learning curve with RRT 2. One solution is to give players the option of not switching on the "tweaks" until they are comfortable with the basic play - a bit like Micro$oft now does with its office suite and the long and short menus. 
+
+<P>
+While I know that we tend to focus in here on the bugs within the game, which, to be fair, were hugely reduced by Patch v 1.2, we tend, once we have played it for a while, to take for granted some of the really well designed parts of the game. For example, I find the basic simplicity of both the interface, and the gameplay, to be exceptionally good. The beauty of this, too, is that you don't have to worry too much about the skill development area much unless you really want to, despite the fact that it is running all the time anyway, if you see what I mean. I also think that it is remarkable how well balanced the various elements of the game are, so that the various skills are delicately offset against one another. The other interesting issue is the graphics. Despite some request for higher resolution graphics, I actually think they are very good - I am not worried about photo-realism, particularly if it requires a 1 zillion Gigahertz processor to render properly, but rather by the general look and feel. I am particularly fond of the links look, and, to a lesser extent, the parklands, and if I had a choice of higher resolution I would be unlikely to take it as it would inevitably slow down the gameplay, which already gets a bit chunky when I have a lot of houses built.
+
+<P>
+So I guess you could summarise my comments by saying that simplicity of play, look and feel, and good gameplay balance are paramount, and must not be overwhelmed by too much detail!
+
+<P>
+Just my $0.02
+
+<P>
+Simjez <IMG SRC="images/icon_emot_happy.gif" WIDTH="16" HEIGHT="16" BORDER="0" ALIGN="TOP">										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="09eb5b27e0102063f4f4bdc8a6a7a3ec"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=416294&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Squirt8</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=416294&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Jun-21-02 05:42 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: How about some curves in the tiles. </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										If you want my thoughts, I have played games where you can make half-tiles. They wern't Sim games (I think), but the mechanisms are simple. Select a tile, fairway for example, and just hit a button, like Tab, and it changes the thing to a half-tile, instead of a square, its a triangle. Then you can rotate the tile to an appropriate angle, and place. Simple, smart, genius. Maybe an idea for SimGolf 2.<BR>
+										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="48db7866155588fe5fbbdcbe6ab33d04"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=1715268&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">I_LUV_GAMES</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=1715268&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Jun-22-02 01:36 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: How about some curves in the tiles. </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										Do you think that adding a few more shapes to fairway and bunker tiles would create all the issues you just talked about? Why?										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="5eb321a8db1bbacff494a007f72a4b32"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=1715268&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">I_LUV_GAMES</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=1715268&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Jun-22-02 01:33 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: How about some curves in the tiles. </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										I was watching the U.S. Open on tv, and I was thinking about this game. I think that having a number of shapes to choose from would be great. I would like to be able to create bunkers that have unusual shapes like the ones I saw at Bethpage. I think that I could do better in contest with addition choices in selecting and placing tiles.										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="b7046e193f4534dfa0587932117fd742"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=7090072&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">AndyRaeside</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=7090072&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Jul-25-02 06:06 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: How about some curves in the tiles. </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										What they could do for bunkers is maybe have the option of creating a bunker that spans so-many tiles by so-many tiles with an unusual shape... You could pick from a choice in a special "bunker library" once you have enough money to cover construction costs.
+
+<P>
+It would cost more to build of course but this way you could get some really different shapes.										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="9841fc2352b10de7e5d2ecbc5f91fbf1"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=5951959&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Rybolton</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=5951959&threadID=6b2a8c0a5e4147a27327209b7c0ba8ac&directoryID=64&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Sep-08-02 02:25 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: How about some curves in the tiles. </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										How about the bunker be a quarter the size it is now, then let us place it to make our own shapes?  Same with fairways.  The only tool that would need a library of shapes would be the Pot Bunker.  Also, I want to place the pin.  I want to create 3 or 4 pin placements per hole so that the hole changes every now and then.  Maybe every three months the pin changes locations automatically based on the placements I picked while creating the hole.  Wind, and weather need to be included, and seasons.  I live in the pacific northwest, I play golf in the rain.  I have played golf in the snow with an orange golf ball.
+
+<P>
+RFB										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<p>
+<A HREF="start.php?&openItemID=item.64&startRow=26">Start page</A> &gt; <A HREF="start.php?&openItemID=item.64&startRow=26#6b2a8c0a5e4147a27327209b7c0ba8ac">Course Designers Corner</A> &gt; "How about some curves in the tiles."
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="400"></td> <!-- Needed for Mac Netscape <=4.7 to align the content to the top. -->
+		</tr>
+		</table>
+		
+		<p>
+		<table cellspacing="0" cellpadding="0" border="0" width="763">
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center">
+				<a href="http://www.simcity.com" target="_blank"><img src="/shared/images/footer/simcitylogo.gif" alt="SimCity" hspace="5" vspace="0" border="0" width="97" height="33"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.thesims.com" target="_blank"><img src="/shared/images/footer/thesims.gif" alt="The Sims" hspace="5" vspace="0" border="0" width="85" height="43"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.simthemepark.com" target="_blank"><img src="/shared/images/footer/simthemepark.gif" alt="Sim Theme Park" hspace="5" vspace="0" border="0" width="85" height="29"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://simcoaster.ea.com" target="_blank"><img src="/shared/images/footer/simcoaster.jpg" alt="Sim Coaster" hspace="5" vspace="0" border="0" width="93" height="30"></a>
+			</td>
+		</tr>
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center" valign="middle">
+				<a href="http://www.esrb.com" target="_blank"><img src="/shared/images/footer/esrbe.gif" hspace="5" vspace="0" border="0" width="48" height="68" alt="Comic Mischief, Gambling"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><img src="/shared/images/footer/priv.jpg" alt="Privacy Policy" hspace="5" vspace="0" border="0" width="116" height="43"></a>
+			</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td align="center">			
+			<!-- Begin Copyright [copyright.php] -->
+			<a href="http://www.ea.com/global/legal/legalnotice.jsp" target="_blank"><span class="FinePrint">&copy 2002 Electronic Arts Inc. All rights reserved</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/tos.jsp" target="_blank"><span class="FinePrint">Terms of Service</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><span class="FinePrint">Privacy Policy</span></a>			
+			<!-- End Copyright -->
+</td>
+		</tr>
+		</table>
+		
+		<script language="JavaScript1.1" src="/images_common/bannerad_2of2.js"></script>
+		</body>
+		</html>
+		

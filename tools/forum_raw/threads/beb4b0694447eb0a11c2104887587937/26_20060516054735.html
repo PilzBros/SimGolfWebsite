@@ -1,0 +1,543 @@
+
+		<html>
+		<head>
+			<title>SimGolf BBS - Messages</title> 
+			<link rel="stylesheet" type="text/css" href="/mainstyle.css">
+			<script language="javascript" type="text/javascript">
+			// Global variable(s)
+			var gbPreloadFlag = false;
+			
+			// Change navbar images.  (rollovers)
+			function changeNavbarImages(xsImageName, xsSuffix) {
+				var vsCurSection = "chatbbs";
+				
+				if(xsImageName != vsCurSection && gbPreloadFlag) {
+					document.images[xsImageName].src = "/shared/images/navbar/" + xsImageName + xsSuffix + ".gif";
+				}
+			}
+			
+			// Preload navbar images for rollovers.  This is included in this file because rollovers are used primarily only on
+			// navigation buttons, which every pages has.
+			function preloadImages() {
+				var vaFilenames = new Array( "home", "about", "exchange", "chatbbs", "downloads", "register", "help", "sitemap", "eacom", "eastore");
+				var vsPrefix = "/shared/images/navbar/";
+				var vsSuffix = "over.gif";
+				if (document.images) {
+					for (var i=0; i < vaFilenames.length; i++) {
+						var voTheImage = new Image();
+						voTheImage.src = vsPrefix + vaFilenames[i] + vsSuffix;
+					}
+				}
+				gbPreloadFlag = true;	// Set global variable
+			}
+			function main() {
+				preloadImages();
+							}
+			</script>
+								</head>
+		
+		<body marginheight="2" topmargin="2" marginwidth="4" leftmargin="4" style="margin:2; padding:2" onload="main();" >
+		
+		
+<!-- Begin (top) Toolbar Section [toolbar.php]-->
+<table border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td>
+			<a href="/"><img src="/shared/images/navbar/simgolflogo.gif" border="0" width="188" height="68" alt=""></a></td>
+		<td>
+			<a href="/news/register.php" ONMOUSEOVER="changeNavbarImages('register','over');" ONMOUSEOUT="changeNavbarImages('register','');" ONMOUSEUP="changeNavbarImages('register','');"><img src="/shared/images/navbar/register.gif" border="0" name="register" alt="Register" width="140" height="68"></a></td>
+		<td>
+			<a href="/help/" ONMOUSEOVER="changeNavbarImages('help','over');" ONMOUSEOUT="changeNavbarImages('help','');"><img src="/shared/images/navbar/help.gif" border="0" name="help" alt="Help" width="84" height="68"></a></td>
+		<td>
+			<a href="/sitemap/" ONMOUSEOVER="changeNavbarImages('sitemap','over');" ONMOUSEOUT="changeNavbarImages('sitemap','');"><img src="/shared/images/navbar/sitemap.gif" border="0" name="sitemap" alt="Site Map" width="106" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com" target="_blank" ONMOUSEOVER="changeNavbarImages('eacom','over');" ONMOUSEOUT="changeNavbarImages('eacom','');" ONMOUSEUP="changeNavbarImages('eacom','');"><img src="/shared/images/navbar/eacom.gif" border="0" name="eacom" alt="EA.com" width="96" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com/storeEntry.jsp?sSku=14349&sDestinationURL=DETAIL&sEntryPoint=EXPSITE" target="_blank" ONMOUSEOVER="changeNavbarImages('eastore','over');" ONMOUSEOUT="changeNavbarImages('eastore','');" ONMOUSEUP="changeNavbarImages('eastore','');"><img src="/shared/images/navbar/eastore.gif" border="0" name="eastore" alt="EA Store" width="136" height="68"></a></td>
+	</tr>
+</table>
+<!-- End (top) Toolbar Section -->
+		
+		<table width="764" border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td width="163"><img src="/shared/images/spacer.gif" alt="" width="163" height="1"></td>
+			<td width="600"><img src="/shared/images/spacer.gif" alt="" width="600" height="1"></td>
+			<td width="1"><img src="/shared/images/spacer.gif" alt="" width="1" height="1"></td>
+		</tr>
+		<tr>
+			<td valign="top" rowspan="2">
+		
+		<!-- Begin Navbar Section [navbar.php] -->
+
+			<!-- HOME BUTTON -->
+			<a href="/" ONMOUSEOVER="changeNavbarImages('home','over');"  onmouseout="changeNavbarImages('home','');"><img src="/shared/images/navbar/home.gif" border="0" name="home" alt="Home" width="145" height="66"></a><br>
+
+			<!-- ABOUT BUTTON -->
+			<a href="/about/" ONMOUSEOVER="changeNavbarImages('about','over');" onmouseout="changeNavbarImages('about','');"><img src="/shared/images/navbar/about.gif" border="0" name="about" alt="About" width="145" height="60"></a><br>
+
+			<!-- exchange BUTTON -->
+			<a href="/exchange/" ONMOUSEOVER="changeNavbarImages('exchange','over');"  onmouseout="changeNavbarImages('exchange','');"><img src="/shared/images/navbar/exchange.gif" border="0" name="exchange" alt="Exchange" width="145" height="55"></a><br>
+
+			<!-- chatbbs BUTTON -->
+			<a href="/chatbbs/" ONMOUSEOVER="changeNavbarImages('chatbbs','over');"  onmouseout="changeNavbarImages('chatbbs','');"><img src="/shared/images/navbar/chatbbsdown.gif" border="0" name="chatbbs" alt="Chat/BBS" width="145" height="52"></a><br>
+
+			<!-- downloads BUTTON -->
+			<a href="/dloads/" ONMOUSEOVER="changeNavbarImages('downloads','over');"  onmouseout="changeNavbarImages('downloads','');"><img src="/shared/images/navbar/downloads.gif" border="0" name="downloads" alt="Downloads" width="145" height="75"></a><br>
+
+			<!-- firaxis logo -->
+			<a href="http://www.firaxis.com" target="_blank"><img src="/shared/images/navbar/firaxislogo.gif" border="0" alt="Firaxis" width="145" height="64"></a><br>
+
+			<!-- maxis logo -->
+			<a href="http://www.maxis.com" target="_blank"><img src="/shared/images/navbar/maxislogo.gif" border="0" alt="Maxis" width="145" height="64"></a><br>
+
+		<!-- End Navbar Section -->
+
+			</td>
+			<td valign="top" align="center">
+				<!-- Begin Banner Section -->
+				<table border="0" cellspacing="0" cellpadding="0">
+				<tr>
+					<td>
+						<script language="JavaScript1.1" src="/images_common/bannerad_1of2.js"></script>
+					</td>
+					<td><img src="/shared/images/banner/rightbanner.gif" alt="" width="6" height="60" border="0"></td>
+				</tr>
+				<tr>
+					<td valign="top" colspan=2><img src="/shared/images/banner/bottombanner.gif" alt="" width="474" height="6" border="0"></td>
+				</tr>
+				</table>
+				<!-- End Banner Section -->
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="76"></td>
+		</tr>
+		<tr>
+			<td valign="top" align="left">
+		
+<table width="580" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td width="430">
+		<font face="Arial, Helvetica, Sans-serif" size="2">
+		<span class="Title">SimGolf BBS - Messages</span>
+		</font>
+		</td>
+		
+		<td width="150" align="right" valign="top" nowrap><A HREF="search.php?&openItemID=item.63" TARGET="_self"><IMG SRC="images/icon_search.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP">Search the Forum</A></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<A HREF="start.php?&openItemID=item.63&startRow=26">Start page</A> &gt; <A HREF="start.php?&openItemID=item.63&startRow=26#beb4b0694447eb0a11c2104887587937">SimGolf Clubhouse</A> &gt; "Simgolf era gone!!!!"		</td>
+	</tr>
+</table>
+
+<p>		<a name="bbsTop"></a>
+		
+<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#b41ab44f4f7b9a0c3338cc31c5f66255" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="565" COLSPAN="5" class="wrap" style="width: 565px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 565;display: block;"><A class="Link" HREF="#b41ab44f4f7b9a0c3338cc31c5f66255" TARGET="_self">Simgolf era gone!!!!</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR class="stats">Read 344 times</NOBR> <NOBR>(popopopopopoop)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Aug-01-03 11:19 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="#0aaf0fd8331ce9c5e1ef9a6ea306d1d4" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545" COLSPAN="4" class="wrap" style="width: 545px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 545;display: block;"><A class="Link" HREF="#0aaf0fd8331ce9c5e1ef9a6ea306d1d4" TARGET="_self">I personally don't agree that SimGolf doesn't have the replayability value, at least...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(johnpratt)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Aug-03-03 06:46 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="#678768b7a73775cda190accb457e5300" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545" COLSPAN="4" class="wrap" style="width: 545px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 545;display: block;"><A class="Link" HREF="#678768b7a73775cda190accb457e5300" TARGET="_self">SIMGOLF STILL ROCKS!!!!!!!!!!!
+But your right an expansion would be nice.</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(bjones89)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Aug-08-03 11:04 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#a5d63130336f4fff8afda5a6366bdec2" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545" COLSPAN="4" class="wrap" style="width: 545px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 545;display: block;"><A class="Link" HREF="#a5d63130336f4fff8afda5a6366bdec2" TARGET="_self">I Personally think that Sim golf is a Great game and the people who don't have it ye...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(stineEX)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Aug-09-03 12:03 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="3"></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#c56701c3a32dd3aa5a377bc84064719f" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="525" COLSPAN="3" class="wrap" style="width: 525px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 525;display: block;"><A class="Link" HREF="#c56701c3a32dd3aa5a377bc84064719f" TARGET="_self">The game is not dead to me, but the community is getting smaller and smaller. Like mo...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(_pittzu)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Aug-15-03 10:41 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="2"></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#5e6aec0ee5fc502a47c274e27c4d191a" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="505" COLSPAN="2" class="wrap" style="width: 505px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 505;display: block;"><A class="Link" HREF="#5e6aec0ee5fc502a47c274e27c4d191a" TARGET="_self">we need more addons for the game more themes if ea won,t help us then what why is it...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(cloud_strife1972)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Aug-18-03 06:12 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="1"></TD><TD WIDTH="20"><IMG SRC="images/icon_tree_end.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="#538d93f556a905cad4af04f5b98ad2b0" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="485"  class="wrap" style="width: 485px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 485;display: block;"><A class="Link" HREF="#538d93f556a905cad4af04f5b98ad2b0" TARGET="_self">Golf Resort Tycoon II is a pretty cool game. At least it has a 2 after it, so you kno...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(_pittzu)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Aug-21-03 03:59 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+</TABLE>				<P>
+	<P>
+	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20" VALIGN="top"><A NAME="b41ab44f4f7b9a0c3338cc31c5f66255"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="553">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="428"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9233887&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">popopopopopoop</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9233887&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Aug-01-03 11:19 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:403px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Simgolf era gone!!!! </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="559" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 553;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:553;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										Well i have been playing this game for 5months and I think the sim golf era is over now except if my statement is saved by a briljant expansion which is not gonna happen.Sim golf might be funny but why play sim golf when you can play games like warcraft 3 frozen throne,enter the matrix and black hawk down.These games have overwhelmed sim golf.Ne way sim golf isn't tottaly perfect and I dont think it has a huge replayability value.So people I think you should stop playing sim golf.										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="0aaf0fd8331ce9c5e1ef9a6ea306d1d4"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=6711433&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">johnpratt</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=6711433&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Aug-03-03 06:46 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Simgolf era gone!!!! </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										I personally don't agree that SimGolf doesn't have the replayability value, at least not entirely.
+
+<P>
+Granted a good expansion pack would be appreciated, but whenever you start building a new course, you can never build it exactly the same way twice. There is also the various difficulty levels. I've been playing this game longer than 5 months and I haven't even finished the easy level yet because each time I play, I find something that I would like to do differently to achieve that elusive perfect course.
+
+<P>
+I can't speak about the other games that you have mentioned, as I do not have them as yet, but I'm sure that even if I did, I would always find something I like about SimGolf.										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="678768b7a73775cda190accb457e5300"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=8801716&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">bjones89</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=8801716&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Aug-08-03 11:04 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Simgolf era gone!!!! </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										SIMGOLF STILL ROCKS!!!!!!!!!!!<BR>
+But your right an expansion would be nice.										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="a5d63130336f4fff8afda5a6366bdec2"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=8245280&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">stineEX</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=8245280&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Aug-09-03 12:03 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Simgolf era gone!!!! </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										 I Personally think that Sim golf is a Great game and the people who don't have it yet are missing out.Sure there are a lot of shoot him up/ slash him up/ my car is faster than yours/ kung-fu,ryuken games out there but it's boring. It's always been around and people don't realize they are paying for the same game over and over again.Sim golf is a very interesting game that makes you use your creative mind instead of becoming a mindless zombie. There are so many different ways to design a golf course.oh, I too am hoping there's an extension  or even a part 2. I've managed to open up 4 different courses and accumulated over 4 million in spending money. My goal is to complete the curcit, ( all the locations)										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="c56701c3a32dd3aa5a377bc84064719f"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9455512&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">_pittzu</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9455512&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Aug-15-03 10:41 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Simgolf era gone!!!! </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										The game is not dead to me, but the community is getting smaller and smaller. Like most that have played SG for a while, I have given up hope for any expansion, sequel, badly needed patch, or even a "we will look into it", from anyone at EA, who owns the rights to SG, or Sid or Faraxis. Looks like we are stuck with the game as is. I love it, but I bought a game this morning to see if it can replace it. "Golf Resort Tycoon II". If it is anywhere near the game SG is, I will love it. I will post my opinion of it soon.										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="5e6aec0ee5fc502a47c274e27c4d191a"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10110945&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">cloud_strife1972</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10110945&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Aug-18-03 06:12 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Simgolf era gone!!!! </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										we need more addons for the game more themes if ea won,t help us then what why is it the sims<BR>
+gets a addons but not sim golf sid we need a addon give us a add-on plesa we love the game but we need some more stuff more parks										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="538d93f556a905cad4af04f5b98ad2b0"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9455512&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">_pittzu</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9455512&threadID=beb4b0694447eb0a11c2104887587937&directoryID=63&startRow=26">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Aug-21-03 03:59 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Simgolf era gone!!!! </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										Golf Resort Tycoon II is a pretty cool game. At least it has a 2 after it, so you know they have put more effort into it than these guys. The course building process is a lot different but has its advantages. It puts alot more into buildings and pleasures for the players, and has a lot more of them to build. The main thing is playing your course. The play mode blows SimGolf away. I have found something to keep me busy for a while.										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<p>
+<A HREF="start.php?&openItemID=item.63&startRow=26">Start page</A> &gt; <A HREF="start.php?&openItemID=item.63&startRow=26#beb4b0694447eb0a11c2104887587937">SimGolf Clubhouse</A> &gt; "Simgolf era gone!!!!"
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="400"></td> <!-- Needed for Mac Netscape <=4.7 to align the content to the top. -->
+		</tr>
+		</table>
+		
+		<p>
+		<table cellspacing="0" cellpadding="0" border="0" width="763">
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center">
+				<a href="http://www.simcity.com" target="_blank"><img src="/shared/images/footer/simcitylogo.gif" alt="SimCity" hspace="5" vspace="0" border="0" width="97" height="33"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.thesims.com" target="_blank"><img src="/shared/images/footer/thesims.gif" alt="The Sims" hspace="5" vspace="0" border="0" width="85" height="43"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.simthemepark.com" target="_blank"><img src="/shared/images/footer/simthemepark.gif" alt="Sim Theme Park" hspace="5" vspace="0" border="0" width="85" height="29"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://simcoaster.ea.com" target="_blank"><img src="/shared/images/footer/simcoaster.jpg" alt="Sim Coaster" hspace="5" vspace="0" border="0" width="93" height="30"></a>
+			</td>
+		</tr>
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center" valign="middle">
+				<a href="http://www.esrb.com" target="_blank"><img src="/shared/images/footer/esrbe.gif" hspace="5" vspace="0" border="0" width="48" height="68" alt="Comic Mischief, Gambling"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><img src="/shared/images/footer/priv.jpg" alt="Privacy Policy" hspace="5" vspace="0" border="0" width="116" height="43"></a>
+			</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td align="center">			
+			<!-- Begin Copyright [copyright.php] -->
+			<a href="http://www.ea.com/global/legal/legalnotice.jsp" target="_blank"><span class="FinePrint">&copy 2002 Electronic Arts Inc. All rights reserved</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/tos.jsp" target="_blank"><span class="FinePrint">Terms of Service</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><span class="FinePrint">Privacy Policy</span></a>			
+			<!-- End Copyright -->
+</td>
+		</tr>
+		</table>
+		
+		<script language="JavaScript1.1" src="/images_common/bannerad_2of2.js"></script>
+		</body>
+		</html>
+		

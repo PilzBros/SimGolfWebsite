@@ -1,0 +1,585 @@
+
+		<html>
+		<head>
+			<title>SimGolf BBS - Messages</title> 
+			<link rel="stylesheet" type="text/css" href="/mainstyle.css">
+			<script language="javascript" type="text/javascript">
+			// Global variable(s)
+			var gbPreloadFlag = false;
+			
+			// Change navbar images.  (rollovers)
+			function changeNavbarImages(xsImageName, xsSuffix) {
+				var vsCurSection = "chatbbs";
+				
+				if(xsImageName != vsCurSection && gbPreloadFlag) {
+					document.images[xsImageName].src = "/shared/images/navbar/" + xsImageName + xsSuffix + ".gif";
+				}
+			}
+			
+			// Preload navbar images for rollovers.  This is included in this file because rollovers are used primarily only on
+			// navigation buttons, which every pages has.
+			function preloadImages() {
+				var vaFilenames = new Array( "home", "about", "exchange", "chatbbs", "downloads", "register", "help", "sitemap", "eacom", "eastore");
+				var vsPrefix = "/shared/images/navbar/";
+				var vsSuffix = "over.gif";
+				if (document.images) {
+					for (var i=0; i < vaFilenames.length; i++) {
+						var voTheImage = new Image();
+						voTheImage.src = vsPrefix + vaFilenames[i] + vsSuffix;
+					}
+				}
+				gbPreloadFlag = true;	// Set global variable
+			}
+			function main() {
+				preloadImages();
+							}
+			</script>
+								</head>
+		
+		<body marginheight="2" topmargin="2" marginwidth="4" leftmargin="4" style="margin:2; padding:2" onload="main();" >
+		
+		
+<!-- Begin (top) Toolbar Section [toolbar.php]-->
+<table border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td>
+			<a href="/"><img src="/shared/images/navbar/simgolflogo.gif" border="0" width="188" height="68" alt=""></a></td>
+		<td>
+			<a href="/news/register.php" ONMOUSEOVER="changeNavbarImages('register','over');" ONMOUSEOUT="changeNavbarImages('register','');" ONMOUSEUP="changeNavbarImages('register','');"><img src="/shared/images/navbar/register.gif" border="0" name="register" alt="Register" width="140" height="68"></a></td>
+		<td>
+			<a href="/help/" ONMOUSEOVER="changeNavbarImages('help','over');" ONMOUSEOUT="changeNavbarImages('help','');"><img src="/shared/images/navbar/help.gif" border="0" name="help" alt="Help" width="84" height="68"></a></td>
+		<td>
+			<a href="/sitemap/" ONMOUSEOVER="changeNavbarImages('sitemap','over');" ONMOUSEOUT="changeNavbarImages('sitemap','');"><img src="/shared/images/navbar/sitemap.gif" border="0" name="sitemap" alt="Site Map" width="106" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com" target="_blank" ONMOUSEOVER="changeNavbarImages('eacom','over');" ONMOUSEOUT="changeNavbarImages('eacom','');" ONMOUSEUP="changeNavbarImages('eacom','');"><img src="/shared/images/navbar/eacom.gif" border="0" name="eacom" alt="EA.com" width="96" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com/storeEntry.jsp?sSku=14349&sDestinationURL=DETAIL&sEntryPoint=EXPSITE" target="_blank" ONMOUSEOVER="changeNavbarImages('eastore','over');" ONMOUSEOUT="changeNavbarImages('eastore','');" ONMOUSEUP="changeNavbarImages('eastore','');"><img src="/shared/images/navbar/eastore.gif" border="0" name="eastore" alt="EA Store" width="136" height="68"></a></td>
+	</tr>
+</table>
+<!-- End (top) Toolbar Section -->
+		
+		<table width="764" border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td width="163"><img src="/shared/images/spacer.gif" alt="" width="163" height="1"></td>
+			<td width="600"><img src="/shared/images/spacer.gif" alt="" width="600" height="1"></td>
+			<td width="1"><img src="/shared/images/spacer.gif" alt="" width="1" height="1"></td>
+		</tr>
+		<tr>
+			<td valign="top" rowspan="2">
+		
+		<!-- Begin Navbar Section [navbar.php] -->
+
+			<!-- HOME BUTTON -->
+			<a href="/" ONMOUSEOVER="changeNavbarImages('home','over');"  onmouseout="changeNavbarImages('home','');"><img src="/shared/images/navbar/home.gif" border="0" name="home" alt="Home" width="145" height="66"></a><br>
+
+			<!-- ABOUT BUTTON -->
+			<a href="/about/" ONMOUSEOVER="changeNavbarImages('about','over');" onmouseout="changeNavbarImages('about','');"><img src="/shared/images/navbar/about.gif" border="0" name="about" alt="About" width="145" height="60"></a><br>
+
+			<!-- exchange BUTTON -->
+			<a href="/exchange/" ONMOUSEOVER="changeNavbarImages('exchange','over');"  onmouseout="changeNavbarImages('exchange','');"><img src="/shared/images/navbar/exchange.gif" border="0" name="exchange" alt="Exchange" width="145" height="55"></a><br>
+
+			<!-- chatbbs BUTTON -->
+			<a href="/chatbbs/" ONMOUSEOVER="changeNavbarImages('chatbbs','over');"  onmouseout="changeNavbarImages('chatbbs','');"><img src="/shared/images/navbar/chatbbsdown.gif" border="0" name="chatbbs" alt="Chat/BBS" width="145" height="52"></a><br>
+
+			<!-- downloads BUTTON -->
+			<a href="/dloads/" ONMOUSEOVER="changeNavbarImages('downloads','over');"  onmouseout="changeNavbarImages('downloads','');"><img src="/shared/images/navbar/downloads.gif" border="0" name="downloads" alt="Downloads" width="145" height="75"></a><br>
+
+			<!-- firaxis logo -->
+			<a href="http://www.firaxis.com" target="_blank"><img src="/shared/images/navbar/firaxislogo.gif" border="0" alt="Firaxis" width="145" height="64"></a><br>
+
+			<!-- maxis logo -->
+			<a href="http://www.maxis.com" target="_blank"><img src="/shared/images/navbar/maxislogo.gif" border="0" alt="Maxis" width="145" height="64"></a><br>
+
+		<!-- End Navbar Section -->
+
+			</td>
+			<td valign="top" align="center">
+				<!-- Begin Banner Section -->
+				<table border="0" cellspacing="0" cellpadding="0">
+				<tr>
+					<td>
+						<script language="JavaScript1.1" src="/images_common/bannerad_1of2.js"></script>
+					</td>
+					<td><img src="/shared/images/banner/rightbanner.gif" alt="" width="6" height="60" border="0"></td>
+				</tr>
+				<tr>
+					<td valign="top" colspan=2><img src="/shared/images/banner/bottombanner.gif" alt="" width="474" height="6" border="0"></td>
+				</tr>
+				</table>
+				<!-- End Banner Section -->
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="76"></td>
+		</tr>
+		<tr>
+			<td valign="top" align="left">
+		
+<table width="580" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td width="430">
+		<font face="Arial, Helvetica, Sans-serif" size="2">
+		<span class="Title">SimGolf BBS - Messages</span>
+		</font>
+		</td>
+		
+		<td width="150" align="right" valign="top" nowrap><A HREF="search.php?&openItemID=item.63" TARGET="_self"><IMG SRC="images/icon_search.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP">Search the Forum</A></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<A HREF="start.php?&openItemID=item.63&startRow=1">Start page</A> &gt; <A HREF="start.php?&openItemID=item.63&startRow=1#17033701d92825239a4ac164c8a0b54f">SimGolf Clubhouse</A> &gt; "Hey is there any way to get your skills over 100%?"		</td>
+	</tr>
+</table>
+
+<p>		<a name="bbsTop"></a>
+		
+<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#f5934658772991d1fb466b4a1ec4a832" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="565" COLSPAN="7" class="wrap" style="width: 565px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 565;display: block;"><A class="Link" HREF="#f5934658772991d1fb466b4a1ec4a832" TARGET="_self">Hey is there any way to get your skills over 100%?</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR class="stats">Read 2022 times</NOBR> <NOBR>(chsecondbaseman)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Feb-13-04 03:09 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#56e295544aeabed73d8e1f6fad3d0655" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545" COLSPAN="6" class="wrap" style="width: 545px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 545;display: block;"><A class="Link" HREF="#56e295544aeabed73d8e1f6fad3d0655" TARGET="_self">As far as I know it is not possible. I know there was a hacked character available to...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(Gregez1986)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Feb-14-04 04:36 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="6"></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#b5458cd7674943336b6ef2e10b4cdc7b" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="525" COLSPAN="5" class="wrap" style="width: 525px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 525;display: block;"><A class="Link" HREF="#b5458cd7674943336b6ef2e10b4cdc7b" TARGET="_self">you can all you have to do is make your sim get really good shots, eventuly it will s...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(jkirksims)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Feb-15-04 02:15 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="5"></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#1d94a589f34d8b38fba947bf393f44ee" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="505" COLSPAN="4" class="wrap" style="width: 505px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 505;display: block;"><A class="Link" HREF="#1d94a589f34d8b38fba947bf393f44ee" TARGET="_self">correct jkirk, but that will only get your skills TO 100%.  Once you max out, you get...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(ZimmermanCC)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Feb-18-04 09:34 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="4"></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="#cc4fd1f13d5e0683b7ca0b4688ca13ce" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="485" COLSPAN="3" class="wrap" style="width: 485px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 485;display: block;"><A class="Link" HREF="#cc4fd1f13d5e0683b7ca0b4688ca13ce" TARGET="_self">i think you gotta get all of your skills up to 100%, then u can get them higher</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(number_4_)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Feb-20-04 08:45 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#e3c91647d63ee00265548e23ff98d567" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="485" COLSPAN="3" class="wrap" style="width: 485px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 485;display: block;"><A class="Link" HREF="#e3c91647d63ee00265548e23ff98d567" TARGET="_self">You can download an editor called " Golf Pro Edit" and you can make any skill up to 9...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(robemichael)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Mar-03-04 11:16 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="2"></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#2502ed58b53d54860ca685af3d751185" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="465" COLSPAN="2" class="wrap" style="width: 465px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 465;display: block;"><A class="Link" HREF="#2502ed58b53d54860ca685af3d751185" TARGET="_self">yeah at www.cheatheaven.co.uk/pc-cheats-2/sidmeierssimgolf.htm they explain the code...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(glfr38)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Mar-06-04 07:40 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="1"></TD><TD WIDTH="20"><IMG SRC="images/icon_tree_end.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="#c8d3769c1aa50a81560e0847bb106e3a" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="445"  class="wrap" style="width: 445px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 445;display: block;"><A class="Link" HREF="#c8d3769c1aa50a81560e0847bb106e3a" TARGET="_self">I got the code's but I cant get them to work dose it not word on the US. version</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(thetaynors)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Mar-27-04 06:16 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+</TABLE>				<P>
+	<P>
+	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20" VALIGN="top"><A NAME="f5934658772991d1fb466b4a1ec4a832"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="553">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="428"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9751104&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">chsecondbaseman</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9751104&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Feb-13-04 03:09 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:403px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Hey is there any way to get your skills over 100%? </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="559" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 553;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:553;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										thanks for helping me out										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="56e295544aeabed73d8e1f6fad3d0655"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=6467997&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">Gregez1986</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=6467997&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Feb-14-04 04:36 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Hey is there any way to get your skills over 100%? </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										As far as I know it is not possible. I know there was a hacked character available to download called the 'Lone Jedi' who had stats of 150%. But the site you could have downloaded that from has now shut down.										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="b5458cd7674943336b6ef2e10b4cdc7b"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9183091&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">jkirksims</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9183091&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Feb-15-04 02:15 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Hey is there any way to get your skills over 100%? </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										you can all you have to do is make your sim get really good shots, eventuly it will say "so and so" made a great shot and got 30% in "putting"										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="1d94a589f34d8b38fba947bf393f44ee"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11204447&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">ZimmermanCC</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11204447&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Feb-18-04 09:34 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Hey is there any way to get your skills over 100%? </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										correct jkirk, but that will only get your skills TO 100%.  Once you max out, you get a message that you need a championship course to increase you skills over 100%.  The problem is that once you have a championship course, you still cannot increase your skills any further.  I assume it is a bug as if you look at the skills of some of the pros you play in tournaments, most of them have AT LEAST one skill over 100%.										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="cc4fd1f13d5e0683b7ca0b4688ca13ce"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11205377&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">number_4_</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11205377&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Feb-20-04 08:45 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Hey is there any way to get your skills over 100%? </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										i think you gotta get all of your skills up to 100%, then u can get them higher										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="e3c91647d63ee00265548e23ff98d567"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11163022&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">robemichael</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11163022&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Mar-03-04 11:16 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Hey is there any way to get your skills over 100%? </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										You can download an editor called " Golf Pro Edit" and you can make any skill up to 990%.  I can't remember where I found it, so you will have to search around.  I will tell you this though, I see NO difference in a pro with all 100% skills, and a pro with all 990% skills.										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="2502ed58b53d54860ca685af3d751185"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11316098&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">glfr38</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11316098&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Mar-06-04 07:40 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Hey is there any way to get your skills over 100%? </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										yeah at <A onClick="return confirm('You are about to leave TheSims2.com.\nWe are not responsible for any content you are about to view.');" HREF="http://www.cheatheaven.co.uk/pc-cheats-2/sidmeierssimgolf.htm" TARGET="_blank">http://www.cheatheaven.co.uk/pc-cheats-2/sidmeierssimgolf.htm</A> they explain the code which is called tigerwoodsrules and it makes your pro 990% in skills if you would like him that high										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="c8d3769c1aa50a81560e0847bb106e3a"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11399989&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">thetaynors</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11399989&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Mar-27-04 06:16 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Hey is there any way to get your skills over 100%? </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										I got the code's but I cant get them to work dose it not word on the US. version										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<p>
+<A HREF="start.php?&openItemID=item.63&startRow=1">Start page</A> &gt; <A HREF="start.php?&openItemID=item.63&startRow=1#17033701d92825239a4ac164c8a0b54f">SimGolf Clubhouse</A> &gt; "Hey is there any way to get your skills over 100%?"
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="400"></td> <!-- Needed for Mac Netscape <=4.7 to align the content to the top. -->
+		</tr>
+		</table>
+		
+		<p>
+		<table cellspacing="0" cellpadding="0" border="0" width="763">
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center">
+				<a href="http://www.simcity.com" target="_blank"><img src="/shared/images/footer/simcitylogo.gif" alt="SimCity" hspace="5" vspace="0" border="0" width="97" height="33"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.thesims.com" target="_blank"><img src="/shared/images/footer/thesims.gif" alt="The Sims" hspace="5" vspace="0" border="0" width="85" height="43"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.simthemepark.com" target="_blank"><img src="/shared/images/footer/simthemepark.gif" alt="Sim Theme Park" hspace="5" vspace="0" border="0" width="85" height="29"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://simcoaster.ea.com" target="_blank"><img src="/shared/images/footer/simcoaster.jpg" alt="Sim Coaster" hspace="5" vspace="0" border="0" width="93" height="30"></a>
+			</td>
+		</tr>
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center" valign="middle">
+				<a href="http://www.esrb.com" target="_blank"><img src="/shared/images/footer/esrbe.gif" hspace="5" vspace="0" border="0" width="48" height="68" alt="Comic Mischief, Gambling"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><img src="/shared/images/footer/priv.jpg" alt="Privacy Policy" hspace="5" vspace="0" border="0" width="116" height="43"></a>
+			</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td align="center">			
+			<!-- Begin Copyright [copyright.php] -->
+			<a href="http://www.ea.com/global/legal/legalnotice.jsp" target="_blank"><span class="FinePrint">&copy 2002 Electronic Arts Inc. All rights reserved</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/tos.jsp" target="_blank"><span class="FinePrint">Terms of Service</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><span class="FinePrint">Privacy Policy</span></a>			
+			<!-- End Copyright -->
+</td>
+		</tr>
+		</table>
+		
+		<script language="JavaScript1.1" src="/images_common/bannerad_2of2.js"></script>
+		</body>
+		</html>
+		

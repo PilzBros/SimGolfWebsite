@@ -1,0 +1,14 @@
+In scope to fetch: 1045  ({'listing': 424, 'course': 482, 'asset': 33, 'page': 15, 'screenshot': 89, 'file': 2})
+Already recovered: 267  ->  to fetch now: 778
+  FAIL exchange/courses/browse/avatar5784752.html -> validation failed (html-sniff, 638 bytes)
+  FAIL exchange/courses/browse/avatar4256939.html -> <urlopen error [Errno 111] Connection refused>
+Wrote /opt/paperclip-data/instances/default/workspaces/d75f5bd8-2632-4387-b9f1-1c83d05763a0/simgolf-archive/data/exchange/courses.json (79 courses) and /opt/paperclip-data/instances/default/workspaces/d75f5bd8-2632-4387-b9f1-1c83d05763a0/simgolf-archive/data/exchange/stories.json (0 stories)
+  ... 25/778 fetched (2 failed)
+Wrote /opt/paperclip-data/instances/default/workspaces/d75f5bd8-2632-4387-b9f1-1c83d05763a0/simgolf-archive/data/exchange/courses.json (79 courses) and /opt/paperclip-data/instances/default/workspaces/d75f5bd8-2632-4387-b9f1-1c83d05763a0/simgolf-archive/data/exchange/stories.json (0 stories)
+  ... 50/778 fetched (2 failed)
+Wrote /opt/paperclip-data/instances/default/workspaces/d75f5bd8-2632-4387-b9f1-1c83d05763a0/simgolf-archive/data/exchange/courses.json (79 courses) and /opt/paperclip-data/instances/default/workspaces/d75f5bd8-2632-4387-b9f1-1c83d05763a0/simgolf-archive/data/exchange/stories.json (0 stories)
+  ... 75/778 fetched (2 failed)
+Wrote /opt/paperclip-data/instances/default/workspaces/d75f5bd8-2632-4387-b9f1-1c83d05763a0/simgolf-archive/data/exchange/courses.json (79 courses) and /opt/paperclip-data/instances/default/workspaces/d75f5bd8-2632-4387-b9f1-1c83d05763a0/simgolf-archive/data/exchange/stories.json (0 stories)
+  ... 100/778 fetched (2 failed)
+  FAIL exchange/courses/browse/avatar7216484.html -> <urlopen error [Errno 111] Connection refused>
+  FAIL exchange/courses/browse/avatar8058932.html -> <urlopen error [Errno 111] Connection refused>

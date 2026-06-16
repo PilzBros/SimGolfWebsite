@@ -1,0 +1,464 @@
+
+		<html>
+		<head>
+			<title>SimGolf BBS - Messages</title> 
+			<link rel="stylesheet" type="text/css" href="/mainstyle.css">
+			<script language="javascript" type="text/javascript">
+			// Global variable(s)
+			var gbPreloadFlag = false;
+			
+			// Change navbar images.  (rollovers)
+			function changeNavbarImages(xsImageName, xsSuffix) {
+				var vsCurSection = "chatbbs";
+				
+				if(xsImageName != vsCurSection && gbPreloadFlag) {
+					document.images[xsImageName].src = "/shared/images/navbar/" + xsImageName + xsSuffix + ".gif";
+				}
+			}
+			
+			// Preload navbar images for rollovers.  This is included in this file because rollovers are used primarily only on
+			// navigation buttons, which every pages has.
+			function preloadImages() {
+				var vaFilenames = new Array( "home", "about", "exchange", "chatbbs", "downloads", "register", "help", "sitemap", "eacom", "eastore");
+				var vsPrefix = "/shared/images/navbar/";
+				var vsSuffix = "over.gif";
+				if (document.images) {
+					for (var i=0; i < vaFilenames.length; i++) {
+						var voTheImage = new Image();
+						voTheImage.src = vsPrefix + vaFilenames[i] + vsSuffix;
+					}
+				}
+				gbPreloadFlag = true;	// Set global variable
+			}
+			function main() {
+				preloadImages();
+							}
+			</script>
+								</head>
+		
+		<body marginheight="2" topmargin="2" marginwidth="4" leftmargin="4" style="margin:2; padding:2" onload="main();" >
+		
+		
+<!-- Begin (top) Toolbar Section [toolbar.php]-->
+<table border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td>
+			<a href="/"><img src="/shared/images/navbar/simgolflogo.gif" border="0" width="188" height="68" alt=""></a></td>
+		<td>
+			<a href="/news/register.php" ONMOUSEOVER="changeNavbarImages('register','over');" ONMOUSEOUT="changeNavbarImages('register','');" ONMOUSEUP="changeNavbarImages('register','');"><img src="/shared/images/navbar/register.gif" border="0" name="register" alt="Register" width="140" height="68"></a></td>
+		<td>
+			<a href="/help/" ONMOUSEOVER="changeNavbarImages('help','over');" ONMOUSEOUT="changeNavbarImages('help','');"><img src="/shared/images/navbar/help.gif" border="0" name="help" alt="Help" width="84" height="68"></a></td>
+		<td>
+			<a href="/sitemap/" ONMOUSEOVER="changeNavbarImages('sitemap','over');" ONMOUSEOUT="changeNavbarImages('sitemap','');"><img src="/shared/images/navbar/sitemap.gif" border="0" name="sitemap" alt="Site Map" width="106" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com" target="_blank" ONMOUSEOVER="changeNavbarImages('eacom','over');" ONMOUSEOUT="changeNavbarImages('eacom','');" ONMOUSEUP="changeNavbarImages('eacom','');"><img src="/shared/images/navbar/eacom.gif" border="0" name="eacom" alt="EA.com" width="96" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com/storeEntry.jsp?sSku=14349&sDestinationURL=DETAIL&sEntryPoint=EXPSITE" target="_blank" ONMOUSEOVER="changeNavbarImages('eastore','over');" ONMOUSEOUT="changeNavbarImages('eastore','');" ONMOUSEUP="changeNavbarImages('eastore','');"><img src="/shared/images/navbar/eastore.gif" border="0" name="eastore" alt="EA Store" width="136" height="68"></a></td>
+	</tr>
+</table>
+<!-- End (top) Toolbar Section -->
+		
+		<table width="764" border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td width="163"><img src="/shared/images/spacer.gif" alt="" width="163" height="1"></td>
+			<td width="600"><img src="/shared/images/spacer.gif" alt="" width="600" height="1"></td>
+			<td width="1"><img src="/shared/images/spacer.gif" alt="" width="1" height="1"></td>
+		</tr>
+		<tr>
+			<td valign="top" rowspan="2">
+		
+		<!-- Begin Navbar Section [navbar.php] -->
+
+			<!-- HOME BUTTON -->
+			<a href="/" ONMOUSEOVER="changeNavbarImages('home','over');"  onmouseout="changeNavbarImages('home','');"><img src="/shared/images/navbar/home.gif" border="0" name="home" alt="Home" width="145" height="66"></a><br>
+
+			<!-- ABOUT BUTTON -->
+			<a href="/about/" ONMOUSEOVER="changeNavbarImages('about','over');" onmouseout="changeNavbarImages('about','');"><img src="/shared/images/navbar/about.gif" border="0" name="about" alt="About" width="145" height="60"></a><br>
+
+			<!-- exchange BUTTON -->
+			<a href="/exchange/" ONMOUSEOVER="changeNavbarImages('exchange','over');"  onmouseout="changeNavbarImages('exchange','');"><img src="/shared/images/navbar/exchange.gif" border="0" name="exchange" alt="Exchange" width="145" height="55"></a><br>
+
+			<!-- chatbbs BUTTON -->
+			<a href="/chatbbs/" ONMOUSEOVER="changeNavbarImages('chatbbs','over');"  onmouseout="changeNavbarImages('chatbbs','');"><img src="/shared/images/navbar/chatbbsdown.gif" border="0" name="chatbbs" alt="Chat/BBS" width="145" height="52"></a><br>
+
+			<!-- downloads BUTTON -->
+			<a href="/dloads/" ONMOUSEOVER="changeNavbarImages('downloads','over');"  onmouseout="changeNavbarImages('downloads','');"><img src="/shared/images/navbar/downloads.gif" border="0" name="downloads" alt="Downloads" width="145" height="75"></a><br>
+
+			<!-- firaxis logo -->
+			<a href="http://www.firaxis.com" target="_blank"><img src="/shared/images/navbar/firaxislogo.gif" border="0" alt="Firaxis" width="145" height="64"></a><br>
+
+			<!-- maxis logo -->
+			<a href="http://www.maxis.com" target="_blank"><img src="/shared/images/navbar/maxislogo.gif" border="0" alt="Maxis" width="145" height="64"></a><br>
+
+		<!-- End Navbar Section -->
+
+			</td>
+			<td valign="top" align="center">
+				<!-- Begin Banner Section -->
+				<table border="0" cellspacing="0" cellpadding="0">
+				<tr>
+					<td>
+						<script language="JavaScript1.1" src="/images_common/bannerad_1of2.js"></script>
+					</td>
+					<td><img src="/shared/images/banner/rightbanner.gif" alt="" width="6" height="60" border="0"></td>
+				</tr>
+				<tr>
+					<td valign="top" colspan=2><img src="/shared/images/banner/bottombanner.gif" alt="" width="474" height="6" border="0"></td>
+				</tr>
+				</table>
+				<!-- End Banner Section -->
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="76"></td>
+		</tr>
+		<tr>
+			<td valign="top" align="left">
+		
+<table width="580" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td width="430">
+		<font face="Arial, Helvetica, Sans-serif" size="2">
+		<span class="Title">SimGolf BBS - Messages</span>
+		</font>
+		</td>
+		
+		<td width="150" align="right" valign="top" nowrap><A HREF="search.php?&openItemID=item.65" TARGET="_self"><IMG SRC="images/icon_search.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP">Search the Forum</A></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<A HREF="start.php?&openItemID=item.65&startRow=1">Start page</A> &gt; <A HREF="start.php?&openItemID=item.65&startRow=1#c77b2a9a83ce6bc3510bddbeed7c89a2">Story Room</A> &gt; "Tips and format for creating your own SimGolf stories. (long)"		</td>
+	</tr>
+</table>
+
+<p>		<a name="bbsTop"></a>
+		
+<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#e4c22e45670760d8a5f9b081f2437900" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="565" COLSPAN="4" class="wrap" style="width: 565px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 565;display: block;"><A class="Link" HREF="#e4c22e45670760d8a5f9b081f2437900" TARGET="_self">Tips and format for creating your own SimGolf stories. (long)</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR class="stats">Read 657 times</NOBR> <NOBR>(MaxisSid)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Feb-15-02 04:15 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#28c814a91c25d60812a892eae2915a80" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545" COLSPAN="3" class="wrap" style="width: 545px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 545;display: block;"><A class="Link" HREF="#28c814a91c25d60812a892eae2915a80" TARGET="_self">Hello,
+I am confused, do we have to follow those steps for all stories to be created...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(I_LUV_GAMES)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Apr-20-02 02:46 PM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="2"></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#13700bdd6948875df65996fa0da69e0c" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="525" COLSPAN="2" class="wrap" style="width: 525px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 525;display: block;"><A class="Link" HREF="#13700bdd6948875df65996fa0da69e0c" TARGET="_self">I'm not sure I fully understand your question.  The steps listed are for creating cus...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(FiraxisBarry)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Apr-22-02 07:36 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="1"></TD><TD WIDTH="20"><IMG SRC="images/icon_tree_end.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="#ba32fb0d9de5c71d535c3fdf93beaa5b" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="505"  class="wrap" style="width: 505px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 505;display: block;"><A class="Link" HREF="#ba32fb0d9de5c71d535c3fdf93beaa5b" TARGET="_self">I can't understand it neither because,in each chapter there is happy remarks and unha...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(Author_1990)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Jul-27-02 02:00 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+</TABLE>				<P>
+	<P>
+	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20" VALIGN="top"><A NAME="e4c22e45670760d8a5f9b081f2437900"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="553">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="428"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=4479753&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1"><IMG SRC="images/icon_badge.gif" BORDER="0" ALIGN="TOP">MaxisSid</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=4479753&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Feb-15-02 04:15 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:403px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Tips and format for creating your own SimGolf stories. (long) </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="559" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 553;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:553;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										SimGolf Authors,
+
+<P>
+Here's some infomation which may help in creating stories of your own...<BR>
+Here is an example from SimGolf of a story beginning.
+
+<P>
+Gilbert: "What's the matter, Pierre? You look sad."      <BR>
+Pierre: "My goldfish is sick, he's not gonna make it."         
+
+<P>
+Pierre and Gilbert are playing a round of golf and Pierre mentions a problem he is having with his goldfish. This is chapter one of our story, each story has four chapters.<BR>
+The progress of each story depends on how much fun the golfers have on your course.<BR>
+A bit later in their round Gilbert again asks about Pierre's goldfish.
+
+<P>
+Gilbert: "That's a shame, what do you feed him?"<BR>
+Pierre: "Goldfish food, he LOVES goldfish food."
+
+<P>
+Stories allow for both positive and negative responses at each chapter.<BR>
+Since Pierre responded positively we have completed chapter two.<BR>
+Here we are a little later, after a few more shots.<BR>
+At this point Pierre has just hit a bad shot and is a little annoyed at Gilbert's questioning.
+
+<P>
+Gilbert: "Really, how often do you feed him?"<BR>
+Pierre: "Does that really make a difference?"<BR>
+ <BR>
+A story allows for up to three negative responses in each chapter.<BR>
+A short while later Pierre is feeling better and reveals some interesting information about his goldfish feeding habits.
+
+<P>
+Gilbert: "Really, how often do you feed him?"<BR>
+Pierre: "Ummm, eight or nine times a day."
+
+<P>
+So we now move on to chapter four.<BR>
+As they approach the green, both golfers are enjoying their round of golf.<BR>
+Gilbert is able to give Pierre some valuable advice which will save his goldfish!
+
+<P>
+Gilbert: "That's way too much Pierre, twice a day is plenty!"<BR>
+Pierre: "Gilbert, you just saved my goldfish's life!"
+
+<P>
+Here we have a very Happy Ending to the Goldfish story. (applause)<BR>
+Whenever you have a happy ending on your course, a special scenic element or landmark is added<BR>
+to commemorate the event.<BR>
+A happy ending also makes it likely that these golfers will join your club and return to play again.
+
+<P>
+Here is the data file which allows this story to happen. ( Themes\Standard\PSxOSSxxGoldfish.txt )<BR>
+Text in () are explanation and should not be included in the file
+
+<P>
+ The Goldfish Story                                             (Information lines, 1st character must be blank)<BR>
+ by Sid Meier
+
+<P>
+What's the matter, PARTNER? You look sad.       (Chapter 1, must start in column 1)<BR>
+ My goldfish is sick, he's not gonna make it.         (Positive response, 1st character must be blank)<BR>
+ I'd rather not talk about it.                                   (Negative response(s), 1st character must be blank)
+
+<P>
+That's a shame, what do you feed him?                (Chapter 2, etc.)<BR>
+ Goldfish food, he LOVES goldfish food.<BR>
+ I just don't think he likes me.<BR>
+ It's not your problem, PARTNER.
+
+<P>
+Really, how often do you feed him?<BR>
+ Ummm, eight or nine times a day.<BR>
+ Does that really make a difference?<BR>
+ What? I just don't think he likes me.
+
+<P>
+(continued...)<BR>
+										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="28c814a91c25d60812a892eae2915a80"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=1715268&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1">I_LUV_GAMES</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=1715268&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Apr-20-02 02:46 PM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Tips and format for creating your own SimGolf stories. (long) </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										Hello,<BR>
+I am confused, do we have to follow those steps for all stories to be created, or were the listed steps for personal custom stories?										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="13700bdd6948875df65996fa0da69e0c"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=6330916&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1"><IMG SRC="images/icon_badge.gif" BORDER="0" ALIGN="TOP">FiraxisBarry</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=6330916&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Apr-22-02 07:36 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Tips and format for creating your own SimGolf stories. (long) </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										I'm not sure I fully understand your question.  The steps listed are for creating custom stories.  For the stories already present (or those that you download), you don't have to worry about any of the above steps.  Does that answer your question?
+
+<P>
+Barry										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="ba32fb0d9de5c71d535c3fdf93beaa5b"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=7139397&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1">Author_1990</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=7139397&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Jul-27-02 02:00 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: Tips and format for creating your own SimGolf stories. (long) </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										I can't understand it neither because,in each chapter there is happy remarks and unhappy remarks.Where could we put the story.I'm not mad.I'm just confused										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<p>
+<A HREF="start.php?&openItemID=item.65&startRow=1">Start page</A> &gt; <A HREF="start.php?&openItemID=item.65&startRow=1#c77b2a9a83ce6bc3510bddbeed7c89a2">Story Room</A> &gt; "Tips and format for creating your own SimGolf stories. (long)"
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="400"></td> <!-- Needed for Mac Netscape <=4.7 to align the content to the top. -->
+		</tr>
+		</table>
+		
+		<p>
+		<table cellspacing="0" cellpadding="0" border="0" width="763">
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center">
+				<a href="http://www.simcity.com" target="_blank"><img src="/shared/images/footer/simcitylogo.gif" alt="SimCity" hspace="5" vspace="0" border="0" width="97" height="33"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.thesims.com" target="_blank"><img src="/shared/images/footer/thesims.gif" alt="The Sims" hspace="5" vspace="0" border="0" width="85" height="43"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.simthemepark.com" target="_blank"><img src="/shared/images/footer/simthemepark.gif" alt="Sim Theme Park" hspace="5" vspace="0" border="0" width="85" height="29"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://simcoaster.ea.com" target="_blank"><img src="/shared/images/footer/simcoaster.jpg" alt="Sim Coaster" hspace="5" vspace="0" border="0" width="93" height="30"></a>
+			</td>
+		</tr>
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center" valign="middle">
+				<a href="http://www.esrb.com" target="_blank"><img src="/shared/images/footer/esrbe.gif" hspace="5" vspace="0" border="0" width="48" height="68" alt="Comic Mischief, Gambling"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><img src="/shared/images/footer/priv.jpg" alt="Privacy Policy" hspace="5" vspace="0" border="0" width="116" height="43"></a>
+			</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td align="center">			
+			<!-- Begin Copyright [copyright.php] -->
+			<a href="http://www.ea.com/global/legal/legalnotice.jsp" target="_blank"><span class="FinePrint">&copy 2002 Electronic Arts Inc. All rights reserved</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/tos.jsp" target="_blank"><span class="FinePrint">Terms of Service</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><span class="FinePrint">Privacy Policy</span></a>			
+			<!-- End Copyright -->
+</td>
+		</tr>
+		</table>
+		
+		<script language="JavaScript1.1" src="/images_common/bannerad_2of2.js"></script>
+		</body>
+		</html>
+		
