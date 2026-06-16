@@ -45,6 +45,7 @@ simgolf-archive/
     archive_download.py  # core Wayback downloader — site pages/assets/files (PIL-64)
     recover_forum.py     # forum (bbs) thread recovery (PIL-65)
     exchange_recover.py  # Exchange + Teleport course/story recovery (PIL-66)
+    exchange_normalize.py # repair flattened Exchange/Teleport relative links + results.php shims (PIL-70)
     build_bbs.py         # parse reply-tree depth + generate BBS content stubs (PIL-67)
     build_pages.py       # lift static-page content cells into Hugo content (PIL-67)
     add_seo.py           # inject title/description/canonical/OG/Twitter/JSON-LD into public/ (PIL-68)
@@ -283,6 +284,53 @@ login walls, the rate-a-course popups, and the search forms are byte-identical
 across every id/query, so one representative of each is kept and the duplicates
 (1,500+ captures) are intentionally not re-fetched — the count is recorded so the
 omission is honest, not silent.
+
+### Repairing the flattened links (PIL-70)
+
+Flattening moved each `results.php` view one directory deeper than the live site
+served it (`/exchange/courses/` → `/exchange/courses/browse/`), which silently
+broke two classes of *relative* reference the recovery copied verbatim: chrome
+image refs (`../images/x.gif` now resolved one level off) and the `results.php` /
+`search.php` listing links (the flattened browse targets existed, but nothing
+mapped the query URL to them). The same depth shift hit two Teleport pages.
+`tools/exchange_normalize.py` repairs all of it, mirroring the PIL-68 shim
+pattern:
+
+- **`results.php` / `search.php` shims.** A static `results.php` is written at
+  each section root (`exchange/{courses,stories}/`). It is a JS shim that reads the
+  query string, reproduces `exchange_recover.query_slug` **exactly** (the slug
+  allowlist is baked in from the `browse/` dir at generate time), and redirects to
+  `browse/<slug>.html` — falling back to `browse/default.html` for query variants
+  with no captured page (`searchType=RANDOM`/`MYUPLOADS`, uncaptured genres).
+  `search.php` redirects to the one canonical `search.html`. The link-check strips
+  the query string, so every `results.php?…` link now resolves to the shim file;
+  the JS gives a real visitor the right page.
+- **Relative-ref rewrites.** Broken relative image refs are rewritten to the
+  absolute path where the GIF actually lives (section `images/` first, then the
+  shared `exchange/images/`, then site-wide `shared/images/`). Refs that already
+  resolve are left untouched (e.g. the `../detail/<id>.html` links PIL-66 already
+  rewrote correctly).
+- **Honest gaps.** Anything still unresolved — course detail pages a listing
+  references but Wayback never captured, the `images/global/blue.gif` chrome GIF —
+  is written into a regenerated block in `tools/known_missing.txt` and tallied in
+  `MISSING.md`. Refs already covered by a curated pattern (`/sg_exchange/`
+  screenshots) are not duplicated.
+
+The fix lands in `static/` (committed once; Hugo carries it into `public/`
+verbatim), so it survives a clean rebuild — re-running the tool is only needed
+after a fresh recovery. It resolves refs against the **built** `public/`, so build
+first, exactly like `linkcheck.py`:
+
+```bash
+hugo                                    # build public/ (existence ground-truth)
+python3 tools/exchange_normalize.py     # repair static/ in place + write shims
+python3 tools/exchange_normalize.py --dry-run   # preview without writing
+hugo                                    # carry the static/ edits into the build
+python3 tools/linkcheck.py --known-missing tools/known_missing.txt   # PASS, exit 0
+```
+
+This is what closed the last ~11,200 broken internal references and turned the
+whole-site link-check green (PIL-70).
 
 ## Forum (BBS) recovery (PIL-65)
 
