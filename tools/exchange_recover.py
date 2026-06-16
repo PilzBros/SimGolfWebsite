@@ -451,7 +451,7 @@ def main():
                         print("  ... %d/%d fetched (%d failed)" % (got, len(todo), fail))
 
         _flush(manifest, by_local)
-        _write_missing(rep_skipped, failures)
+        _write_missing(rep_skipped, failures, courses)
         print("\nFetch done. got=%d skipped=%d failed=%d" % (got, skip, fail))
     else:
         # parse-only: walk on-disk flattened HTML
@@ -524,7 +524,35 @@ MISS_START = "<!-- exchange-missing:start -->"
 MISS_END = "<!-- exchange-missing:end -->"
 
 
-def _write_missing(rep_skipped, failures):
+def _screenshot_gap(courses):
+    """Tally course screenshots that a detail page references but Wayback never
+    captured, split by kind. Each detail page names a /sg_exchange/.../_thumb.jpg
+    (listing thumbnail) and a /sg_exchange/.../_full.jpg (detail screenshot), but
+    the Internet Archive stored these unevenly — thumbnails survived far more
+    often than full images. Returns a dict of per-kind {referenced, present,
+    missing} plus a sample of courses whose full image is uncaptured."""
+    def on_disk(ref):
+        return bool(ref) and os.path.exists(os.path.join(STATIC, ref.lstrip("/")))
+
+    stat = {"thumb": {"ref": 0, "present": 0}, "full": {"ref": 0, "present": 0}}
+    sample = []
+    for c in sorted(courses.values(), key=lambda c: c["id"]):
+        for kind in ("thumb", "full"):
+            ref = c.get("screenshot_" + kind)
+            if not ref:
+                continue
+            stat[kind]["ref"] += 1
+            if on_disk(ref):
+                stat[kind]["present"] += 1
+        full = c.get("screenshot_full")
+        if full and not on_disk(full) and len(sample) < 12:
+            sample.append((c["id"], c.get("name", "?"), full))
+    for kind in stat:
+        stat[kind]["missing"] = stat[kind]["ref"] - stat[kind]["present"]
+    return stat, sample
+
+
+def _write_missing(rep_skipped, failures, courses=None):
     """Write the PIL-66 gap report between marker comments so re-runs replace the
     section instead of stacking duplicates (same idempotent-marker pattern PIL-65
     used for the forum gaps)."""
@@ -542,6 +570,32 @@ def _write_missing(rep_skipped, failures):
              "screenshot*, not its playable file.\n")
     L.append("- **`/exchanimages/*`** — 28 captures in the CDX index, all HTTP 302 "
              "redirects. No 200 response was ever stored, so nothing is recoverable.\n\n")
+    if courses:
+        stat, sample = _screenshot_gap(courses)
+        if stat["thumb"]["ref"] or stat["full"]["ref"]:
+            t, fu = stat["thumb"], stat["full"]
+            L.append("### Course screenshots referenced but never captured\n\n")
+            L.append("Each course detail page names a listing thumbnail "
+                     "(`/sg_exchange/.../_thumb.jpg`) and a full detail screenshot "
+                     "(`/sg_exchange/.../_full.jpg`), but the Internet Archive stored "
+                     "these unevenly — thumbnails survived far more often than full "
+                     "images. Across the parsed courses:\n\n")
+            L.append("- **Thumbnails:** %d referenced, %d self-hosted, **%d never "
+                     "captured**.\n" % (t["ref"], t["present"], t["missing"]))
+            L.append("- **Full screenshots:** %d referenced, %d self-hosted, **%d "
+                     "never captured**.\n\n" % (fu["ref"], fu["present"], fu["missing"]))
+            L.append("The course metadata is preserved in "
+                     "`data/exchange/courses.json` regardless; only the pixels of the "
+                     "uncaptured images are gone (no 200 for them exists in the CDX "
+                     "index).\n\n")
+            if sample:
+                L.append("Examples of courses whose full screenshot was never "
+                         "captured (id — name — path):\n\n")
+                for cid, name, path in sample:
+                    L.append("- `%s` — %s — `%s`\n" % (cid, name, path))
+                if fu["missing"] > len(sample):
+                    L.append("- …and %d more.\n" % (fu["missing"] - len(sample)))
+                L.append("\n")
     if rep_skipped:
         L.append("### Recovered as one representative, not in full (login walls / duplicate forms)\n\n")
         L.append("These URL families are byte-for-byte identical across every query/id, "
