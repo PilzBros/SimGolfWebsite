@@ -1,0 +1,32 @@
+/* archive.css — OUR styles, not part of the recovered 2002 SimGolf skin.
+   It styles only the archival annotations the BBS template adds for posts that
+   the Wayback Machine shows were later edited or deleted. It defines no original
+   class name, so mainstyle.css and the period look are untouched.
+   _Updated 2026-06-16_ */
+
+.archivenote {
+	font-family: Arial, Helvetica, sans-serif;
+	font-size: 8pt;
+	color: #6b5300;
+	background: #FFF7D6;
+	border: 1px solid #C9A227;
+	border-left: 4px solid #C9A227;
+	padding: 4px 8px;
+	margin: 8px 0 2px 0;
+}
+
+.archivenote b { color: #4d3c00; }
+
+.archive-version {
+	border-left: 2px solid #c9c9c9;
+	margin: 6px 0 6px 14px;
+	padding: 2px 0 2px 10px;
+	color: #333333;
+	font-size: 9pt;
+}
+
+.archive-version .archive-version-meta {
+	font-style: italic;
+	color: #6b6b6b;
+	font-size: 8pt;
+}

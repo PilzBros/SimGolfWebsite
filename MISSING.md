@@ -410,3 +410,38 @@ These URL families are byte-for-byte identical across every query/id, so a singl
 - `/teleport/simgolf/stories/dl_start.php` — login wall (story download; the story file is gated, never public) (307 additional captures not fetched)
 
 <!-- exchange-missing:end -->
+
+<!-- templates-missing:start -->
+## Templates / skin: known gaps (PIL-67)
+
+_Recorded 2026-06-16 — Hugo shell + verbatim skin + BBS templates._
+
+### BBS reply-tree connector GIFs — not captured
+
+The original `messages.php` and `start.php` drew the tree's connecting lines with four
+GIFs loaded through HTML `BACKGROUND=` attributes (not `<img src>`), which is why the
+PIL-64 asset crawler — which followed `src`/`href` — never saw them, and the Wayback
+Machine was unreachable from the build host when this work was done:
+
+- `bbs/images/icon_tree_streamer.gif`
+- `bbs/images/icon_tree_streamer_down.gif`
+- `bbs/images/icon_tree_node_streamer_up_down.gif`
+- `bbs/images/icon_tree_continue.gif`
+
+The BBS templates therefore render the reply tree using only assets that ARE present
+(`icon_message.gif`, `icon_thread.gif`, the folder icons, and `clear.gif` for
+indentation). Reply **depth is faithful** — it is parsed from the raw captures by
+`tools/build_bbs.py` and shown by indentation — only the decorative connector lines are
+absent. When a host with Wayback access is available, fetch the four GIFs (raw `id_`
+bytes, `bbs/images/…`) into `static/bbs/images/` and restore the `BACKGROUND=`/connector
+markup in `layouts/bbsroot/list.html` and `layouts/bbsdir/list.html`.
+
+### Home-page demo link
+
+The home page links to `dloads/SimGolfDemo.exe` ("Download Sid Meier's SimGolf Demo —
+39.2Mb"). That 41 MB binary is the `r2-pending` asset from PIL-64 (over the 8 MB commit
+threshold; destined for R2), so the link 404s in a pure-repo build until the file is
+served from storage. All other home/downloads links resolve.
+
+<!-- templates-missing:end -->
+

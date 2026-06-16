@@ -1,0 +1,52 @@
+{{- /*
+  bbsroot/list.html — the BBS landing (/bbs/), reproducing EA's start.php: the
+  "SimGolf BBS - Start page" title and the directory tree of the four forum
+  categories. Thread counts are the number actually RECOVERED from the Wayback
+  Machine for each category (not the live-board totals), stated honestly. The live
+  search box was a dynamic script with nothing to query in a static archive, so it
+  is shown inert (icon + label, no dead link).
+*/ -}}
+{{ define "main" }}
+{{- $threads := .Site.Data.bbs.threads -}}
+{{- $cats := slice
+	(dict "dir" "63" "name" "SimGolf Clubhouse" "desc" "Basic discussion area for all things SimGolf.")
+	(dict "dir" "64" "name" "Course Designers Corner" "desc" "This is the place to go for everyone interested in designing courses.")
+	(dict "dir" "65" "name" "Story Room" "desc" "Interested in creating stories?  Post your questions here!")
+	(dict "dir" "66" "name" "Help" "desc" "Need help or have a question?  Post them here.")
+-}}
+<table width="580" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td width="430">
+		<font face="Arial, Helvetica, Sans-serif" size="2">
+		<span class="Title">SimGolf BBS - Start page</span>
+		</font>
+		</td>
+		<td width="150" align="right" valign="top" nowrap><span class="detailText"><IMG SRC="/bbs/images/icon_search.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP">Search the Forum</span></td>
+	</tr>
+	<tr>
+		<td colspan="2">&nbsp;</td>
+	</tr>
+</table>
+
+<p>
+<div class="archivenote">This is a static reconstruction of the Sid Meier's SimGolf community forum, recovered from the Wayback Machine. Posting, login, search, and member profiles were live database features and are not part of the archive. Each thread below is preserved as it was captured.</div>
+
+<p>				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+					<TR>
+						<TD WIDTH="579"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Official administrative messages display a gold shield <img src="/bbs/images/icon_badge.gif" alt="">in front.</FONT></TD>
+					</TR>
+				</TABLE>
+
+				<P>
+						<a name="bbsTop"></a>
+
+<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+<TR VALIGN="top"><TD WIDTH="20"><IMG SRC="/bbs/images/icon_folder_open.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></TD><TD WIDTH="565" COLSPAN="2" class="wrap" style="width: 565px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 565;display: block;"><B>SimGolf BBS</B> ({{ len $cats }})</span></TD></TR>
+{{ range $cats }}
+{{- $dir := .dir -}}
+{{- $n := 0 -}}
+{{- range $threads }}{{ if eq (string .directoryID) $dir }}{{ $n = add $n 1 }}{{ end }}{{ end -}}
+<TR VALIGN="top"><TD WIDTH="20"><A class="Link" HREF="/bbs/{{ $dir }}/"><IMG SRC="/bbs/images/icon_tree_node_collapsed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="/bbs/{{ $dir }}/"><IMG SRC="/bbs/images/icon_folder_thread_closed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545" class="wrap" style="width: 545px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 545;display: block;"><A class="Link" HREF="/bbs/{{ $dir }}/"><B class="bbsdirectory">{{ .name }}</B></A> <br /><span class="detailText"><b>{{ $n }}</b> recovered thread(s)</span><BR>{{ .desc }}</span></TD></TR>
+{{ end }}
+</TABLE>
+{{ end }}

@@ -1,0 +1,107 @@
+{{- /*
+  bbsthread/single.html — a single recovered forum thread, reproducing EA's
+  messages.php: the title bar, the breadcrumb, the indented reply tree, and each
+  post as the original gold-bordered card (Author / Date / Subject + body).
+
+  Reply depth comes from .Site.Data.bbs.depth (parsed from the raw captures by
+  tools/build_bbs.py); posts whose depth is unknown render at the root.
+
+  Archival annotations (styled by /archive.css, not the 2002 skin):
+    - likely_deleted -> a note giving the capture it was last seen in and when it
+      vanished, so a post the live board later removed is preserved and labelled.
+    - edited        -> the captured version history, each version dated by its
+      Wayback capture, so an edited post shows what it used to say.
+
+  Member profiles, search, and reply were live database features; their controls
+  are shown inert rather than as dead links, consistent with a static archive.
+*/ -}}
+{{ define "main" }}
+{{- $tid := .Params.threadid -}}
+{{- $dir := .Params.directoryid -}}
+{{- $t := index .Site.Data.bbs.threads $tid -}}
+{{- $depthmap := index .Site.Data.bbs.depth $tid -}}
+{{- $catnames := dict "63" "SimGolf Clubhouse" "64" "Course Designers Corner" "65" "Story Room" "66" "Help" -}}
+{{- $catname := index $catnames $dir -}}
+<table width="580" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td width="430">
+		<font face="Arial, Helvetica, Sans-serif" size="2">
+		<span class="Title">SimGolf BBS - Messages</span>
+		</font>
+		</td>
+		<td width="150" align="right" valign="top" nowrap><span class="detailText"><IMG SRC="/bbs/images/icon_search.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP">Search the Forum</span></td>
+	</tr>
+	<tr>
+		<td colspan="2"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="/bbs/">Start page</A> &gt; <A HREF="/bbs/{{ $dir }}/">{{ $catname }}</A> &gt; "{{ $t.subject | htmlEscape }}"</FONT></td>
+	</tr>
+</table>
+
+<p>		<a name="bbsTop"></a>
+
+<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+{{ range $i, $p := $t.posts }}
+{{- $d := 0 -}}
+{{- if $depthmap }}{{ with index $depthmap $p.id }}{{ $d = . }}{{ end }}{{ end -}}
+{{- $label := $p.subject -}}
+{{- if gt $d 0 }}{{ $label = $p.body_text | truncate 64 "..." }}{{ end -}}
+<TR VALIGN="top">{{ if gt $d 0 }}{{ range seq $d }}<TD WIDTH="20"><IMG SRC="/bbs/images/clear.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALT=""></TD>{{ end }}{{ end }}<TD WIDTH="20"><A class="Link" HREF="#{{ $p.id }}"><IMG SRC="/bbs/images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD class="wrap" style="word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px;display: block;"><A class="Link" HREF="#{{ $p.id }}">{{ $label | htmlEscape }}</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>({{ $p.author | htmlEscape }})</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>{{ $p.date }}</NOBR></span></FONT></FONT></span></TD></TR>
+{{ end }}
+</TABLE>
+<P>
+
+{{ range $i, $p := $t.posts }}
+	<P>
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20" VALIGN="top"><A NAME="{{ $p.id }}"></A><IMG SRC="/bbs/images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="553">
+							<TR VALIGN="top">
+								<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+								<TD width="478"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">{{ $p.author | htmlEscape }}</FONT></span></TD>
+							</TR>
+							<TR VALIGN="top">
+								<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+								<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">{{ $p.date }}</FONT></FONT></TD>
+							</TR>
+							<TR VALIGN="top">
+								<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+								<TD><div class="wrap" style="position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">{{ $p.subject | htmlEscape }}</FONT></div></TD>
+							</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD WIDTH="559" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										{{ $p.body_html | safeHTML }}
+										</FONT></div>
+{{ if $p.likely_deleted }}
+										<div class="archivenote"><b>Archive note &mdash; later deleted.</b> This post was present in the Wayback capture of {{ partial "sg-capdate.html" $p.last_seen_capture }} but was gone from the next capture{{ with $p.deleted_after_capture }} ({{ partial "sg-capdate.html" . }}){{ end }}. It is preserved here from the archive.</div>
+{{ end }}
+{{ if and $p.edited (gt (len $p.versions) 1) }}
+										<div class="archivenote"><b>Archive note &mdash; edited.</b> The Wayback Machine captured {{ len $p.versions }} different versions of this post. The captured version history:</div>
+{{ range $p.versions }}
+										<div class="archive-version"><div class="archive-version-meta">Captured {{ partial "sg-capdate.html" .ts }}{{ with .date }} &middot; posted {{ . }}{{ end }}</div><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">{{ .body_html | safeHTML }}</FONT></div>
+{{ end }}
+{{ end }}
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+				</TABLE>
+			</TD>
+		</TR>
+	</TABLE>
+{{ end }}
+	<p>
+<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="/bbs/">Start page</A> &gt; <A HREF="/bbs/{{ $dir }}/">{{ $catname }}</A> &gt; "{{ $t.subject | htmlEscape }}"</FONT>
+{{ end }}

@@ -1,0 +1,56 @@
+{{- /*
+  sg-head.html — the verbatim 2002 SimGolf <head>: the page title, the original
+  /mainstyle.css skin, and the inline navbar-rollover JavaScript exactly as EA
+  shipped it. WHY a partial: every page on the live site carried this identical
+  head (rollovers live on the nav buttons, which appear everywhere), so making it
+  one partial keeps the BBS, the static pages, and the home page byte-faithful to
+  each other and to the originals.
+
+  Params (set in front matter):
+    .Params.sgtitle  -> <title> text          (default: the page .Title)
+    .Params.sgsection-> the current section    (drives vsCurSection so the active
+                        nav button does NOT swap on rollover, as in the original)
+*/ -}}
+		<head>
+			<title>{{ .Params.sgtitle | default .Title }}</title>
+			<link rel="stylesheet" type="text/css" href="/mainstyle.css">
+			{{- /* archive.css is OURS, not part of the 2002 skin: it styles only the
+			       archival annotations (edited/deleted-post notes) and touches no
+			       original class. */ -}}
+			<link rel="stylesheet" type="text/css" href="/archive.css">
+			<script language="javascript" type="text/javascript">
+
+				// Global variable(s)
+				var gbPreloadFlag = false;
+
+				// Change navbar images.  (rollovers)
+				function changeNavbarImages(xsImageName, xsSuffix) {
+					var vsCurSection = "{{ .Params.sgsection | default "home" }}";
+
+					if(xsImageName != vsCurSection && gbPreloadFlag) {
+						document.images[xsImageName].src = "/shared/images/navbar/" + xsImageName + xsSuffix + ".gif";
+					}
+				}
+
+				// Preload navbar images for rollovers.  This is included in this file because rollovers are used primarily only on
+				// navigation buttons, which every pages has.
+				function preloadImages() {
+					var vaFilenames = new Array( "home", "about", "exchange", "chatbbs", "downloads", "register", "help", "sitemap", "eacom", "eastore");
+					var vsPrefix = "/shared/images/navbar/";
+					var vsSuffix = "over.gif";
+					if (document.images) {
+						for (var i=0; i < vaFilenames.length; i++) {
+							var voTheImage = new Image();
+							voTheImage.src = vsPrefix + vaFilenames[i] + vsSuffix;
+						}
+					}
+					gbPreloadFlag = true;	// Set global variable
+				}
+				function main() {
+					preloadImages();
+
+				}
+
+			</script>
+
+								</head>

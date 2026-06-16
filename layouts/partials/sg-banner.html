@@ -1,0 +1,19 @@
+{{- /*
+  sg-banner.html — the banner frame that sat above the page content. On the live
+  site the large cell held a rotating AOL ad (loaded by adSetBucketMN / bannerad
+  scripts). Those are exactly the third-party ad cruft the recovery tooling strips
+  (they only fire dead requests at ads.web.aol.com now), so the ad slot is left
+  empty and only the original framing GIFs remain. This keeps the layout faithful
+  without resurrecting dead ad calls.
+*/ -}}
+		<!-- Begin Banner Section [banner.php] -->
+		<table border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td width="468" height="60">&nbsp;</td>
+			<td><img src="/shared/images/banner/rightbanner.gif" alt="" width="6" height="60" border="0"></td>
+		</tr>
+		<tr>
+			<td valign="top" colspan="2"><img src="/shared/images/banner/bottombanner.gif" alt="" width="474" height="6" border="0"></td>
+		</tr>
+		</table>
+		<!-- End Banner Section -->

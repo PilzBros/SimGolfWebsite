@@ -1,0 +1,34 @@
+{{- /*
+  sg-navbar.html — the left navigation column (EA's [navbar.php]). Verbatim, with
+  one faithful behaviour reproduced from the originals: the button for the current
+  section shows its pressed "...down.gif" art instead of the normal gif (e.g. the
+  home page shipped homedown.gif, a BBS page shipped chatbbsdown.gif). The active
+  section comes from .Params.sgsection; sections that are not navbar buttons
+  (help, sitemap, register) simply leave every button in its normal state, exactly
+  as the original pages did.
+*/ -}}
+{{- $s := .Params.sgsection | default "home" -}}
+		<!-- Begin Navbar Section [navbar.php] -->
+
+			<!-- HOME BUTTON -->
+			<a href="/" ONMOUSEOVER="changeNavbarImages('home','over');"  onmouseout="changeNavbarImages('home','');"><img src="/shared/images/navbar/{{ if eq $s "home" }}homedown{{ else }}home{{ end }}.gif" border="0" name="home" alt="Home" width="145" height="66"></a><br>
+
+			<!-- ABOUT BUTTON -->
+			<a href="/about/" ONMOUSEOVER="changeNavbarImages('about','over');" onmouseout="changeNavbarImages('about','');"><img src="/shared/images/navbar/{{ if eq $s "about" }}aboutdown{{ else }}about{{ end }}.gif" border="0" name="about" alt="About" width="145" height="60"></a><br>
+
+			<!-- exchange BUTTON -->
+			<a href="/exchange/" ONMOUSEOVER="changeNavbarImages('exchange','over');"  onmouseout="changeNavbarImages('exchange','');"><img src="/shared/images/navbar/{{ if eq $s "exchange" }}exchangedown{{ else }}exchange{{ end }}.gif" border="0" name="exchange" alt="Exchange" width="145" height="55"></a><br>
+
+			<!-- chatbbs BUTTON -->
+			<a href="/bbs/" ONMOUSEOVER="changeNavbarImages('chatbbs','over');"  onmouseout="changeNavbarImages('chatbbs','');"><img src="/shared/images/navbar/{{ if eq $s "chatbbs" }}chatbbsdown{{ else }}chatbbs{{ end }}.gif" border="0" name="chatbbs" alt="Chat/BBS" width="145" height="52"></a><br>
+
+			<!-- downloads BUTTON -->
+			<a href="/dloads/" ONMOUSEOVER="changeNavbarImages('downloads','over');"  onmouseout="changeNavbarImages('downloads','');"><img src="/shared/images/navbar/{{ if eq $s "downloads" }}downloadsdown{{ else }}downloads{{ end }}.gif" border="0" name="downloads" alt="Downloads" width="145" height="75"></a><br>
+
+			<!-- firaxis logo -->
+			<a href="https://www.firaxis.com" target="_blank" rel="noopener"><img src="/shared/images/navbar/firaxislogo.gif" border="0" alt="Firaxis" width="145" height="64"></a><br>
+
+			<!-- maxis logo -->
+			<a href="https://www.ea.com/studios/maxis" target="_blank" rel="noopener"><img src="/shared/images/navbar/maxislogo.gif" border="0" alt="Maxis" width="145" height="64"></a><br>
+
+		<!-- End Navbar Section -->

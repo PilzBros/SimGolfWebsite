@@ -1,0 +1,9 @@
+{{- /* sg-capdate.html — format a 14-digit Wayback timestamp (YYYYMMDDhhmmss)
+       as YYYY-MM-DD for human-readable archive annotations. Pass the string as
+       the context: {{ partial "sg-capdate.html" $ts }} */ -}}
+{{- $t := . | string -}}
+{{- if ge (len $t) 8 -}}
+{{- printf "%s-%s-%s" (substr $t 0 4) (substr $t 4 2) (substr $t 6 2) -}}
+{{- else -}}
+{{- $t -}}
+{{- end -}}

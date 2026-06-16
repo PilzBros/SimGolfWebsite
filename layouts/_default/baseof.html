@@ -1,0 +1,46 @@
+{{- /*
+  baseof.html — the faithful 2002 SimGolf page shell. Every page (home, the
+  static sections, and the generated BBS) is rendered inside this skeleton so the
+  skin, navbar GIFs, and rollovers are identical to simgolf.ea.com. The original
+  pages shipped no DOCTYPE; we keep that quirk so the markup matches. Page-specific
+  body markup is supplied by the "main" block; by default it is the page .Content.
+*/ -}}
+		<html>
+{{ partial "sg-head.html" . }}
+
+		<body marginheight="2" topmargin="2" marginwidth="4" leftmargin="4" style="margin:2; padding:2" onload="main();">
+
+
+{{ partial "sg-toolbar.html" . }}
+
+		<table width="764" border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td width="163"><img src="/shared/images/spacer.gif" alt="" width="163" height="1"></td>
+			<td width="600"><img src="/shared/images/spacer.gif" alt="" width="600" height="1"></td>
+			<td width="1"><img src="/shared/images/spacer.gif" alt="" width="1" height="1"></td>
+		</tr>
+		<tr>
+			<td valign="top" rowspan="2">
+{{ partial "sg-navbar.html" . }}
+			</td>
+			<td valign="top" align="center">
+{{ partial "sg-banner.html" . }}
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="76"></td>
+		</tr>
+		<tr>
+			<td valign="top" align="left">
+
+{{ block "main" . }}{{ .Content }}{{ end }}
+
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="400"></td> <!-- Needed for Mac Netscape <=4.7 to align the content to the top. -->
+		</tr>
+		</table>
+
+{{ partial "sg-footer.html" . }}
+
+
+
+		</body>
+		</html>
