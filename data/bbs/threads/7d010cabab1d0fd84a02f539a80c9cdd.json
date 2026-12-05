@@ -7,9 +7,9 @@
   "post_count": 1,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 2,
+  "capture_count": 3,
   "first_capture": "20060516053341",
-  "last_capture": "20070228202005",
+  "last_capture": "20070708072238",
   "captures": [
     {
       "startRow": "1",
@@ -20,6 +20,11 @@
       "startRow": "1",
       "capture_timestamp": "20070228202005",
       "wayback_url": "https://web.archive.org/web/20070228202005id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=7d010cabab1d0fd84a02f539a80c9cdd&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070708072238",
+      "wayback_url": "https://web.archive.org/web/20070708072238id_/http://simgolf.ea.com/bbs/messages.php?threadID=7d010cabab1d0fd84a02f539a80c9cdd&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -32,10 +37,11 @@
       "body_html": "hey whats up?",
       "body_text": "hey whats up?",
       "first_seen_capture": "20060516053341",
-      "last_seen_capture": "20070228202005",
+      "last_seen_capture": "20070708072238",
       "seen_in_captures": [
         "20060516053341",
-        "20070228202005"
+        "20070228202005",
+        "20070708072238"
       ],
       "edited": false,
       "versions": [],

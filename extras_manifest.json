@@ -1,0 +1,1898 @@
+{
+  "site": "simgolf.ea.com",
+  "generator": "recover_extras.py",
+  "files": {
+    "bbs/profile/10022665.html": {
+      "local": "bbs/profile/10022665.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=10022665&threadID=d5957cd9054b0e4acf11c2909f42415c&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516060117id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=10022665&threadID=d5957cd9054b0e4acf11c2909f42415c&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516060117",
+      "bytes": 11350,
+      "sha256": "c79ea9781a28e0bcab8fdd4a5ad988b26119ee4c65087af663ffb53f310e3a0b",
+      "captures_available": 1
+    },
+    "bbs/profile/10025209.html": {
+      "local": "bbs/profile/10025209.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=10025209&threadID=d47ccfd53acae576d508bb3698b87219&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516060120id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=10025209&threadID=d47ccfd53acae576d508bb3698b87219&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516060120",
+      "bytes": 11365,
+      "sha256": "76e4fbebb35f0e510ce8aaf1d162bf43cdac41a22ee275cd8c07a8174aa8c8fe",
+      "captures_available": 2
+    },
+    "bbs/profile/10110945.html": {
+      "local": "bbs/profile/10110945.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10110945&threadID=ec864481956f2de6eed857ba6f75712c&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516053825id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10110945&threadID=ec864481956f2de6eed857ba6f75712c&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516053825",
+      "bytes": 11270,
+      "sha256": "badcd7de003f5a8cff5bca551508fc0a24968d183806091feea43ab0df3a2aa9",
+      "captures_available": 1
+    },
+    "bbs/profile/10117850.html": {
+      "local": "bbs/profile/10117850.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10117850&threadID=bd31ff39af4de4a6132775ca2f66e82d&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055213id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10117850&threadID=bd31ff39af4de4a6132775ca2f66e82d&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516055213",
+      "bytes": 11277,
+      "sha256": "8e0e8e23e82206498d526ff34eedad96a9dd3174b842b1ff8016ec8c7356f1be",
+      "captures_available": 2
+    },
+    "bbs/profile/10325397.html": {
+      "local": "bbs/profile/10325397.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10325397&threadID=fdbc4f1dd5b0cde7b2726cdd859eb004&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054301id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10325397&threadID=fdbc4f1dd5b0cde7b2726cdd859eb004&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054301",
+      "bytes": 11283,
+      "sha256": "826345bbb73b910be62afa6615cb9c5971d0d64ba2d8a8c351f4918de5f3ad1f",
+      "captures_available": 1
+    },
+    "bbs/profile/10327406.html": {
+      "local": "bbs/profile/10327406.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10327406&threadID=7da25585ebf1247fff84a133c2ff88ae&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516053922id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10327406&threadID=7da25585ebf1247fff84a133c2ff88ae&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516053922",
+      "bytes": 11259,
+      "sha256": "61d8db338e1ed4da04ff1603575524dcf79f0fd0991075a83f78927aa6f10beb",
+      "captures_available": 1
+    },
+    "bbs/profile/10363403.html": {
+      "local": "bbs/profile/10363403.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=10363403&threadID=f23662f89f64434d878c296edc1a8d47&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055605id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=10363403&threadID=f23662f89f64434d878c296edc1a8d47&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055605",
+      "bytes": 11334,
+      "sha256": "6e69119fbe33567303261fdea619a2902fe1f8e5610d84070a6f24aa5186c044",
+      "captures_available": 1
+    },
+    "bbs/profile/10467128.html": {
+      "local": "bbs/profile/10467128.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10467128&threadID=2e853673c08ed68abe2d0685982305b9&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054019id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10467128&threadID=2e853673c08ed68abe2d0685982305b9&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054019",
+      "bytes": 11252,
+      "sha256": "e453691543e948b7e206a3afa38129d9b8ed42524257ef145cf3c9b61e60ce1b",
+      "captures_available": 1
+    },
+    "bbs/profile/10470682.html": {
+      "local": "bbs/profile/10470682.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10470682&threadID=2e853673c08ed68abe2d0685982305b9&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054015id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10470682&threadID=2e853673c08ed68abe2d0685982305b9&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054015",
+      "bytes": 11250,
+      "sha256": "0c3f50d05a2c8a2de7daaf6e6e8de3ffda3540b3731d6c23e9fb629d0efed0fe",
+      "captures_available": 1
+    },
+    "bbs/profile/10494801.html": {
+      "local": "bbs/profile/10494801.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10494801&threadID=2b56916efa239366e0a468bc095202e1&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054232id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10494801&threadID=2b56916efa239366e0a468bc095202e1&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054232",
+      "bytes": 11309,
+      "sha256": "d0650cb045fe37c7b24507b9a655c0bf9256e0bd5239b674adbe942bb715e747",
+      "captures_available": 1
+    },
+    "bbs/profile/10592125.html": {
+      "local": "bbs/profile/10592125.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10592125&threadID=1cfa5fda833a21911288c680ac4d0270&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055004id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10592125&threadID=1cfa5fda833a21911288c680ac4d0270&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516055004",
+      "bytes": 11296,
+      "sha256": "c88c8045d4856a76c1a4bf572a9a8fbe45e8df15a946816afcfdc04a8dc6fc6a",
+      "captures_available": 1
+    },
+    "bbs/profile/10665885.html": {
+      "local": "bbs/profile/10665885.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10665885&threadID=7fd79650ea46784efda69697ebc850cf&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203736id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10665885&threadID=7fd79650ea46784efda69697ebc850cf&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203736",
+      "bytes": 11266,
+      "sha256": "b2731cb4dbc1b91143c0ae52bf3ffb84e22eb142a3a65557657f8f432d1d62d1",
+      "captures_available": 9
+    },
+    "bbs/profile/10716027.html": {
+      "local": "bbs/profile/10716027.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=10716027&threadID=05c61ed3232db92294c479884910ab9e&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055623id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=10716027&threadID=05c61ed3232db92294c479884910ab9e&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055623",
+      "bytes": 11295,
+      "sha256": "ccbad08ee455ab05c83d185b2daa6bb58f3f7a5b3cfdaf55c63ad4e87f12675b",
+      "captures_available": 1
+    },
+    "bbs/profile/10718853.html": {
+      "local": "bbs/profile/10718853.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com:80/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10718853&threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070319090931id_/http://simgolf.ea.com:80/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10718853&threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1",
+      "capture_timestamp": "20070319090931",
+      "bytes": 11346,
+      "sha256": "8e69b34aa16a62138ddda1dfa54c36d4e2a38de75914a63c68200f8394f270a9",
+      "captures_available": 2
+    },
+    "bbs/profile/10723809.html": {
+      "local": "bbs/profile/10723809.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10723809&threadID=ad85f5bacc4247c57444913aaad950e0&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203546id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10723809&threadID=ad85f5bacc4247c57444913aaad950e0&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203546",
+      "bytes": 11262,
+      "sha256": "ebe3cb8ee07c4a77bba6dc5ffa4ef0515fd4eb6b8e695919ebedb9d4fccac1dc",
+      "captures_available": 5
+    },
+    "bbs/profile/10761056.html": {
+      "local": "bbs/profile/10761056.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10761056&threadID=50549ee8a1f80af0e5ce80fafb981e18&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516053911id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10761056&threadID=50549ee8a1f80af0e5ce80fafb981e18&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516053911",
+      "bytes": 11251,
+      "sha256": "e46772eb509a963f1d3f1e1767421b99acc47d59a2a40eb140f1f96f7031ffb6",
+      "captures_available": 2
+    },
+    "bbs/profile/10788034.html": {
+      "local": "bbs/profile/10788034.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10788034&threadID=d6beb8659ba905c6137b8ebb2d933c6a&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054339id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10788034&threadID=d6beb8659ba905c6137b8ebb2d933c6a&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054339",
+      "bytes": 11308,
+      "sha256": "6d7df8217712c124dbe4012f9715f7c5b6725904839d476402c570fe69dc3801",
+      "captures_available": 1
+    },
+    "bbs/profile/10857684.html": {
+      "local": "bbs/profile/10857684.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10857684&threadID=3a1b8d311e96198889f76d2967c7d561&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054023id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10857684&threadID=3a1b8d311e96198889f76d2967c7d561&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054023",
+      "bytes": 11287,
+      "sha256": "9a7459f13e034aeebe70d0b7c64ba9da5935b42703e4ad8acbe9ee6201a9ef7b",
+      "captures_available": 1
+    },
+    "bbs/profile/10915300.html": {
+      "local": "bbs/profile/10915300.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10915300&threadID=cc261ec459cd6d5f24beefaf03c1c80c&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516053943id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10915300&threadID=cc261ec459cd6d5f24beefaf03c1c80c&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516053943",
+      "bytes": 11272,
+      "sha256": "313bda122ebcf7d40f84f01acd300bf12dbb8c7838a818ecfdae84aea6710dc0",
+      "captures_available": 2
+    },
+    "bbs/profile/10931232.html": {
+      "local": "bbs/profile/10931232.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=10931232&threadID=193643ffd4b2af03079d2439ff7bed6e&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516060147id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=10931232&threadID=193643ffd4b2af03079d2439ff7bed6e&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516060147",
+      "bytes": 11351,
+      "sha256": "eb68d97f065aeb050b9465fd2a2eabbb6f49469c6ac2146356948daae7c99146",
+      "captures_available": 1
+    },
+    "bbs/profile/10941076.html": {
+      "local": "bbs/profile/10941076.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com:80/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10941076&threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070319091055id_/http://simgolf.ea.com:80/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10941076&threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1",
+      "capture_timestamp": "20070319091055",
+      "bytes": 11287,
+      "sha256": "9236e2659839a18d3127af1833c00d632f8c1407e3aa6720d09c08b3f1836c29",
+      "captures_available": 2
+    },
+    "bbs/profile/10952544.html": {
+      "local": "bbs/profile/10952544.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com:80/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10952544&threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070319091104id_/http://simgolf.ea.com:80/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=10952544&threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1",
+      "capture_timestamp": "20070319091104",
+      "bytes": 11347,
+      "sha256": "ca99e5c42bab5341922db7fe62be633c1824366b82d0c63c2c8d6c29b69eb797",
+      "captures_available": 3
+    },
+    "bbs/profile/10968294.html": {
+      "local": "bbs/profile/10968294.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10968294&threadID=8ad85dfaf9a0ffa96ade92c5dc5979b3&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516053917id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=10968294&threadID=8ad85dfaf9a0ffa96ade92c5dc5979b3&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516053917",
+      "bytes": 11311,
+      "sha256": "6b5c83d40eaeb7f02f39ee1be5d54fe76e3474312d4ba31d62da31273bc98a12",
+      "captures_available": 1
+    },
+    "bbs/profile/11046210.html": {
+      "local": "bbs/profile/11046210.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11046210&threadID=6d1d5f35129b55210f3e474a79bddd84&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054031id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11046210&threadID=6d1d5f35129b55210f3e474a79bddd84&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054031",
+      "bytes": 11316,
+      "sha256": "9139b2beef0cdec7febc76125ed00f8306ac814155515dd7ada8fb41b7533ba4",
+      "captures_available": 1
+    },
+    "bbs/profile/11052199.html": {
+      "local": "bbs/profile/11052199.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11052199&threadID=158784a3155f14367d8de29006e899a0&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516053839id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11052199&threadID=158784a3155f14367d8de29006e899a0&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516053839",
+      "bytes": 11307,
+      "sha256": "4621a835a8a64d687efcb97a54c34314cd486ee83df176f6513e8503d9511522",
+      "captures_available": 1
+    },
+    "bbs/profile/11057325.html": {
+      "local": "bbs/profile/11057325.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11057325&threadID=fc4871e093f570e881655f84727d8fc6&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516053850id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11057325&threadID=fc4871e093f570e881655f84727d8fc6&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516053850",
+      "bytes": 11264,
+      "sha256": "fc6d5f01b691b5a1e46d2d3d851bdeca4939d570010af05aeeea4ea2c6a99d9d",
+      "captures_available": 1
+    },
+    "bbs/profile/11058332.html": {
+      "local": "bbs/profile/11058332.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11058332&threadID=610ab2b05cb5fcb199fc2856df12e14b&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054327id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11058332&threadID=610ab2b05cb5fcb199fc2856df12e14b&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054327",
+      "bytes": 11291,
+      "sha256": "daa90f58eba221c94de8d4cceb71aca34c1d3bdd0914757e0e249e2701fbae0d",
+      "captures_available": 1
+    },
+    "bbs/profile/11065022.html": {
+      "local": "bbs/profile/11065022.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11065022&threadID=158784a3155f14367d8de29006e899a0&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516053844id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11065022&threadID=158784a3155f14367d8de29006e899a0&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516053844",
+      "bytes": 11311,
+      "sha256": "81ce2b396c732aa41a0c025672a324943be7109030b12edb84b698b206faf7d5",
+      "captures_available": 1
+    },
+    "bbs/profile/11098424.html": {
+      "local": "bbs/profile/11098424.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=11098424&threadID=f23662f89f64434d878c296edc1a8d47&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055619id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=11098424&threadID=f23662f89f64434d878c296edc1a8d47&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055619",
+      "bytes": 11332,
+      "sha256": "f05e451b4619d0c2571b4e654f9051ef57fc270108c82aa9ae9659221c5a1fa4",
+      "captures_available": 3
+    },
+    "bbs/profile/11140615.html": {
+      "local": "bbs/profile/11140615.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11140615&threadID=c62405cacdaf5fa79bcda0e6d9388b54&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054643id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11140615&threadID=c62405cacdaf5fa79bcda0e6d9388b54&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516054643",
+      "bytes": 11368,
+      "sha256": "4575ad3a1e40042eb8ed1e0d6b741ccc7bda4795c3bebe368efef791995068ce",
+      "captures_available": 3
+    },
+    "bbs/profile/11154285.html": {
+      "local": "bbs/profile/11154285.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11154285&threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055113id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11154285&threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516055113",
+      "bytes": 11344,
+      "sha256": "e78643c65ec25d9bd206b2ce3293f455675f117a80bfa4f60c0055a455fccdc6",
+      "captures_available": 2
+    },
+    "bbs/profile/11187482.html": {
+      "local": "bbs/profile/11187482.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11187482&threadID=2fbf2a5cd1fa70e8fcc6fcd3820bd9a7&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055020id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11187482&threadID=2fbf2a5cd1fa70e8fcc6fcd3820bd9a7&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516055020",
+      "bytes": 11295,
+      "sha256": "5e77f900f029abb14abfa427d408f41485e6daefede9713f3178fe4ac3e9c3ff",
+      "captures_available": 1
+    },
+    "bbs/profile/11204447.html": {
+      "local": "bbs/profile/11204447.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11204447&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055135id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11204447&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516055135",
+      "bytes": 11363,
+      "sha256": "3349ad620c6da11fe46c4be0f742495a4ebcdf851cec666e4ffc653d92939523",
+      "captures_available": 2
+    },
+    "bbs/profile/11257284.html": {
+      "local": "bbs/profile/11257284.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11257284&threadID=2e3478b7a20f2f4ae5751e6a7b3cacf9&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054308id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11257284&threadID=2e3478b7a20f2f4ae5751e6a7b3cacf9&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054308",
+      "bytes": 11388,
+      "sha256": "3c7a90ceabba881884092452a71c3125b11d7cffd706ed94aa9d5d0464d928ce",
+      "captures_available": 1
+    },
+    "bbs/profile/11275973.html": {
+      "local": "bbs/profile/11275973.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=11275973&threadID=7ba5d0135cc0100636d08577bb44323b&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055456id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=11275973&threadID=7ba5d0135cc0100636d08577bb44323b&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055456",
+      "bytes": 11299,
+      "sha256": "fe6c3cd638a427a3410fcecbc741f06f364caa8f98f0e44c16b12c6a0414e958",
+      "captures_available": 1
+    },
+    "bbs/profile/11293572.html": {
+      "local": "bbs/profile/11293572.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=11293572&threadID=2941e2ac919a49f6e80234f3dacb8b53&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055558id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=11293572&threadID=2941e2ac919a49f6e80234f3dacb8b53&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055558",
+      "bytes": 11337,
+      "sha256": "ce811cc613c216942c275167a0ba76030b310af84db9342282ccee838ff8811a",
+      "captures_available": 1
+    },
+    "bbs/profile/11307362.html": {
+      "local": "bbs/profile/11307362.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11307362&threadID=ecd0f2630c54bb0d84e47ec5210a8eb9&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054350id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11307362&threadID=ecd0f2630c54bb0d84e47ec5210a8eb9&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054350",
+      "bytes": 11261,
+      "sha256": "d7832beb109367c08c4bfa1ef5be0888cddd6993d31f28b4c45f4141ba8e3fc7",
+      "captures_available": 1
+    },
+    "bbs/profile/11316098.html": {
+      "local": "bbs/profile/11316098.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11316098&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055125id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11316098&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516055125",
+      "bytes": 11358,
+      "sha256": "a2cd2227caacafadc5c918633253279f9c36c67884ce5e6bae9c4ccf4efcc5cb",
+      "captures_available": 1
+    },
+    "bbs/profile/11346729.html": {
+      "local": "bbs/profile/11346729.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11346729&threadID=18da095fd0f592f6517ae1a5ba2f5aec&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516053948id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11346729&threadID=18da095fd0f592f6517ae1a5ba2f5aec&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516053948",
+      "bytes": 11274,
+      "sha256": "125bd15cf47d9151c5e7bde1df361f85b48750fafea47eb1856a3564c48541c9",
+      "captures_available": 1
+    },
+    "bbs/profile/11386545.html": {
+      "local": "bbs/profile/11386545.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11386545&threadID=9f1ee2ce992871f0a2ce8a7157642951&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203743id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11386545&threadID=9f1ee2ce992871f0a2ce8a7157642951&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203743",
+      "bytes": 11339,
+      "sha256": "c5946b7dd692b25d7fb5e7c3705fdb668b36c5b799c4be6f591af6e7438ac938",
+      "captures_available": 2
+    },
+    "bbs/profile/11399989.html": {
+      "local": "bbs/profile/11399989.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11399989&threadID=516e1d08eb403e6bdd553371eb368958&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203532id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=11399989&threadID=516e1d08eb403e6bdd553371eb368958&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203532",
+      "bytes": 11285,
+      "sha256": "d0a9168e8433fd2c04ddce1dc319e6b7d94b231a51fcf97c67367b6a7174aed8",
+      "captures_available": 10
+    },
+    "bbs/profile/11407205.html": {
+      "local": "bbs/profile/11407205.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=11407205&threadID=2941e2ac919a49f6e80234f3dacb8b53&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055553id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=11407205&threadID=2941e2ac919a49f6e80234f3dacb8b53&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055553",
+      "bytes": 11341,
+      "sha256": "57ecde0cf00ce9890b4647671d26c9d1d8f8d96ce58a4729641def38502f98e6",
+      "captures_available": 1
+    },
+    "bbs/profile/11424887.html": {
+      "local": "bbs/profile/11424887.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11424887&threadID=227d9d0f1f6770fe4e0893bdc0a1f6c6&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054253id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11424887&threadID=227d9d0f1f6770fe4e0893bdc0a1f6c6&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054253",
+      "bytes": 11364,
+      "sha256": "364a47c992d1903184d649ec003c9b34e29b85c958fef6f4ce49534392b24182",
+      "captures_available": 1
+    },
+    "bbs/profile/11430578.html": {
+      "local": "bbs/profile/11430578.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11430578&threadID=2b56916efa239366e0a468bc095202e1&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054237id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=11430578&threadID=2b56916efa239366e0a468bc095202e1&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054237",
+      "bytes": 11308,
+      "sha256": "11e507a4e123e7cb137e430021dc42b4837107ebcb694118d4b18926022160d7",
+      "captures_available": 1
+    },
+    "bbs/profile/11434274.html": {
+      "local": "bbs/profile/11434274.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=11434274&threadID=7ba5d0135cc0100636d08577bb44323b&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055452id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=11434274&threadID=7ba5d0135cc0100636d08577bb44323b&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055452",
+      "bytes": 11303,
+      "sha256": "ad3239939d1cc9738d020ad9bb638173ed4855c08aada8c15d1fc64524f73e9e",
+      "captures_available": 1
+    },
+    "bbs/profile/167499.html": {
+      "local": "bbs/profile/167499.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=167499&threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055209id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=167499&threadID=1be623a43ff0645b9a8fc6290a03d4c5&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516055209",
+      "bytes": 11278,
+      "sha256": "39b857ac234df9a53232f8825888424ae0a146201fd2906162c2b253368e4ebe",
+      "captures_available": 1
+    },
+    "bbs/profile/1715268.html": {
+      "local": "bbs/profile/1715268.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=1715268&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054427id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=1715268&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054427",
+      "bytes": 11377,
+      "sha256": "ee168a5fa35962007f14e14cbcbeca8d9bc0dca130ee22c83b572c8e96d23255",
+      "captures_available": 1
+    },
+    "bbs/profile/1815240.html": {
+      "local": "bbs/profile/1815240.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=1815240&threadID=2fbf2a5cd1fa70e8fcc6fcd3820bd9a7&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055028id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=1815240&threadID=2fbf2a5cd1fa70e8fcc6fcd3820bd9a7&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516055028",
+      "bytes": 11299,
+      "sha256": "08e8313da2de51f17fbdffdaceab21dae09c908112510d1e76baff8430520ef3",
+      "captures_available": 1
+    },
+    "bbs/profile/1993049.html": {
+      "local": "bbs/profile/1993049.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=1993049&threadID=a024be1f61e1603158a302d7be707cf3&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203629id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=1993049&threadID=a024be1f61e1603158a302d7be707cf3&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203629",
+      "bytes": 11299,
+      "sha256": "ab40d96e3bf8d33ef5e99789a6b19ba04c218080f7f6a2464e797fb8b84d3853",
+      "captures_available": 7
+    },
+    "bbs/profile/236534.html": {
+      "local": "bbs/profile/236534.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=236534&threadID=5d30678207f9bf0fd29bdd26b9591037&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054509id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=236534&threadID=5d30678207f9bf0fd29bdd26b9591037&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054509",
+      "bytes": 11336,
+      "sha256": "44e8258c6624583b173eae6a0e9df62534e1345efba2fe3a9b8ee3643e17dd0c",
+      "captures_available": 1
+    },
+    "bbs/profile/2658073.html": {
+      "local": "bbs/profile/2658073.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=2658073&threadID=9737c28c37d5b140280debfa13a525e9&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054454id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=2658073&threadID=9737c28c37d5b140280debfa13a525e9&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054454",
+      "bytes": 11410,
+      "sha256": "448db0a03b3de1785c1dbd141547b1c6516fefbd4bae08a6a92ec0d2324e6b7a",
+      "captures_available": 1
+    },
+    "bbs/profile/4038262.html": {
+      "local": "bbs/profile/4038262.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=4038262&threadID=b7b05d12505e372271b673a59ecd62a1&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054654id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=4038262&threadID=b7b05d12505e372271b673a59ecd62a1&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516054654",
+      "bytes": 11327,
+      "sha256": "a959295583c614441f8762d72f70fe64d49816209769db317719a376ba4795a5",
+      "captures_available": 1
+    },
+    "bbs/profile/416115.html": {
+      "local": "bbs/profile/416115.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=416115&threadID=f23662f89f64434d878c296edc1a8d47&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055614id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=416115&threadID=f23662f89f64434d878c296edc1a8d47&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055614",
+      "bytes": 11336,
+      "sha256": "c71d001a1571b8b3c97b61504c7f6c7935cbceb1fef255b17f3ab47abc61a65b",
+      "captures_available": 1
+    },
+    "bbs/profile/4479753.html": {
+      "local": "bbs/profile/4479753.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=4479753&threadID=9b71cc59bed5afcd78da0b4ba22fd3c7&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054551id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=4479753&threadID=9b71cc59bed5afcd78da0b4ba22fd3c7&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054551",
+      "bytes": 11311,
+      "sha256": "29008fb1185b92a7e0bb9ec1360442073283087cf56317011a00748e9690b0b8",
+      "captures_available": 2
+    },
+    "bbs/profile/4501224.html": {
+      "local": "bbs/profile/4501224.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=4501224&threadID=85c815870b4234539c95a82a634dd501&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054536id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=4501224&threadID=85c815870b4234539c95a82a634dd501&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054536",
+      "bytes": 11327,
+      "sha256": "0809368aa178c7cdd06b1474b65af1e0df6ee3f826b3a6b00b5162e6cbf617a4",
+      "captures_available": 1
+    },
+    "bbs/profile/4791807.html": {
+      "local": "bbs/profile/4791807.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=4791807&threadID=36ab8a1596ec8cfc897dbedb6e3e6686&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055530id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=4791807&threadID=36ab8a1596ec8cfc897dbedb6e3e6686&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055530",
+      "bytes": 11347,
+      "sha256": "38924f29c38af1d3de70d22cd203136f533a734afc9938b7d44f29abaa502394",
+      "captures_available": 1
+    },
+    "bbs/profile/5628261.html": {
+      "local": "bbs/profile/5628261.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=5628261&threadID=537f28fcc3bbd994e13ff3152b3ec7c7&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054631id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=5628261&threadID=537f28fcc3bbd994e13ff3152b3ec7c7&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516054631",
+      "bytes": 11275,
+      "sha256": "f6d6450d67b221a1cce040a65bb52398f71b67d366da625cd2c5a27766738363",
+      "captures_available": 1
+    },
+    "bbs/profile/576271.html": {
+      "local": "bbs/profile/576271.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=576271&threadID=5d30678207f9bf0fd29bdd26b9591037&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054512id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=576271&threadID=5d30678207f9bf0fd29bdd26b9591037&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054512",
+      "bytes": 11339,
+      "sha256": "4b74c3fb9f22553d0a2c1d7cc39e7a5d7481c7dbade181f8e53577642966022a",
+      "captures_available": 1
+    },
+    "bbs/profile/58339.html": {
+      "local": "bbs/profile/58339.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=58339&threadID=50549ee8a1f80af0e5ce80fafb981e18&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516053907id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=58339&threadID=50549ee8a1f80af0e5ce80fafb981e18&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516053907",
+      "bytes": 11258,
+      "sha256": "3727db818184e58290d9ed40e9bd461a4e3493881004168f25db046cc96da740",
+      "captures_available": 1
+    },
+    "bbs/profile/5841221.html": {
+      "local": "bbs/profile/5841221.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=5841221&threadID=5bb589cfef0c16851bec2a67462b18fd&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054442id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=5841221&threadID=5bb589cfef0c16851bec2a67462b18fd&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054442",
+      "bytes": 11314,
+      "sha256": "002142a16a27994653901fcb2b9395b252de6569f3092fb7070d6a483401f104",
+      "captures_available": 1
+    },
+    "bbs/profile/5951959.html": {
+      "local": "bbs/profile/5951959.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=5951959&threadID=a024be1f61e1603158a302d7be707cf3&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203644id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=5951959&threadID=a024be1f61e1603158a302d7be707cf3&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203644",
+      "bytes": 11297,
+      "sha256": "b942346cbb937cf35aa26180b019aa4060c6d90bf1f1f387ede3259b6e3c8b77",
+      "captures_available": 12
+    },
+    "bbs/profile/5957878.html": {
+      "local": "bbs/profile/5957878.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=5957878&threadID=01d1050a7fc25a4600a907969f9b25e3&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054402id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=5957878&threadID=01d1050a7fc25a4600a907969f9b25e3&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054402",
+      "bytes": 11278,
+      "sha256": "834eb8838e8e40927ecb30024f803eea2e8097dbd5d4d5dbf0c73b3d4947d5c8",
+      "captures_available": 1
+    },
+    "bbs/profile/5986940.html": {
+      "local": "bbs/profile/5986940.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com:80/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=5986940&threadID=537f28fcc3bbd994e13ff3152b3ec7c7&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070319091003id_/http://simgolf.ea.com:80/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=5986940&threadID=537f28fcc3bbd994e13ff3152b3ec7c7&directoryID=63&startRow=1",
+      "capture_timestamp": "20070319091003",
+      "bytes": 11272,
+      "sha256": "5983de994fbecb2cedf12aaa4ec4e961895b6517b527216dee8a1b22c1b66ac8",
+      "captures_available": 3
+    },
+    "bbs/profile/6050733.html": {
+      "local": "bbs/profile/6050733.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=6050733&threadID=faaba2b6e76fede47cf4561204a89a21&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054521id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=6050733&threadID=faaba2b6e76fede47cf4561204a89a21&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054521",
+      "bytes": 11303,
+      "sha256": "6a2d2aae6d234230b02890fee7c0b018b8a1d47633b91d5b9c1b1822ea913ad5",
+      "captures_available": 1
+    },
+    "bbs/profile/6057278.html": {
+      "local": "bbs/profile/6057278.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=6057278&threadID=c8f195890b7868a5d9d8e706eff20716&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203518id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=6057278&threadID=c8f195890b7868a5d9d8e706eff20716&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203518",
+      "bytes": 11310,
+      "sha256": "af035e73e7e8105245e5a8ffb3e7f6b6f29abe555ef74c21959d2b5050463b6e",
+      "captures_available": 2
+    },
+    "bbs/profile/6285227.html": {
+      "local": "bbs/profile/6285227.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=6285227&threadID=b931acd49f875f02cd7d81160989e7ab&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054719id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=6285227&threadID=b931acd49f875f02cd7d81160989e7ab&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516054719",
+      "bytes": 11317,
+      "sha256": "96c70e4e57e47c0479f711b79ecb4ac9ee9eed399a4ac27df4e1940014fc7295",
+      "captures_available": 1
+    },
+    "bbs/profile/6330916.html": {
+      "local": "bbs/profile/6330916.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=6330916&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054423id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=6330916&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054423",
+      "bytes": 11377,
+      "sha256": "048cfc511333688ca6c48bc02f2590c1900a6f49d159b17f1c8ff80ea3bb36d8",
+      "captures_available": 1
+    },
+    "bbs/profile/6406354.html": {
+      "local": "bbs/profile/6406354.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=6406354&threadID=faaba2b6e76fede47cf4561204a89a21&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054532id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=6406354&threadID=faaba2b6e76fede47cf4561204a89a21&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054532",
+      "bytes": 11311,
+      "sha256": "f0c2f5a64705704bd48545c76690b920f0c0dabf9997516c0c0a49dff90f7213",
+      "captures_available": 2
+    },
+    "bbs/profile/6467997.html": {
+      "local": "bbs/profile/6467997.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=6467997&threadID=a024be1f61e1603158a302d7be707cf3&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203636id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=6467997&threadID=a024be1f61e1603158a302d7be707cf3&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203636",
+      "bytes": 11299,
+      "sha256": "67cfdd4015df53f1a4ea98ac0ddb11564127daceae2ac3fd4abdb4640cc38a96",
+      "captures_available": 16
+    },
+    "bbs/profile/6531850.html": {
+      "local": "bbs/profile/6531850.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=6531850&threadID=d8bfc99f5f7cf1c10996e3ee5368f6ea&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516060206id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=6531850&threadID=d8bfc99f5f7cf1c10996e3ee5368f6ea&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516060206",
+      "bytes": 11353,
+      "sha256": "7ee743f2cc61a3cf79bd5053f5cf5cc961ba8cfa45f4c9ecf7af2c8388022843",
+      "captures_available": 6
+    },
+    "bbs/profile/6604727.html": {
+      "local": "bbs/profile/6604727.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=6604727&threadID=85c815870b4234539c95a82a634dd501&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054540id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=6604727&threadID=85c815870b4234539c95a82a634dd501&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054540",
+      "bytes": 11329,
+      "sha256": "81ce4b53dcd4c458708e295032fd1eafb6a3a796091847a0e281289278796086",
+      "captures_available": 1
+    },
+    "bbs/profile/6685688.html": {
+      "local": "bbs/profile/6685688.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=6685688&threadID=85c815870b4234539c95a82a634dd501&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054548id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=6685688&threadID=85c815870b4234539c95a82a634dd501&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054548",
+      "bytes": 11322,
+      "sha256": "6bbc855b78885417bd96e1ddcb85f2d63f3e1f8199c5a98f7c70a5a4808c9e6d",
+      "captures_available": 1
+    },
+    "bbs/profile/7101628.html": {
+      "local": "bbs/profile/7101628.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=7101628&threadID=516760783eb7e4d43049b21e6bf1e72d&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516060140id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=7101628&threadID=516760783eb7e4d43049b21e6bf1e72d&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516060140",
+      "bytes": 11330,
+      "sha256": "086524a6c8b88fc597c78b331df0566f08dc89a357beb0ffe171db4a86bfa2c8",
+      "captures_available": 2
+    },
+    "bbs/profile/7139397.html": {
+      "local": "bbs/profile/7139397.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=7139397&threadID=faaba2b6e76fede47cf4561204a89a21&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054526id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=7139397&threadID=faaba2b6e76fede47cf4561204a89a21&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054526",
+      "bytes": 11302,
+      "sha256": "0838e1a5490a207dd0ef3d44ce2002f83757ad58db17a04aada3a02ed6d15ffd",
+      "captures_available": 2
+    },
+    "bbs/profile/7194564.html": {
+      "local": "bbs/profile/7194564.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=7194564&threadID=9b71cc59bed5afcd78da0b4ba22fd3c7&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054555id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=7194564&threadID=9b71cc59bed5afcd78da0b4ba22fd3c7&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054555",
+      "bytes": 11313,
+      "sha256": "369a4bc50eaa4b1832f0a139ab2694416f3db60de6ec2dc0229bee4b881a0522",
+      "captures_available": 3
+    },
+    "bbs/profile/7253535.html": {
+      "local": "bbs/profile/7253535.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=7253535&threadID=bf08fb4e5da9bb3150b8494a427cbd76&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054409id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=7253535&threadID=bf08fb4e5da9bb3150b8494a427cbd76&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054409",
+      "bytes": 11288,
+      "sha256": "edc2230f4efe13ca63e29af4da65a3b962ee60ae1d8d6d8649340488de3f9c7f",
+      "captures_available": 1
+    },
+    "bbs/profile/7279806.html": {
+      "local": "bbs/profile/7279806.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=7279806&threadID=5bb589cfef0c16851bec2a67462b18fd&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054446id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=7279806&threadID=5bb589cfef0c16851bec2a67462b18fd&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054446",
+      "bytes": 11313,
+      "sha256": "ef9e56dc1f89eec943864d6441e14bea83b5018c799618eb94bfe59b85a249eb",
+      "captures_available": 1
+    },
+    "bbs/profile/7285979.html": {
+      "local": "bbs/profile/7285979.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=7285979&threadID=8ee80edbabaf67f7e01d966171d2fc2f&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054703id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=7285979&threadID=8ee80edbabaf67f7e01d966171d2fc2f&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516054703",
+      "bytes": 11335,
+      "sha256": "cfe36019dd760bdfb26a8293f02024ff466e6eeeacf98038ee02d24e1b48a3fc",
+      "captures_available": 1
+    },
+    "bbs/profile/7450413.html": {
+      "local": "bbs/profile/7450413.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=7450413&threadID=9737c28c37d5b140280debfa13a525e9&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054458id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=7450413&threadID=9737c28c37d5b140280debfa13a525e9&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054458",
+      "bytes": 11414,
+      "sha256": "6fdb9ffb9476ebf62ca8ac34b7ef7d3d2e9ffa5eead7bf6aab9928715801323c",
+      "captures_available": 1
+    },
+    "bbs/profile/7532565.html": {
+      "local": "bbs/profile/7532565.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=7532565&threadID=c62405cacdaf5fa79bcda0e6d9388b54&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054639id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=7532565&threadID=c62405cacdaf5fa79bcda0e6d9388b54&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516054639",
+      "bytes": 11370,
+      "sha256": "67af47b66432fc974ca27d6d5da9804dcee06fdb981b0bbe2e5aa0c52ad24f0f",
+      "captures_available": 1
+    },
+    "bbs/profile/7622641.html": {
+      "local": "bbs/profile/7622641.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=7622641&threadID=b7851b35dd44e4489e361e482fe6e418&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055443id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=7622641&threadID=b7851b35dd44e4489e361e482fe6e418&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055443",
+      "bytes": 11293,
+      "sha256": "3f0aabc577bb0f15b29ac1ef011be438d530de17e6a2f4c0ed2c56316a4502e1",
+      "captures_available": 1
+    },
+    "bbs/profile/7635606.html": {
+      "local": "bbs/profile/7635606.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=7635606&threadID=516760783eb7e4d43049b21e6bf1e72d&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516060143id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=7635606&threadID=516760783eb7e4d43049b21e6bf1e72d&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516060143",
+      "bytes": 11323,
+      "sha256": "708a8eb0d8558e560ec22366162d264c4455aebab57c47ed32ca57a012873238",
+      "captures_available": 2
+    },
+    "bbs/profile/8058932.html": {
+      "local": "bbs/profile/8058932.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=8058932&threadID=a783e18e863d81f5a091bd11baf9fdc4&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203503id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=8058932&threadID=a783e18e863d81f5a091bd11baf9fdc4&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203503",
+      "bytes": 11269,
+      "sha256": "fee2ef78a13fde1095f5d34b9d5025742a98b0b1609322d279f76478caf4a5b5",
+      "captures_available": 3
+    },
+    "bbs/profile/8127876.html": {
+      "local": "bbs/profile/8127876.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=8127876&threadID=cd092959f8e4445a61fded91ee60e3b7&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203755id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=8127876&threadID=cd092959f8e4445a61fded91ee60e3b7&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203755",
+      "bytes": 11306,
+      "sha256": "a733149cd5b74b518c89c39436180db4d05a206c9139232b94ae87298f43f233",
+      "captures_available": 3
+    },
+    "bbs/profile/8245280.html": {
+      "local": "bbs/profile/8245280.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=8245280&threadID=5cc6c9528b3fa9d64a48697d14e212e3&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516060128id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=8245280&threadID=5cc6c9528b3fa9d64a48697d14e212e3&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516060128",
+      "bytes": 11341,
+      "sha256": "a04fda1aa3933bc90ec091cd125e440e523b620c6fd0a139834883e7841c6f5c",
+      "captures_available": 1
+    },
+    "bbs/profile/8331818.html": {
+      "local": "bbs/profile/8331818.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=8331818&threadID=610ab2b05cb5fcb199fc2856df12e14b&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054320id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=8331818&threadID=610ab2b05cb5fcb199fc2856df12e14b&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054320",
+      "bytes": 11299,
+      "sha256": "ee4693e45d6978d5149648137e1462e85153b7d4c34517b6ba7285a57c20f0b6",
+      "captures_available": 2
+    },
+    "bbs/profile/8391143.html": {
+      "local": "bbs/profile/8391143.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=8391143&threadID=7fd79650ea46784efda69697ebc850cf&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203718id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=8391143&threadID=7fd79650ea46784efda69697ebc850cf&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203718",
+      "bytes": 11270,
+      "sha256": "47fbbec86a302557be49456b6311c85349e292125c6f6a8eb25ba2b4a8e325ce",
+      "captures_available": 2
+    },
+    "bbs/profile/8483258.html": {
+      "local": "bbs/profile/8483258.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=8483258&threadID=faaba2b6e76fede47cf4561204a89a21&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054529id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=8483258&threadID=faaba2b6e76fede47cf4561204a89a21&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054529",
+      "bytes": 11299,
+      "sha256": "cd78e1d2f6e1b1fd75f96f60e1d79c2fd5b5f8881007565e82a7868c3f5ebf51",
+      "captures_available": 1
+    },
+    "bbs/profile/8562499.html": {
+      "local": "bbs/profile/8562499.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=8562499&threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055055id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=8562499&threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516055055",
+      "bytes": 11347,
+      "sha256": "bfd819bd7c1011ab931df13873d0b8aa39bb34da7483229569ce857ac5be3c12",
+      "captures_available": 1
+    },
+    "bbs/profile/8801716.html": {
+      "local": "bbs/profile/8801716.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=8801716&threadID=a996ff7657b44633afb6b75455452145&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516060154id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=8801716&threadID=a996ff7657b44633afb6b75455452145&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516060154",
+      "bytes": 11312,
+      "sha256": "d65dc6a04b7721540ad12841e8ad4f6fe4db2ac3e041aac220d4281cf1c0a17d",
+      "captures_available": 4
+    },
+    "bbs/profile/9005478.html": {
+      "local": "bbs/profile/9005478.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9005478&threadID=e14ec7461dbff09ed8446fb8cc3e719d&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055648id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9005478&threadID=e14ec7461dbff09ed8446fb8cc3e719d&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055648",
+      "bytes": 11302,
+      "sha256": "950e51d8e31fc195c4974bc3c45655aa00e8eea184f8a8096378f64d029679d8",
+      "captures_available": 1
+    },
+    "bbs/profile/9075003.html": {
+      "local": "bbs/profile/9075003.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9075003&threadID=a024be1f61e1603158a302d7be707cf3&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203705id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9075003&threadID=a024be1f61e1603158a302d7be707cf3&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203705",
+      "bytes": 11296,
+      "sha256": "0f718589294b700eda428f3b545006b1fff5936b1171c91fc68d929f2eea4201",
+      "captures_available": 2
+    },
+    "bbs/profile/9155031.html": {
+      "local": "bbs/profile/9155031.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9155031&threadID=c7cd36f5d8dfcf3a3c997d56bc919378&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055510id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9155031&threadID=c7cd36f5d8dfcf3a3c997d56bc919378&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055510",
+      "bytes": 11312,
+      "sha256": "cd1868047c8c7aea13b1e401642ae3d8765371fa1694e7a37967d81b87b06587",
+      "captures_available": 1
+    },
+    "bbs/profile/9161164.html": {
+      "local": "bbs/profile/9161164.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9161164&threadID=fd462546e3cfeb88d5d7889a0573276e&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055704id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9161164&threadID=fd462546e3cfeb88d5d7889a0573276e&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055704",
+      "bytes": 11303,
+      "sha256": "89f09280d98125cac09223613f651203ad770030d8acadbd58432acfeb2161f1",
+      "captures_available": 4
+    },
+    "bbs/profile/9183091.html": {
+      "local": "bbs/profile/9183091.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9183091&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055143id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9183091&threadID=17033701d92825239a4ac164c8a0b54f&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516055143",
+      "bytes": 11361,
+      "sha256": "4f066ef1b6271fe8ed30e96ab36ca15a49447024746de63e5b4e38fcb01caaa8",
+      "captures_available": 1
+    },
+    "bbs/profile/9219658.html": {
+      "local": "bbs/profile/9219658.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=9219658&threadID=ec864481956f2de6eed857ba6f75712c&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516053821id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=9219658&threadID=ec864481956f2de6eed857ba6f75712c&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516053821",
+      "bytes": 11263,
+      "sha256": "0d0c03361458f638538cbb3c218ae8987563b46d14d4f3a870d70c79dfe63c29",
+      "captures_available": 1
+    },
+    "bbs/profile/9233887.html": {
+      "local": "bbs/profile/9233887.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=9233887&threadID=fdbc4f1dd5b0cde7b2726cdd859eb004&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054304id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=9233887&threadID=fdbc4f1dd5b0cde7b2726cdd859eb004&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054304",
+      "bytes": 11283,
+      "sha256": "3c22cb85c01f4b6d9d992c68018cc183593bdb2baff954dabc1e390b3d75daa6",
+      "captures_available": 2
+    },
+    "bbs/profile/9298025.html": {
+      "local": "bbs/profile/9298025.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=9298025&threadID=f1a108e82f04a82455da8abc4ea46e34&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054008id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=9298025&threadID=f1a108e82f04a82455da8abc4ea46e34&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054008",
+      "bytes": 11272,
+      "sha256": "9617f875260eb59590e037ac2b848dcbdd23acad2841626b22ba7a32e1719d22",
+      "captures_available": 1
+    },
+    "bbs/profile/9315573.html": {
+      "local": "bbs/profile/9315573.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9315573&threadID=516760783eb7e4d43049b21e6bf1e72d&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516060132id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9315573&threadID=516760783eb7e4d43049b21e6bf1e72d&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516060132",
+      "bytes": 11331,
+      "sha256": "2d8b07227af4d050bf98c846d22dcb9646746626735f28fb28e086cce3cf389f",
+      "captures_available": 1
+    },
+    "bbs/profile/9400646.html": {
+      "local": "bbs/profile/9400646.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=9400646&threadID=b7c0de5ba86d59fb53db90ad1b358423&directoryID=65&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054501id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.65&mode=view&bbs_user_id_profile=9400646&threadID=b7c0de5ba86d59fb53db90ad1b358423&directoryID=65&startRow=1",
+      "capture_timestamp": "20060516054501",
+      "bytes": 11270,
+      "sha256": "1db0a974e93c89dc0533992d6adbefc3391b6897e822622edf42618b8123e57a",
+      "captures_available": 1
+    },
+    "bbs/profile/9455512.html": {
+      "local": "bbs/profile/9455512.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9455512&threadID=a996ff7657b44633afb6b75455452145&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516060151id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9455512&threadID=a996ff7657b44633afb6b75455452145&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516060151",
+      "bytes": 11312,
+      "sha256": "cc2f3f63d4f91f255fca9adac65a28c67f1def0e6269c7f0520f9dbc442dbc17",
+      "captures_available": 6
+    },
+    "bbs/profile/9525352.html": {
+      "local": "bbs/profile/9525352.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9525352&threadID=36ab8a1596ec8cfc897dbedb6e3e6686&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055526id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9525352&threadID=36ab8a1596ec8cfc897dbedb6e3e6686&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055526",
+      "bytes": 11345,
+      "sha256": "4ae57f2fd26723c3876a83a2175725ed2b85258d212785bc474a8493d8f8f6e3",
+      "captures_available": 1
+    },
+    "bbs/profile/9597055.html": {
+      "local": "bbs/profile/9597055.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9597055&threadID=99426aa386c397ee2600afa463a667e3&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055656id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9597055&threadID=99426aa386c397ee2600afa463a667e3&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055656",
+      "bytes": 11298,
+      "sha256": "a5e0d0105f7c4797dd6bc6d8ef8b7872b7dea73b052703577df4c5159ea36009",
+      "captures_available": 1
+    },
+    "bbs/profile/9751104.html": {
+      "local": "bbs/profile/9751104.html",
+      "kind": "bbs-profile",
+      "original_url": "http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9751104&threadID=7d010cabab1d0fd84a02f539a80c9cdd&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20070817203610id_/http://simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9751104&threadID=7d010cabab1d0fd84a02f539a80c9cdd&directoryID=63&startRow=1",
+      "capture_timestamp": "20070817203610",
+      "bytes": 11285,
+      "sha256": "42e4d50922923191afbcd764a9c8661303fb92f0b9fa91e74f622ce2b9966a80",
+      "captures_available": 8
+    },
+    "bbs/profile/9763068.html": {
+      "local": "bbs/profile/9763068.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9763068&threadID=d8bfc99f5f7cf1c10996e3ee5368f6ea&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516060209id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9763068&threadID=d8bfc99f5f7cf1c10996e3ee5368f6ea&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516060209",
+      "bytes": 11355,
+      "sha256": "6e19fdcc512932ae78fa98160c79f80c1d2ae984183d2d44c2c6fad0d779d859",
+      "captures_available": 2
+    },
+    "bbs/profile/9868229.html": {
+      "local": "bbs/profile/9868229.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9868229&threadID=ee4ce2e28421a841422614990803943d&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055542id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9868229&threadID=ee4ce2e28421a841422614990803943d&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055542",
+      "bytes": 11308,
+      "sha256": "16963a7e2d36e5911082e80884de37875c7d855a4b9c2b22f98d933b922d6f5d",
+      "captures_available": 1
+    },
+    "bbs/profile/9902190.html": {
+      "local": "bbs/profile/9902190.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9902190&threadID=c7cd36f5d8dfcf3a3c997d56bc919378&directoryID=64&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055515id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=9902190&threadID=c7cd36f5d8dfcf3a3c997d56bc919378&directoryID=64&startRow=1",
+      "capture_timestamp": "20060516055515",
+      "bytes": 11316,
+      "sha256": "b05e1938be72aacaeab4e1e3a5dca1322c143247badbde96c2a0f30ae562f141",
+      "captures_available": 1
+    },
+    "bbs/profile/9936231.html": {
+      "local": "bbs/profile/9936231.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9936231&threadID=2fbf2a5cd1fa70e8fcc6fcd3820bd9a7&directoryID=63&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516055017id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.63&mode=view&bbs_user_id_profile=9936231&threadID=2fbf2a5cd1fa70e8fcc6fcd3820bd9a7&directoryID=63&startRow=1",
+      "capture_timestamp": "20060516055017",
+      "bytes": 11294,
+      "sha256": "02a1bb4c095725bd4f40285968534ca164ec8366d826d44af96f775935d68b86",
+      "captures_available": 4
+    },
+    "bbs/profile/9968081.html": {
+      "local": "bbs/profile/9968081.html",
+      "kind": "bbs-profile",
+      "original_url": "http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=9968081&threadID=01d1050a7fc25a4600a907969f9b25e3&directoryID=66&startRow=1",
+      "wayback_url": "https://web.archive.org/web/20060516054406id_/http://www.simgolf.ea.com/bbs/profile.php?&openItemID=item.66&mode=view&bbs_user_id_profile=9968081&threadID=01d1050a7fc25a4600a907969f9b25e3&directoryID=66&startRow=1",
+      "capture_timestamp": "20060516054406",
+      "bytes": 11276,
+      "sha256": "251b84a50c91d515ed87189c57db231124e62177edcbf9e465f6dbd01851a8a8",
+      "captures_available": 2
+    },
+    "bbs/search.php": {
+      "local": "bbs/search.php",
+      "kind": "bbs-search-form",
+      "original_url": "http://www.simgolf.ea.com:80/bbs/search.php?&bbsID=21&openItemID=",
+      "wayback_url": "https://web.archive.org/web/20040629115355id_/http://www.simgolf.ea.com:80/bbs/search.php?&bbsID=21&openItemID=",
+      "capture_timestamp": "20040629115355",
+      "bytes": 11567,
+      "sha256": "72046edd2a348f8ecfb24f9393b7db383868f03c772ff7a023deb79c4702d8d0",
+      "note": "representative: 42 captured query variants of the same search form"
+    },
+    "chatlogs/index.html": {
+      "local": "chatlogs/index.html",
+      "kind": "prelaunch-2001",
+      "original_url": "http://simgolf.ea.com:80/chatlogs/",
+      "wayback_url": "https://web.archive.org/web/20011024181737id_/http://simgolf.ea.com:80/chatlogs/",
+      "capture_timestamp": "20011024181737",
+      "bytes": 20008,
+      "sha256": "5515652a9373ccb6d6cc289cdb350023f57bce758b1ab5c0fd5279596317a85b"
+    },
+    "demo.html": {
+      "local": "demo.html",
+      "kind": "prelaunch-2001",
+      "original_url": "http://simgolf.ea.com:80/demo.html",
+      "wayback_url": "https://web.archive.org/web/20011130142229id_/http://simgolf.ea.com:80/demo.html",
+      "capture_timestamp": "20011130142229",
+      "bytes": 15429,
+      "sha256": "4b518d929967f8fadd251e0b775819ea7a4c883f241a3b14ba5a615b2c84490b"
+    },
+    "features.html": {
+      "local": "features.html",
+      "kind": "prelaunch-2001",
+      "original_url": "http://simgolf.ea.com:80/features.html",
+      "wayback_url": "https://web.archive.org/web/20011219033026id_/http://simgolf.ea.com:80/features.html",
+      "capture_timestamp": "20011219033026",
+      "bytes": 16328,
+      "sha256": "84136395f50ea14b3cf3538949197e4ff954c5523b982ef18ee04ec87d1697ca"
+    },
+    "history/about-press/20020407170644.html": {
+      "local": "history/about-press/20020407170644.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/about/press/",
+      "wayback_url": "https://web.archive.org/web/20020407170644id_/http://simgolf.ea.com:80/about/press/",
+      "capture_timestamp": "20020407170644",
+      "bytes": 14867,
+      "sha256": "aa702dbcc8136a1a7aee00cbd8b4bc7faa536cd3e68a2e25cad94f4b30f34edf",
+      "page": "/about/press/"
+    },
+    "history/about-press/20020608023911.html": {
+      "local": "history/about-press/20020608023911.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/about/press/",
+      "wayback_url": "https://web.archive.org/web/20020608023911id_/http://simgolf.ea.com:80/about/press/",
+      "capture_timestamp": "20020608023911",
+      "bytes": 15112,
+      "sha256": "7ff23786e416c43d5990bc27c3c36c54dc5370524817155c0ae33e70b0a69b89",
+      "page": "/about/press/"
+    },
+    "history/about-press/20040416212638.html": {
+      "local": "history/about-press/20040416212638.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/about/press/",
+      "wayback_url": "https://web.archive.org/web/20040416212638id_/http://simgolf.ea.com:80/about/press/",
+      "capture_timestamp": "20040416212638",
+      "bytes": 14074,
+      "sha256": "504c0a59cdb6c0b68d77e478d8326e76929dc12e43880a187f49868d750f7038",
+      "page": "/about/press/"
+    },
+    "history/about-whatsin/20020202030539.html": {
+      "local": "history/about-whatsin/20020202030539.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/about/whatsin/",
+      "wayback_url": "https://web.archive.org/web/20020202030539id_/http://simgolf.ea.com:80/about/whatsin/",
+      "capture_timestamp": "20020202030539",
+      "bytes": 11871,
+      "sha256": "4c9fe80e4c3f2d956f7e93952ec38868023b0e71fdc24640e6c594e840566a36",
+      "page": "/about/whatsin/"
+    },
+    "history/about-whatsin/20040416215131.html": {
+      "local": "history/about-whatsin/20040416215131.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/about/whatsin/",
+      "wayback_url": "https://web.archive.org/web/20040416215131id_/http://simgolf.ea.com:80/about/whatsin/",
+      "capture_timestamp": "20040416215131",
+      "bytes": 11232,
+      "sha256": "b082ba01d247fe4f5e4ab2e1690f1948edef4806d96e2155a7bee1bc9e01b98e",
+      "page": "/about/whatsin/"
+    },
+    "history/about/20020220110018.html": {
+      "local": "history/about/20020220110018.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/about/",
+      "wayback_url": "https://web.archive.org/web/20020220110018id_/http://simgolf.ea.com:80/about/",
+      "capture_timestamp": "20020220110018",
+      "bytes": 17334,
+      "sha256": "1018e25d1066281fb0ea4fc12a50152e6a921f06e60f9ed41f7baac8e9e34576",
+      "page": "/about/"
+    },
+    "history/about/20020607195703.html": {
+      "local": "history/about/20020607195703.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/about/",
+      "wayback_url": "https://web.archive.org/web/20020607195703id_/http://simgolf.ea.com:80/about/",
+      "capture_timestamp": "20020607195703",
+      "bytes": 18852,
+      "sha256": "a4f9b7a43e42a9b7815008937166a4e8f5c73bf749ed794c84f99ecd946a490d",
+      "page": "/about/"
+    },
+    "history/chatlogs/20010807132413.html": {
+      "local": "history/chatlogs/20010807132413.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/chatlogs/",
+      "wayback_url": "https://web.archive.org/web/20010807132413id_/http://simgolf.ea.com:80/chatlogs/",
+      "capture_timestamp": "20010807132413",
+      "bytes": 16644,
+      "sha256": "026023e440122f4b420f2c0ca9e681f860baf8157a058a22e60199c8c9bf0958",
+      "page": "/chatlogs/"
+    },
+    "history/chatlogs/20011024181737.html": {
+      "local": "history/chatlogs/20011024181737.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/chatlogs/",
+      "wayback_url": "https://web.archive.org/web/20011024181737id_/http://simgolf.ea.com:80/chatlogs/",
+      "capture_timestamp": "20011024181737",
+      "bytes": 20062,
+      "sha256": "9c1b5ae7a123d2c78b184dc0dbc65a282829e0090a99fd82e79f3d8f4cbb6d33",
+      "page": "/chatlogs/"
+    },
+    "history/dloads-index_php/20020228175524.html": {
+      "local": "history/dloads-index_php/20020228175524.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/dloads/index.php",
+      "wayback_url": "https://web.archive.org/web/20020228175524id_/http://simgolf.ea.com:80/dloads/index.php",
+      "capture_timestamp": "20020228175524",
+      "bytes": 22324,
+      "sha256": "78ab2ae0a97603e60bee02e8cad252f126d7cda486b99efb2f945d6c7a6f1c96",
+      "page": "/dloads/index.php"
+    },
+    "history/dloads-index_php/20020418042853.html": {
+      "local": "history/dloads-index_php/20020418042853.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/dloads/index.php",
+      "wayback_url": "https://web.archive.org/web/20020418042853id_/http://simgolf.ea.com:80/dloads/index.php",
+      "capture_timestamp": "20020418042853",
+      "bytes": 21059,
+      "sha256": "7a4c1b911ac17b40b9f5c4751bf19f1cd53b19f4a231cfdedf4b0ad32a0f50ce",
+      "page": "/dloads/index.php"
+    },
+    "history/dloads-index_php/20020806210834.html": {
+      "local": "history/dloads-index_php/20020806210834.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/dloads/index.php",
+      "wayback_url": "https://web.archive.org/web/20020806210834id_/http://simgolf.ea.com:80/dloads/index.php",
+      "capture_timestamp": "20020806210834",
+      "bytes": 21791,
+      "sha256": "3a109e14603409196281f4fbad3f3547e006899bb4bdebed317b20389542bd86",
+      "page": "/dloads/index.php"
+    },
+    "history/dloads-index_php/20021224081823.html": {
+      "local": "history/dloads-index_php/20021224081823.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/dloads/index.php",
+      "wayback_url": "https://web.archive.org/web/20021224081823id_/http://simgolf.ea.com:80/dloads/index.php",
+      "capture_timestamp": "20021224081823",
+      "bytes": 26922,
+      "sha256": "305e99311b7e47bb3ed6ce501e59704473ddfff9ec7fe438f4a3b517dae78848",
+      "page": "/dloads/index.php"
+    },
+    "history/dloads-index_php/20030624135418.html": {
+      "local": "history/dloads-index_php/20030624135418.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/dloads/index.php",
+      "wayback_url": "https://web.archive.org/web/20030624135418id_/http://simgolf.ea.com:80/dloads/index.php",
+      "capture_timestamp": "20030624135418",
+      "bytes": 27065,
+      "sha256": "55b9b74cb3cf7ae9351210bbb2bf5d4ca8a4b8bc065bab114244378dc2336116",
+      "page": "/dloads/index.php"
+    },
+    "history/dloads/20020607200918.html": {
+      "local": "history/dloads/20020607200918.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/dloads/",
+      "wayback_url": "https://web.archive.org/web/20020607200918id_/http://simgolf.ea.com:80/dloads/",
+      "capture_timestamp": "20020607200918",
+      "bytes": 21891,
+      "sha256": "ea9fcf462ae9721684497cc3fc246aaafd96b4f0cdc963c80c1c39e70b4cd6ab",
+      "page": "/dloads/"
+    },
+    "history/dloads/20021206053643.html": {
+      "local": "history/dloads/20021206053643.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/dloads/",
+      "wayback_url": "https://web.archive.org/web/20021206053643id_/http://simgolf.ea.com:80/dloads/",
+      "capture_timestamp": "20021206053643",
+      "bytes": 26120,
+      "sha256": "ee847f5e53d33d21759f01ff21e7a2dc13e2482f693c176e677a3f63b8560517",
+      "page": "/dloads/"
+    },
+    "history/dloads/20030207210442.html": {
+      "local": "history/dloads/20030207210442.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/dloads/",
+      "wayback_url": "https://web.archive.org/web/20030207210442id_/http://simgolf.ea.com:80/dloads/",
+      "capture_timestamp": "20030207210442",
+      "bytes": 26971,
+      "sha256": "8dbb9a3f70bef00b2b3fdcb8a0e504344fd5184530ca12fde6d2d32d0c05e243",
+      "page": "/dloads/"
+    },
+    "history/dloads/20030618181913.html": {
+      "local": "history/dloads/20030618181913.html",
+      "kind": "history",
+      "original_url": "http://www.simgolf.ea.com:80/dloads/",
+      "wayback_url": "https://web.archive.org/web/20030618181913id_/http://www.simgolf.ea.com:80/dloads/",
+      "capture_timestamp": "20030618181913",
+      "bytes": 27065,
+      "sha256": "55b9b74cb3cf7ae9351210bbb2bf5d4ca8a4b8bc065bab114244378dc2336116",
+      "page": "/dloads/"
+    },
+    "history/help-contact_php/20020810080915.html": {
+      "local": "history/help-contact_php/20020810080915.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/help/contact.php",
+      "wayback_url": "https://web.archive.org/web/20020810080915id_/http://simgolf.ea.com:80/help/contact.php",
+      "capture_timestamp": "20020810080915",
+      "bytes": 11560,
+      "sha256": "95e9cf965c032af7f94ffdf26892e416c1ab40ee490ee61b00545d2e2a7e3749",
+      "page": "/help/contact.php"
+    },
+    "history/help-contact_php/20040613161156.html": {
+      "local": "history/help-contact_php/20040613161156.html",
+      "kind": "history",
+      "original_url": "http://www.simgolf.ea.com:80/help/contact.php",
+      "wayback_url": "https://web.archive.org/web/20040613161156id_/http://www.simgolf.ea.com:80/help/contact.php",
+      "capture_timestamp": "20040613161156",
+      "bytes": 11284,
+      "sha256": "5c756913fea01c2b5aa93eb08bc572314fc4fb6832b1dd930a04b1553d53d0ad",
+      "page": "/help/contact.php"
+    },
+    "history/help-patch2_php/20020328075651.html": {
+      "local": "history/help-patch2_php/20020328075651.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/help/patch2.php",
+      "wayback_url": "https://web.archive.org/web/20020328075651id_/http://simgolf.ea.com:80/help/patch2.php",
+      "capture_timestamp": "20020328075651",
+      "bytes": 14269,
+      "sha256": "eb073648a28527c6944f000b8645225ac564251e7b3e29d52859f135c343af89",
+      "page": "/help/patch2.php"
+    },
+    "history/help-patch2_php/20020806211933.html": {
+      "local": "history/help-patch2_php/20020806211933.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/help/patch2.php",
+      "wayback_url": "https://web.archive.org/web/20020806211933id_/http://simgolf.ea.com:80/help/patch2.php",
+      "capture_timestamp": "20020806211933",
+      "bytes": 15081,
+      "sha256": "bb49f4b5bb46e0ef8448b0043e8c0c13b48d198015488bfd255941036f4ff29d",
+      "page": "/help/patch2.php"
+    },
+    "history/help-patch_php/20020201222302.html": {
+      "local": "history/help-patch_php/20020201222302.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/help/patch.php",
+      "wayback_url": "https://web.archive.org/web/20020201222302id_/http://simgolf.ea.com:80/help/patch.php",
+      "capture_timestamp": "20020201222302",
+      "bytes": 11497,
+      "sha256": "45e20b05875c225b6bfc025744b6bdbf04bb3298721d9079a707ba8da22b76e4",
+      "page": "/help/patch.php"
+    },
+    "history/help-patch_php/20020604023428.html": {
+      "local": "history/help-patch_php/20020604023428.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/help/patch.php",
+      "wayback_url": "https://web.archive.org/web/20020604023428id_/http://simgolf.ea.com:80/help/patch.php",
+      "capture_timestamp": "20020604023428",
+      "bytes": 11377,
+      "sha256": "63f8fdd631def20a8240c3fe9a6752bc324822d13d35413230cbfdbc08b00625",
+      "page": "/help/patch.php"
+    },
+    "history/help-testertips_php/20020206232149.html": {
+      "local": "history/help-testertips_php/20020206232149.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/help/testertips.php",
+      "wayback_url": "https://web.archive.org/web/20020206232149id_/http://simgolf.ea.com:80/help/testertips.php",
+      "capture_timestamp": "20020206232149",
+      "bytes": 12592,
+      "sha256": "8e6e93830d1c90e57e14b2e1a9d63df900b43c5df6b920fb4b5c932bdbf1a872",
+      "page": "/help/testertips.php"
+    },
+    "history/help-testertips_php/20020411120931.html": {
+      "local": "history/help-testertips_php/20020411120931.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/help/testertips.php",
+      "wayback_url": "https://web.archive.org/web/20020411120931id_/http://simgolf.ea.com:80/help/testertips.php",
+      "capture_timestamp": "20020411120931",
+      "bytes": 12842,
+      "sha256": "e5315aed2d3fea0d2f97c4ba19884da6a3c0505c3e0fa3f143f9a77062853141",
+      "page": "/help/testertips.php"
+    },
+    "history/home/20010926113608.html": {
+      "local": "history/home/20010926113608.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20010926113608id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20010926113608",
+      "bytes": 4948,
+      "sha256": "7cf156856192beaebcb0202aa16e90bdab430594c09e2965f946dc8a4b652216",
+      "page": "/"
+    },
+    "history/home/20011202175856.html": {
+      "local": "history/home/20011202175856.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20011202175856id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20011202175856",
+      "bytes": 15412,
+      "sha256": "2bb49140f1797488a9accee686a041e993c238e491f9993692c786c80b6b93ce",
+      "page": "/"
+    },
+    "history/home/20020124054129.html": {
+      "local": "history/home/20020124054129.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20020124054129id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20020124054129",
+      "bytes": 16309,
+      "sha256": "5e7b867fb1ac98d6730c8314fc4d6876f5833ca7e40e4455c18e840f3d220620",
+      "page": "/"
+    },
+    "history/home/20020326104540.html": {
+      "local": "history/home/20020326104540.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20020326104540id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20020326104540",
+      "bytes": 23486,
+      "sha256": "d79e349e338e7185af70a581046a990bf7210776b6c7ce502c01544341f6ed1c",
+      "page": "/"
+    },
+    "history/home/20020525043929.html": {
+      "local": "history/home/20020525043929.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20020525043929id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20020525043929",
+      "bytes": 20687,
+      "sha256": "bb3642911aa6e39ffa0b9860ffa3a8c2edfd6588bb566aa8088e7779d12f6e25",
+      "page": "/"
+    },
+    "history/home/20020719000352.html": {
+      "local": "history/home/20020719000352.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20020719000352id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20020719000352",
+      "bytes": 22840,
+      "sha256": "062a7aaf15f95a70c6cb00de1941389e6af15741bf05b72b3b337eb5e1499046",
+      "page": "/"
+    },
+    "history/home/20020915004904.html": {
+      "local": "history/home/20020915004904.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20020915004904id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20020915004904",
+      "bytes": 21009,
+      "sha256": "eccd3deaf06ee0a1dab839ec963b2ebb0e3fa808310063980a0de056bb5cfd9f",
+      "page": "/"
+    },
+    "history/home/20020923125906.html": {
+      "local": "history/home/20020923125906.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20020923125906id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20020923125906",
+      "bytes": 20552,
+      "sha256": "b137d603e1c245f1802db1add2d1d04f51dc0ff052a1789ae372110e4b22e9b6",
+      "page": "/"
+    },
+    "history/home/20021121125001.html": {
+      "local": "history/home/20021121125001.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20021121125001id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20021121125001",
+      "bytes": 21135,
+      "sha256": "13aa4a2904d8424e4232286a3cbfff889fe5410579d5e41596143b504ee07236",
+      "page": "/"
+    },
+    "history/home/20030129183521.html": {
+      "local": "history/home/20030129183521.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20030129183521id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20030129183521",
+      "bytes": 21583,
+      "sha256": "3821d2e6a5e6ead39b0b5aed09ae617524fdb5aa2f5bcf9d079f69b209d259f1",
+      "page": "/"
+    },
+    "history/home/20030618084656.html": {
+      "local": "history/home/20030618084656.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20030618084656id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20030618084656",
+      "bytes": 21594,
+      "sha256": "a8ecdbddefbf06dbdd06aa1822121189dac1708c37c5f9bae163802807fe516b",
+      "page": "/"
+    },
+    "history/home/20031006101300.html": {
+      "local": "history/home/20031006101300.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20031006101300id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20031006101300",
+      "bytes": 19968,
+      "sha256": "c71f3ec064f02b221f7701c4885e85f3a373bc7845a4ab7b3b8e630d7994213f",
+      "page": "/"
+    },
+    "history/home/20040510001830.html": {
+      "local": "history/home/20040510001830.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20040510001830id_/http://simgolf.ea.com:80/",
+      "capture_timestamp": "20040510001830",
+      "bytes": 20567,
+      "sha256": "9dbba8aecac9a04297a8bf938e3d2ffffdb28620b8002b419077e33441bc864b",
+      "page": "/"
+    },
+    "history/home/20110821024744.html": {
+      "local": "history/home/20110821024744.html",
+      "kind": "history",
+      "original_url": "http://www.simgolf.ea.com:80/",
+      "wayback_url": "https://web.archive.org/web/20110821024744id_/http://www.simgolf.ea.com:80/",
+      "capture_timestamp": "20110821024744",
+      "bytes": 2458,
+      "sha256": "c31c7224af5231e79921dbac7ee3f41fe8e62fd57b80fff35881f40fe49264a9",
+      "page": "/"
+    },
+    "history/index_html/20010802103716.html": {
+      "local": "history/index_html/20010802103716.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/index.html",
+      "wayback_url": "https://web.archive.org/web/20010802103716id_/http://simgolf.ea.com:80/index.html",
+      "capture_timestamp": "20010802103716",
+      "bytes": 4390,
+      "sha256": "e899099cd7e4a2f0f939ee4aa4f6bad717fcaf1dfbd9649088bdfc1dfef83502",
+      "page": "/index.html"
+    },
+    "history/index_html/20011013100657.html": {
+      "local": "history/index_html/20011013100657.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/index.html",
+      "wayback_url": "https://web.archive.org/web/20011013100657id_/http://simgolf.ea.com:80/index.html",
+      "capture_timestamp": "20011013100657",
+      "bytes": 4778,
+      "sha256": "a89dc9de83709254e4687acb7af704d0dfecddea85d7916df7c97fff7e22c4b3",
+      "page": "/index.html"
+    },
+    "history/index_html/20020126204411.html": {
+      "local": "history/index_html/20020126204411.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/index.html",
+      "wayback_url": "https://web.archive.org/web/20020126204411id_/http://simgolf.ea.com:80/index.html",
+      "capture_timestamp": "20020126204411",
+      "bytes": 17844,
+      "sha256": "ac014ef0d2c6d030f12f1a3deb668aef2b6f3b59d6b8c264c92615fe18363f13",
+      "page": "/index.html"
+    },
+    "history/index_php/20020212054019.html": {
+      "local": "history/index_php/20020212054019.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/index.php",
+      "wayback_url": "https://web.archive.org/web/20020212054019id_/http://simgolf.ea.com:80/index.php",
+      "capture_timestamp": "20020212054019",
+      "bytes": 21629,
+      "sha256": "acf1ba4460449a8ff31be7fa7ff7536240978f347717de7d182eba8373f2f6ff",
+      "page": "/index.php"
+    },
+    "history/index_php/20020409005351.html": {
+      "local": "history/index_php/20020409005351.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/index.php",
+      "wayback_url": "https://web.archive.org/web/20020409005351id_/http://simgolf.ea.com:80/index.php",
+      "capture_timestamp": "20020409005351",
+      "bytes": 23486,
+      "sha256": "d79e349e338e7185af70a581046a990bf7210776b6c7ce502c01544341f6ed1c",
+      "page": "/index.php"
+    },
+    "history/index_php/20020628142134.html": {
+      "local": "history/index_php/20020628142134.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/index.php",
+      "wayback_url": "https://web.archive.org/web/20020628142134id_/http://simgolf.ea.com:80/index.php",
+      "capture_timestamp": "20020628142134",
+      "bytes": 22246,
+      "sha256": "1d267a5a0a4915dd046b248160829db1ebbb9fe18ca01140c36b923d34899f7e",
+      "page": "/index.php"
+    },
+    "history/index_php/20020925094157.html": {
+      "local": "history/index_php/20020925094157.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/index.php",
+      "wayback_url": "https://web.archive.org/web/20020925094157id_/http://simgolf.ea.com:80/index.php",
+      "capture_timestamp": "20020925094157",
+      "bytes": 20552,
+      "sha256": "b137d603e1c245f1802db1add2d1d04f51dc0ff052a1789ae372110e4b22e9b6",
+      "page": "/index.php"
+    },
+    "history/index_php/20021017212701.html": {
+      "local": "history/index_php/20021017212701.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/index.php",
+      "wayback_url": "https://web.archive.org/web/20021017212701id_/http://simgolf.ea.com:80/index.php",
+      "capture_timestamp": "20021017212701",
+      "bytes": 20532,
+      "sha256": "39db9851ef7afca37e0263d1665d00b01ce3c53301159707f97557484947c725",
+      "page": "/index.php"
+    },
+    "history/index_php/20030205084348.html": {
+      "local": "history/index_php/20030205084348.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/index.php",
+      "wayback_url": "https://web.archive.org/web/20030205084348id_/http://simgolf.ea.com:80/index.php",
+      "capture_timestamp": "20030205084348",
+      "bytes": 21583,
+      "sha256": "3821d2e6a5e6ead39b0b5aed09ae617524fdb5aa2f5bcf9d079f69b209d259f1",
+      "page": "/index.php"
+    },
+    "history/index_php/20030714115251.html": {
+      "local": "history/index_php/20030714115251.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/index.php",
+      "wayback_url": "https://web.archive.org/web/20030714115251id_/http://simgolf.ea.com:80/index.php",
+      "capture_timestamp": "20030714115251",
+      "bytes": 21594,
+      "sha256": "a8ecdbddefbf06dbdd06aa1822121189dac1708c37c5f9bae163802807fe516b",
+      "page": "/index.php"
+    },
+    "history/index_php/20031205104630.html": {
+      "local": "history/index_php/20031205104630.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/index.php",
+      "wayback_url": "https://web.archive.org/web/20031205104630id_/http://simgolf.ea.com:80/index.php",
+      "capture_timestamp": "20031205104630",
+      "bytes": 19968,
+      "sha256": "c71f3ec064f02b221f7701c4885e85f3a373bc7845a4ab7b3b8e630d7994213f",
+      "page": "/index.php"
+    },
+    "history/index_php/20040629152434.html": {
+      "local": "history/index_php/20040629152434.html",
+      "kind": "history",
+      "original_url": "http://www.simgolf.ea.com:80/index.php",
+      "wayback_url": "https://web.archive.org/web/20040629152434id_/http://www.simgolf.ea.com:80/index.php",
+      "capture_timestamp": "20040629152434",
+      "bytes": 20567,
+      "sha256": "9dbba8aecac9a04297a8bf938e3d2ffffdb28620b8002b419077e33441bc864b",
+      "page": "/index.php"
+    },
+    "history/news-fansites_php/20020407225841.html": {
+      "local": "history/news-fansites_php/20020407225841.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/news/fansites.php",
+      "wayback_url": "https://web.archive.org/web/20020407225841id_/http://simgolf.ea.com:80/news/fansites.php",
+      "capture_timestamp": "20020407225841",
+      "bytes": 15196,
+      "sha256": "bc2f9423350a4d529f1a41513f95b4180203c30d7c726395aac273923c9d0645",
+      "page": "/news/fansites.php"
+    },
+    "history/news-fansites_php/20020806213721.html": {
+      "local": "history/news-fansites_php/20020806213721.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/news/fansites.php",
+      "wayback_url": "https://web.archive.org/web/20020806213721id_/http://simgolf.ea.com:80/news/fansites.php",
+      "capture_timestamp": "20020806213721",
+      "bytes": 13298,
+      "sha256": "b2119de4bed1bb9c9372b364546429f4f3f0e26a0871a56949877d18021c4c1f",
+      "page": "/news/fansites.php"
+    },
+    "history/news-fansites_php/20021206092923.html": {
+      "local": "history/news-fansites_php/20021206092923.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/news/fansites.php",
+      "wayback_url": "https://web.archive.org/web/20021206092923id_/http://simgolf.ea.com:80/news/fansites.php",
+      "capture_timestamp": "20021206092923",
+      "bytes": 13739,
+      "sha256": "e8f3126569eab5ffa534048ac4b84165e2f6bdde14eceeac75f8f444db57a85c",
+      "page": "/news/fansites.php"
+    },
+    "history/news-fansites_php/20040403214845.html": {
+      "local": "history/news-fansites_php/20040403214845.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/news/fansites.php",
+      "wayback_url": "https://web.archive.org/web/20040403214845id_/http://simgolf.ea.com:80/news/fansites.php",
+      "capture_timestamp": "20040403214845",
+      "bytes": 13371,
+      "sha256": "3ddadf19801f3d1260e0c8c7c8ed9f61a1ffb8cb0348e235a047e37024cc7d48",
+      "page": "/news/fansites.php"
+    },
+    "history/news-news_old_php/20020212053355.html": {
+      "local": "history/news-news_old_php/20020212053355.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/news/news_old.php",
+      "wayback_url": "https://web.archive.org/web/20020212053355id_/http://simgolf.ea.com:80/news/news_old.php",
+      "capture_timestamp": "20020212053355",
+      "bytes": 17514,
+      "sha256": "3af5ab77d56de4c0aed606c3107bec6336b1de1c87c7ff42414edbdebba51f2f",
+      "page": "/news/news_old.php"
+    },
+    "history/news-news_old_php/20020407232529.html": {
+      "local": "history/news-news_old_php/20020407232529.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/news/news_old.php",
+      "wayback_url": "https://web.archive.org/web/20020407232529id_/http://simgolf.ea.com:80/news/news_old.php",
+      "capture_timestamp": "20020407232529",
+      "bytes": 23234,
+      "sha256": "2abb448219792800571c5e0bfad16750d3ad1fbf45ccc056f0d6d526102d5537",
+      "page": "/news/news_old.php"
+    },
+    "history/news-news_old_php/20021012101907.html": {
+      "local": "history/news-news_old_php/20021012101907.html",
+      "kind": "history",
+      "original_url": "http://www.simgolf.ea.com:80/news/news_old.php",
+      "wayback_url": "https://web.archive.org/web/20021012101907id_/http://www.simgolf.ea.com:80/news/news_old.php",
+      "capture_timestamp": "20021012101907",
+      "bytes": 34202,
+      "sha256": "bc4e839abc4c45bed164828283a10e6bb22259e083e40ea9c765658115182e78",
+      "page": "/news/news_old.php"
+    },
+    "history/news-news_old_php/20021206093334.html": {
+      "local": "history/news-news_old_php/20021206093334.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/news/news_old.php",
+      "wayback_url": "https://web.archive.org/web/20021206093334id_/http://simgolf.ea.com:80/news/news_old.php",
+      "capture_timestamp": "20021206093334",
+      "bytes": 35075,
+      "sha256": "a6be1fefb0d18a4bd738476bb7e41022d39d1951ac46f8e9009ce3991310646e",
+      "page": "/news/news_old.php"
+    },
+    "history/news-news_old_php/20030207205741.html": {
+      "local": "history/news-news_old_php/20030207205741.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/news/news_old.php",
+      "wayback_url": "https://web.archive.org/web/20030207205741id_/http://simgolf.ea.com:80/news/news_old.php",
+      "capture_timestamp": "20030207205741",
+      "bytes": 35993,
+      "sha256": "e1fb861a9807e74888a1bfbced9784b92cce899c588c303c8f74454c7ebae00f",
+      "page": "/news/news_old.php"
+    },
+    "history/news-news_old_php/20030618191403.html": {
+      "local": "history/news-news_old_php/20030618191403.html",
+      "kind": "history",
+      "original_url": "http://www.simgolf.ea.com:80/news/news_old.php",
+      "wayback_url": "https://web.archive.org/web/20030618191403id_/http://www.simgolf.ea.com:80/news/news_old.php",
+      "capture_timestamp": "20030618191403",
+      "bytes": 36815,
+      "sha256": "023d71ca214e837da8a4e1c36c12451294359fe92ac1c1a46d8a4cd6a29bbbc6",
+      "page": "/news/news_old.php"
+    },
+    "history/news_html/20011218061157.html": {
+      "local": "history/news_html/20011218061157.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/news.html",
+      "wayback_url": "https://web.archive.org/web/20011218061157id_/http://simgolf.ea.com:80/news.html",
+      "capture_timestamp": "20011218061157",
+      "bytes": 16177,
+      "sha256": "6f2a0bc3d7a67492ca0488cea9f0106053a601c99344b0ed02a2fb81ccd7d324",
+      "page": "/news.html"
+    },
+    "history/news_html/20020124072625.html": {
+      "local": "history/news_html/20020124072625.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/news.html",
+      "wayback_url": "https://web.archive.org/web/20020124072625id_/http://simgolf.ea.com:80/news.html",
+      "capture_timestamp": "20020124072625",
+      "bytes": 20941,
+      "sha256": "de01497cb4ef2ec575bb0933ea8a6c4eac539d0f3b1c0ed7982b6fc2735e6ef1",
+      "page": "/news.html"
+    },
+    "history/sitemap/20020202010700.html": {
+      "local": "history/sitemap/20020202010700.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/sitemap/",
+      "wayback_url": "https://web.archive.org/web/20020202010700id_/http://simgolf.ea.com:80/sitemap/",
+      "capture_timestamp": "20020202010700",
+      "bytes": 11556,
+      "sha256": "85a0e9c21876d2bcb756e0b54ccf6b1aa5f658ea1b2ec6525342a369f51f4dfe",
+      "page": "/sitemap/"
+    },
+    "history/sitemap/20021012110355.html": {
+      "local": "history/sitemap/20021012110355.html",
+      "kind": "history",
+      "original_url": "http://www.simgolf.ea.com:80/sitemap/",
+      "wayback_url": "https://web.archive.org/web/20021012110355id_/http://www.simgolf.ea.com:80/sitemap/",
+      "capture_timestamp": "20021012110355",
+      "bytes": 11550,
+      "sha256": "db61f004c551b8333da3143184d2bfba162f959eace619d209c3bfcef2d75232",
+      "page": "/sitemap/"
+    },
+    "history/sitemap/20040403221443.html": {
+      "local": "history/sitemap/20040403221443.html",
+      "kind": "history",
+      "original_url": "http://simgolf.ea.com:80/sitemap/",
+      "wayback_url": "https://web.archive.org/web/20040403221443id_/http://simgolf.ea.com:80/sitemap/",
+      "capture_timestamp": "20040403221443",
+      "bytes": 11576,
+      "sha256": "fea8eb273cc7034532dc0cf91591222e1fb5250588b2dbb62e6869ddd95f85a9",
+      "page": "/sitemap/"
+    },
+    "index-2001.html": {
+      "local": "index-2001.html",
+      "kind": "prelaunch-2001",
+      "original_url": "http://simgolf.ea.com:80/index.html",
+      "wayback_url": "https://web.archive.org/web/20020126204411id_/http://simgolf.ea.com:80/index.html",
+      "capture_timestamp": "20020126204411",
+      "bytes": 17889,
+      "sha256": "01d94721bf045220c0d5fc619b8ca938fbf754951345ae8f3bfd2eba87c6283e"
+    },
+    "news.html": {
+      "local": "news.html",
+      "kind": "prelaunch-2001",
+      "original_url": "http://simgolf.ea.com:80/news.html",
+      "wayback_url": "https://web.archive.org/web/20020124072625id_/http://simgolf.ea.com:80/news.html",
+      "capture_timestamp": "20020124072625",
+      "bytes": 20986,
+      "sha256": "86ffa71b3b748d572d5e1dd0a46f46ab4a8e3547a0ac00a039f95c40ec60b570"
+    },
+    "pressrelease.html": {
+      "local": "pressrelease.html",
+      "kind": "prelaunch-2001",
+      "original_url": "http://simgolf.ea.com:80/pressrelease.html",
+      "wayback_url": "https://web.archive.org/web/20020124192212id_/http://simgolf.ea.com:80/pressrelease.html",
+      "capture_timestamp": "20020124192212",
+      "bytes": 17827,
+      "sha256": "a54ca54c7c45587311c92f4b8a6b961938e785875c49392890b411ea0a211563"
+    },
+    "previews.html": {
+      "local": "previews.html",
+      "kind": "prelaunch-2001",
+      "original_url": "http://simgolf.ea.com:80/previews.html",
+      "wayback_url": "https://web.archive.org/web/20010801160141id_/http://simgolf.ea.com:80/previews.html",
+      "capture_timestamp": "20010801160141",
+      "bytes": 4810,
+      "sha256": "63db099e1f99322bcfa77a9521595001b84c142130251a354712b5102ec1c099"
+    },
+    "prodinfo/index.html": {
+      "local": "prodinfo/index.html",
+      "kind": "prelaunch-2001",
+      "original_url": "http://simgolf.ea.com:80/prodinfo/",
+      "wayback_url": "https://web.archive.org/web/20010815173039id_/http://simgolf.ea.com:80/prodinfo/",
+      "capture_timestamp": "20010815173039",
+      "bytes": 3415,
+      "sha256": "15315ba4d1f170c97b64ce7c410b4ede9a035ba95cc34f0dccafa83fc22a87b9"
+    },
+    "screenshots/index.html": {
+      "local": "screenshots/index.html",
+      "kind": "prelaunch-2001",
+      "original_url": "http://simgolf.ea.com:80/screenshots/",
+      "wayback_url": "https://web.archive.org/web/20011024191247id_/http://simgolf.ea.com:80/screenshots/",
+      "capture_timestamp": "20011024191247",
+      "bytes": 5293,
+      "sha256": "d294109ac393305939fc3e0e4d83e69ad30ed1eefebce3d06ef7ebd8692d48bc"
+    },
+    "sid.html": {
+      "local": "sid.html",
+      "kind": "prelaunch-2001",
+      "original_url": "http://simgolf.ea.com:80/sid.html",
+      "wayback_url": "https://web.archive.org/web/20020127000238id_/http://simgolf.ea.com:80/sid.html",
+      "capture_timestamp": "20020127000238",
+      "bytes": 15185,
+      "sha256": "7050cfc47d43a40dddb2d4b2ed90b20ad17b7b6ccb3fefeee017c5780a5ab6b5"
+    }
+  },
+  "stats": {
+    "profiles": 109,
+    "profile_captures": 223,
+    "profiles_failed": [],
+    "search_captures": 42,
+    "search_distinct_texts": 2,
+    "prelaunch": {
+      "/demo.html": "20011130142229",
+      "/features.html": "20011219033026",
+      "/index.html": "20020126204411",
+      "/chatlogs/": "20011024181737",
+      "/previews.html": "20010801160141",
+      "/pressrelease.html": "20020124192212",
+      "/news.html": "20020124072625",
+      "/screenshots/": "20011024191247",
+      "/prodinfo/": "20010815173039",
+      "/sid.html": "20020127000238"
+    },
+    "prelaunch_missing": [],
+    "history_pages": 17,
+    "history_versions": 67,
+    "history_candidates": 47,
+    "history_compared": 237
+  },
+  "generated_utc": "2026-12-05T09:00:46Z",
+  "counts": {
+    "bbs-profile": 109,
+    "bbs-search-form": 1,
+    "history": 67,
+    "prelaunch-2001": 10,
+    "total": 187
+  }
+}

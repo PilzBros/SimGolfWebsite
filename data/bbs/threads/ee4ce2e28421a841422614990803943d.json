@@ -7,14 +7,19 @@
   "post_count": 5,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053625",
-  "last_capture": "20060516053625",
+  "last_capture": "20070817203102",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053625",
       "wayback_url": "https://web.archive.org/web/20060516053625id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=ee4ce2e28421a841422614990803943d&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203102",
+      "wayback_url": "https://web.archive.org/web/20070817203102id_/http://simgolf.ea.com/bbs/messages.php?threadID=ee4ce2e28421a841422614990803943d&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "Again: The only way to get above 100% is to download a hacked player. Try the Loan Jedi at simgolfer.co.uk. We are all still waiting for the patch to fix that bug.",
       "body_text": "Again: The only way to get above 100% is to download a hacked player. Try the Loan Jedi at simgolfer.co.uk. We are all still waiting for the patch to fix that bug.",
       "first_seen_capture": "20060516053625",
-      "last_seen_capture": "20060516053625",
+      "last_seen_capture": "20070817203102",
       "seen_in_captures": [
-        "20060516053625"
+        "20060516053625",
+        "20070817203102"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "When i got to 100% it said make a coampon Cross so i did but it did noting",
       "body_text": "When i got to 100% it said make a coampon Cross so i did but it did noting",
       "first_seen_capture": "20060516053625",
-      "last_seen_capture": "20060516053625",
+      "last_seen_capture": "20070817203102",
       "seen_in_captures": [
-        "20060516053625"
+        "20060516053625",
+        "20070817203102"
       ],
       "edited": false,
       "versions": [],
@@ -65,9 +72,10 @@
       "body_html": "how do you get above 100% in stats, once i get to 100 and press the up button, all it does is beeb, i NEED HELP!",
       "body_text": "how do you get above 100% in stats, once i get to 100 and press the up button, all it does is beeb, i NEED HELP!",
       "first_seen_capture": "20060516053625",
-      "last_seen_capture": "20060516053625",
+      "last_seen_capture": "20070817203102",
       "seen_in_captures": [
-        "20060516053625"
+        "20060516053625",
+        "20070817203102"
       ],
       "edited": false,
       "versions": [],
@@ -84,9 +92,10 @@
       "body_html": "The only way to get above 100% is to download a hacked player. Try the Loan Jedi at simgolfer.co.uk. We are all still waiting for the patch to fix that bug.",
       "body_text": "The only way to get above 100% is to download a hacked player. Try the Loan Jedi at simgolfer.co.uk. We are all still waiting for the patch to fix that bug.",
       "first_seen_capture": "20060516053625",
-      "last_seen_capture": "20060516053625",
+      "last_seen_capture": "20070817203102",
       "seen_in_captures": [
-        "20060516053625"
+        "20060516053625",
+        "20070817203102"
       ],
       "edited": false,
       "versions": [],
@@ -103,9 +112,10 @@
       "body_html": "When i got to 100% it said to futher your stats make a championship course. But does anyone know what this championship course is? And how do you make one?",
       "body_text": "When i got to 100% it said to futher your stats make a championship course. But does anyone know what this championship course is? And how do you make one?",
       "first_seen_capture": "20060516053625",
-      "last_seen_capture": "20060516053625",
+      "last_seen_capture": "20070817203102",
       "seen_in_captures": [
-        "20060516053625"
+        "20060516053625",
+        "20070817203102"
       ],
       "edited": false,
       "versions": [],

@@ -7,14 +7,19 @@
   "post_count": 2,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20070302054422",
-  "last_capture": "20070302054422",
+  "last_capture": "20070727225258",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20070302054422",
       "wayback_url": "https://web.archive.org/web/20070302054422id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=943f9910ca4f49008b584fe4fcc305e1&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727225258",
+      "wayback_url": "https://web.archive.org/web/20070727225258id_/http://simgolf.ea.com/bbs/messages.php?threadID=943f9910ca4f49008b584fe4fcc305e1&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "hi all, i just put my first course out to down load. um if you guys\\gals wouldn't mind playing it and telling me what you think I would appreciate the help. its called \"Prime Time Pines Championship\". \n\n<P>\nthank you",
       "body_text": "hi all, i just put my first course out to down load. um if you guys\\gals wouldn't mind playing it and telling me what you think I would appreciate the help. its called \"Prime Time Pines Championship\". thank you",
       "first_seen_capture": "20070302054422",
-      "last_seen_capture": "20070302054422",
+      "last_seen_capture": "20070727225258",
       "seen_in_captures": [
-        "20070302054422"
+        "20070302054422",
+        "20070727225258"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "Hi! I will check it out!\n\n<P>\nHow can I put my courses on here for others to download?",
       "body_text": "Hi! I will check it out! How can I put my courses on here for others to download?",
       "first_seen_capture": "20070302054422",
-      "last_seen_capture": "20070302054422",
+      "last_seen_capture": "20070727225258",
       "seen_in_captures": [
-        "20070302054422"
+        "20070302054422",
+        "20070727225258"
       ],
       "edited": false,
       "versions": [],

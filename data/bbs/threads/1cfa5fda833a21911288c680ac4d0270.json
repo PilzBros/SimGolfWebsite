@@ -7,9 +7,9 @@
   "post_count": 2,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 3,
+  "capture_count": 4,
   "first_capture": "20060516053448",
-  "last_capture": "20070228202014",
+  "last_capture": "20070708073007",
   "captures": [
     {
       "startRow": "1",
@@ -25,6 +25,11 @@
       "startRow": "1",
       "capture_timestamp": "20070228202014",
       "wayback_url": "https://web.archive.org/web/20070228202014id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=1cfa5fda833a21911288c680ac4d0270&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070708073007",
+      "wayback_url": "https://web.archive.org/web/20070708073007id_/http://simgolf.ea.com/bbs/messages.php?threadID=1cfa5fda833a21911288c680ac4d0270&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -37,11 +42,12 @@
       "body_html": "If anyone knows how to create or get a Grand Slam Course in the game, Please let me know by leaving a reply to me.. <BR>\nThanks",
       "body_text": "If anyone knows how to create or get a Grand Slam Course in the game, Please let me know by leaving a reply to me.. Thanks",
       "first_seen_capture": "20060516053448",
-      "last_seen_capture": "20070228202014",
+      "last_seen_capture": "20070708073007",
       "seen_in_captures": [
         "20060516053448",
         "20060516054907",
-        "20070228202014"
+        "20070228202014",
+        "20070708073007"
       ],
       "edited": false,
       "versions": [],
@@ -58,11 +64,12 @@
       "body_html": "Your course must have a rating of 90/100 or greater to quilify for grand slam",
       "body_text": "Your course must have a rating of 90/100 or greater to quilify for grand slam",
       "first_seen_capture": "20060516053448",
-      "last_seen_capture": "20070228202014",
+      "last_seen_capture": "20070708073007",
       "seen_in_captures": [
         "20060516053448",
         "20060516054907",
-        "20070228202014"
+        "20070228202014",
+        "20070708073007"
       ],
       "edited": false,
       "versions": [],

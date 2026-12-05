@@ -7,14 +7,19 @@
   "post_count": 5,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053732",
-  "last_capture": "20060516053732",
+  "last_capture": "20070817203139",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053732",
       "wayback_url": "https://web.archive.org/web/20060516053732id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=516760783eb7e4d43049b21e6bf1e72d&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203139",
+      "wayback_url": "https://web.archive.org/web/20070817203139id_/http://simgolf.ea.com/bbs/messages.php?threadID=516760783eb7e4d43049b21e6bf1e72d&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "Hey all!\n\n<P>\nI've noticed that on some of the downoadable courses, that the greens are sometimes lumpy, not the usual flat type. How do you make it lumpy??\n\n<P>\nThanks a lot!<BR>\nKen",
       "body_text": "Hey all! I've noticed that on some of the downoadable courses, that the greens are sometimes lumpy, not the usual flat type. How do you make it lumpy?? Thanks a lot! Ken",
       "first_seen_capture": "20060516053732",
-      "last_seen_capture": "20060516053732",
+      "last_seen_capture": "20070817203139",
       "seen_in_captures": [
-        "20060516053732"
+        "20060516053732",
+        "20070817203139"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "Hit the tab button when you are placing a green tile. This will make it a tricky green.",
       "body_text": "Hit the tab button when you are placing a green tile. This will make it a tricky green.",
       "first_seen_capture": "20060516053732",
-      "last_seen_capture": "20060516053732",
+      "last_seen_capture": "20070817203139",
       "seen_in_captures": [
-        "20060516053732"
+        "20060516053732",
+        "20070817203139"
       ],
       "edited": false,
       "versions": [],
@@ -65,9 +72,10 @@
       "body_html": "Thanks! My greens will be harder for those poor innocent sims!!!\n\n<P>\nThanks again!<BR>\nKen",
       "body_text": "Thanks! My greens will be harder for those poor innocent sims!!! Thanks again! Ken",
       "first_seen_capture": "20060516053732",
-      "last_seen_capture": "20060516053732",
+      "last_seen_capture": "20070817203139",
       "seen_in_captures": [
-        "20060516053732"
+        "20060516053732",
+        "20070817203139"
       ],
       "edited": false,
       "versions": [],
@@ -84,9 +92,10 @@
       "body_html": "Innocent???? I don't think so! - have you seen some of the lurid conversations they have??\n\n<P>\n The Guy Show<BR>\n by Bing Gordon\n\n<P>\nIt's great to be a guy, isn't it?<BR>\n We're male bonding now, PARTNER.<BR>\n But they make us hit from the longer tees.<BR>\n Unless you have scrawny biceps like mine.\n\n<P>\nA guy can wear flannel undershirts, wool kilts, and boxer shorts.<BR>\n We get to scratch ourselves in public, PARTNER.<BR>\n Is that your idea of being a scratch golfer?<BR>\n I'm trying to scratch out a par here, PARTNER.<BR>\n <BR>\nA guy can drink beer and watch all the sports he wants. <BR>\n We get to burp and pass gas, too!<BR>\n I need to find a facility!<BR>\n I thought that was the marshlands I smelled.<BR>\n No wonder you can't find the fairway.\n\n<P>\nThe beauty of male bonding brings tears to a guy's eyes, PARTNER.<BR>\n Oh, PARTNER, I'm wearing ladies underwear, too! <BR>\n That last shot brings tears to my eyes.<BR>\n What about mail bombs?",
       "body_text": "Innocent???? I don't think so! - have you seen some of the lurid conversations they have?? The Guy Show by Bing Gordon It's great to be a guy, isn't it? We're male bonding now, PARTNER. But they make us hit from the longer tees. Unless you have scrawny biceps like mine. A guy can wear flannel undershirts, wool kilts, and boxer shorts. We get to scratch ourselves in public, PARTNER. Is that your idea of being a scratch golfer? I'm trying to scratch out a par here, PARTNER. A guy can drink beer and watch all the sports he wants. We get to burp and pass gas, too! I need to find a facility! I thought that was the marshlands I smelled. No wonder you can't find the fairway. The beauty of male bonding brings tears to a guy's eyes, PARTNER. Oh, PARTNER, I'm wearing ladies underwear, too! That last shot brings tears to my eyes. What about mail bombs?",
       "first_seen_capture": "20060516053732",
-      "last_seen_capture": "20060516053732",
+      "last_seen_capture": "20070817203139",
       "seen_in_captures": [
-        "20060516053732"
+        "20060516053732",
+        "20070817203139"
       ],
       "edited": false,
       "versions": [],
@@ -103,9 +112,10 @@
       "body_html": "Far out that helps i av been wondering how to do that lo, thanks heaps",
       "body_text": "Far out that helps i av been wondering how to do that lo, thanks heaps",
       "first_seen_capture": "20060516053732",
-      "last_seen_capture": "20060516053732",
+      "last_seen_capture": "20070817203139",
       "seen_in_captures": [
-        "20060516053732"
+        "20060516053732",
+        "20070817203139"
       ],
       "edited": false,
       "versions": [],

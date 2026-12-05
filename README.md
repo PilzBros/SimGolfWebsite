@@ -7,7 +7,7 @@ as a static Hugo site.
 > **Local only.** This repo is not deployed and must not be pushed to GitHub.
 > It is a historical reconstruction and is not affiliated with EA or Maxis.
 
-_Updated 2026-06-16._
+_Updated 2026-12-05 (PIL-1483 coverage audit)._
 
 ## What this is
 
@@ -44,6 +44,7 @@ simgolf-archive/
   tools/
     archive_download.py  # core Wayback downloader — site pages/assets/files (PIL-64)
     recover_forum.py     # forum (bbs) thread recovery (PIL-65)
+    recover_extras.py    # BBS profiles + search form, 2001 pre-launch site, page history (PIL-1483)
     exchange_recover.py  # Exchange + Teleport course/story recovery (PIL-66)
     exchange_normalize.py # repair flattened Exchange/Teleport relative links + results.php shims (PIL-70)
     build_bbs.py         # parse reply-tree depth + generate BBS content stubs (PIL-67)
@@ -67,6 +68,7 @@ simgolf-archive/
   static/downloads/getfile_pri.php               # client-side redirect shim for old download URLs (PIL-68)
   manifest.json          # provenance for every recovered site file (origin + capture + sha256)
   forum_manifest.json    # provenance for every recovered bbs capture (origin + capture + sha256)
+  extras_manifest.json   # provenance for recover_extras.py output (profiles, 2001 site, /history/)
   MISSING.md             # anything in scope that had a capture but couldn't be recovered
   _r2_staging/           # gitignored: large media bound for the files. R2 subdomain
 ```
@@ -406,19 +408,71 @@ recovered HTML.
 landing/index pages (no `messages.php`), so there is no archived chat thread
 content to recover — recorded honestly in `MISSING.md` rather than papered over.
 
-**What the recovery produced.** 225 thread captures across 153 unique threadIDs
+**What the recovery produced.** 272 thread captures across 154 unique threadIDs
 (4 categories — *SimGolf Clubhouse*, *Course Designers Corner*, *Story Room*,
-*Help*) yielding **503 posts**, plus 143 listing and 82 chat-landing captures —
-450 raw BBS pages in all, every one with sha256 provenance in
-`forum_manifest.json`. The cross-snapshot diff ran over the 52 thread-pages that
+*Help*) yielding **504 posts**, plus 235 listing and 88 chat-landing captures —
+595 raw BBS pages in all, every one with sha256 provenance in
+`forum_manifest.json` (counts as of the PIL-1483 full-CDX re-run). The
+cross-snapshot diff ran over the 81 thread-pages that
 Wayback captured at more than one timestamp and found **0 deleted posts and 3
 edits** (each edit's prior version preserved in the thread JSON). That low number
 is itself the finding, not a gap: nearly every thread capture dates from
 2006–2007, by which point the board was **read-only** (the listing pages say so —
 "User in read-only mode"), so the forum was frozen and almost nothing changed
-between snapshots. **369** threadIDs are referenced by captured pages but were
+between snapshots. **393** threadIDs are referenced by captured pages but were
 never themselves captured by Wayback; they're listed in `MISSING.md` so the loss
 is explicit.
+
+## Coverage audit & extras (PIL-1483)
+
+A full coverage audit (2026-12-05) compared **every** URL with an HTTP-200 capture
+in the Wayback index against this repo's provenance, then fetched each gap to check
+that it was real content. It found the archive was missing real content for four
+reasons, all now fixed:
+
+- **The cached CDX was capped.** A single unpaged CDX request returns a truncated
+  list: the cache held 19,625 captures, while the paged index holds 21,711. Most of
+  the extra captures are 2002–2004 crawl data indexed later.
+  `archive_download.refresh_cdx()` now pages through the whole index and merges
+  into the cache.
+- **Transient failures were not retried hard enough.** Wayback's "Connection
+  refused" throttling outlasted the old retry ladder, losing about 50 forum and
+  Exchange captures. All fetchers now back off for up to 60 seconds per attempt.
+- **A validator gap.** The Teleport ActiveX control `MaxisGolfTeleX.cab` was
+  rejected because `valid()` had no `.cab` rule. It now checks the `MSCF` magic,
+  and both copies are recovered.
+- **Scope.** Whole areas of the site were outside every tool's scope. They are now
+  recovered by `tools/recover_extras.py`.
+
+Re-running the tools with `--missing-only` (fill gaps, never replace an existing
+file just because a closer capture was indexed later) added:
+
+| What | Where |
+| --- | --- |
+| 30 Exchange course detail pages (25 previously listed as "never captured") plus the per-author listings that had been lost to fetch failures | `static/exchange/…`, `data/exchange/*.json` (512 courses) |
+| 1 more forum thread, 47 more thread snapshots, 92 more listing captures | `tools/forum_raw/`, `data/bbs/` |
+| BBS reply-tree GIFs and the wink emoticon (previously "never captured") | `static/bbs/images/` |
+| 2001 screenshots, navbar and registration GIFs | `static/images/…`, `static/shared/…` |
+| **109 BBS member profiles** (latest capture of each; handle, join date, post count, rank, quote) | `/bbs/profile/<id>.html`; `data/bbs/profiles.json`; `/bbs/profile.php` redirect shim; thread pages link author names to them |
+| The BBS search form (one representative of 42 identical captures) | `/bbs/search.php` |
+| **The 2001 pre-launch site**: Features, About Sid, News, Press release, Demo, Previews, Product info, Screenshots, and the Sid Meier chat transcript | Original root paths (`/features.html`, `/chatlogs/`, …). The 2001 home is `/index-2001.html`, because `/index.html` is the Hugo home |
+| **Page history**: every static page's distinct text versions (17 pages, 67 versions, 2001–2008) | `/history/` (index at `/history/index.html`) |
+
+```bash
+python3 tools/recover_extras.py                    # all four
+python3 tools/recover_extras.py --only history     # profiles | search | prelaunch | history
+```
+
+Pages saved away from their original directory (profiles, `/history/` versions)
+carry a `<base href>` pointing at that directory, so their relative image, CSS and
+link references resolve as they did originally. `linkcheck.py` now honours
+`<base href>`. `known_missing.txt` lines may be scoped to source pages with
+`SOURCE_PREFIX -> URL_SUBSTRING`.
+
+What is still unrecoverable is recorded in `MISSING.md`: many 2001 layout images,
+the full-size 2001 screenshots, and the 2001 review/screenshot pages (Wayback
+stored only 404s for them); 393 referenced-but-uncaptured forum threads; and
+login-walled pages. The 41 MB demo is still `r2-pending`.
 
 ## How recovery works (and why it's done this way)
 
@@ -468,5 +522,7 @@ are preserved exactly so internal links keep resolving. They're static HTML
 snapshots now — the `.php` is historical, not executed.
 
 **Where did the CDX index come from?** `tools/cdx/simgolf_domain_cdx.json` is the
-full Wayback capture list for the domain (19,625 captures). Re-pull it with
-`--refresh-cdx`.
+full Wayback capture list for the domain (21,711 captures). Re-pull it with
+`--refresh-cdx`, which pages through the whole index and merges into the cache.
+(The original single-request pull was silently capped at 19,625 captures; see
+PIL-1483 below.)

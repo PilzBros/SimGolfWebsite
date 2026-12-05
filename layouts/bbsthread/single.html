@@ -61,7 +61,7 @@
 							<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="553">
 							<TR VALIGN="top">
 								<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
-								<TD width="478"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">{{ $p.author | htmlEscape }}</FONT></span></TD>
+								<TD width="478"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">{{ if and $p.author_id (index (site.Data.bbs.profiles | default dict) (printf "%v" $p.author_id)) }}<A class="Link" HREF="/bbs/profile/{{ $p.author_id }}.html">{{ $p.author | htmlEscape }}</A>{{ else }}{{ $p.author | htmlEscape }}{{ end }}</FONT></span></TD>
 							</TR>
 							<TR VALIGN="top">
 								<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>

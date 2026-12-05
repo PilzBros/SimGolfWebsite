@@ -7,14 +7,19 @@
   "post_count": 3,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053659",
-  "last_capture": "20060516053659",
+  "last_capture": "20070817203233",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053659",
       "wayback_url": "https://web.archive.org/web/20060516053659id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=fd462546e3cfeb88d5d7889a0573276e&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203233",
+      "wayback_url": "https://web.archive.org/web/20070817203233id_/http://simgolf.ea.com/bbs/messages.php?threadID=fd462546e3cfeb88d5d7889a0573276e&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "I have built an 18 hole course, but I am unable to hold a tournament due to the lack of accuracy holes. What is the best way to address this? Is there a way to know which holes are acceptable and which ones are not?",
       "body_text": "I have built an 18 hole course, but I am unable to hold a tournament due to the lack of accuracy holes. What is the best way to address this? Is there a way to know which holes are acceptable and which ones are not?",
       "first_seen_capture": "20060516053659",
-      "last_seen_capture": "20060516053659",
+      "last_seen_capture": "20070817203233",
       "seen_in_captures": [
-        "20060516053659"
+        "20060516053659",
+        "20070817203233"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "Check your course report. In the accuracy collumn, acceptable holes are highlighted green. The required number of holes are on the left. Take the highest rated holes that are not highlighted, and improve the accuracy by narrowing fairways/greens, or adding bunkers, water, etc.",
       "body_text": "Check your course report. In the accuracy collumn, acceptable holes are highlighted green. The required number of holes are on the left. Take the highest rated holes that are not highlighted, and improve the accuracy by narrowing fairways/greens, or adding bunkers, water, etc.",
       "first_seen_capture": "20060516053659",
-      "last_seen_capture": "20060516053659",
+      "last_seen_capture": "20070817203233",
       "seen_in_captures": [
-        "20060516053659"
+        "20060516053659",
+        "20070817203233"
       ],
       "edited": false,
       "versions": [],
@@ -65,9 +72,10 @@
       "body_html": "Accuracy is the ability to control how and where the ball stops, not where it lands as it says in the manual. Don't confuse this with immagination which means the shape and flight of the shot. \n\n<P>\nPersonally, I would avoid the narrow fairway option as it doesn't look pleasing to the eye and missing the fairway upsets the golfers. Use the shot analysis tool available in the terrain height menu, it's the one on the far right of the V1.3 patched game. This will tell you where a golfer with certain ability can hit the ball so it might be an idea to place a hazard there, but be careful, the idea is to reward good shots but punish bad ones. You will also notice golfers saying that their shot looks easy so this is also a pointer.\n\n<P>\nUsing slopes to improve shot options is a good idea too. Large sand traps (3 squares or more) especially around the greens and on the inside and outside of the bends on doglegs look better and can punish bad shot therefore increasing the need for accuracy.\n\n<P>\nPaul",
       "body_text": "Accuracy is the ability to control how and where the ball stops, not where it lands as it says in the manual. Don't confuse this with immagination which means the shape and flight of the shot. Personally, I would avoid the narrow fairway option as it doesn't look pleasing to the eye and missing the fairway upsets the golfers. Use the shot analysis tool available in the terrain height menu, it's the one on the far right of the V1.3 patched game. This will tell you where a golfer with certain ability can hit the ball so it might be an idea to place a hazard there, but be careful, the idea is to reward good shots but punish bad ones. You will also notice golfers saying that their shot looks easy so this is also a pointer. Using slopes to improve shot options is a good idea too. Large sand traps (3 squares or more) especially around the greens and on the inside and outside of the bends on doglegs look better and can punish bad shot therefore increasing the need for accuracy. Paul",
       "first_seen_capture": "20060516053659",
-      "last_seen_capture": "20060516053659",
+      "last_seen_capture": "20070817203233",
       "seen_in_captures": [
-        "20060516053659"
+        "20060516053659",
+        "20070817203233"
       ],
       "edited": false,
       "versions": [],

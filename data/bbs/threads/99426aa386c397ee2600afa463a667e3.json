@@ -7,9 +7,9 @@
   "post_count": 2,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 2,
+  "capture_count": 3,
   "first_capture": "20060516053650",
-  "last_capture": "20060516055247",
+  "last_capture": "20070817203406",
   "captures": [
     {
       "startRow": "1",
@@ -20,6 +20,11 @@
       "startRow": "26",
       "capture_timestamp": "20060516055247",
       "wayback_url": "https://web.archive.org/web/20060516055247id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=99426aa386c397ee2600afa463a667e3&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203406",
+      "wayback_url": "https://web.archive.org/web/20070817203406id_/http://simgolf.ea.com/bbs/messages.php?threadID=99426aa386c397ee2600afa463a667e3&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -32,10 +37,11 @@
       "body_html": "I have a great course going...but i need more holes for imagination! I can't figure out exactly what the game is looking for. If you know, please e-mail me at <A HREF=\"mailto:wipeout88@comcast.net\">wipeout88@comcast.net</A>. I really need help.......",
       "body_text": "I have a great course going...but i need more holes for imagination! I can't figure out exactly what the game is looking for. If you know, please e-mail me at wipeout88@comcast.net . I really need help.......",
       "first_seen_capture": "20060516053650",
-      "last_seen_capture": "20060516055247",
+      "last_seen_capture": "20070817203406",
       "seen_in_captures": [
         "20060516053650",
-        "20060516055247"
+        "20060516055247",
+        "20070817203406"
       ],
       "edited": false,
       "versions": [],
@@ -52,10 +58,11 @@
       "body_html": "Have a look at the tips in the free unauthorised guide here:<BR>\n<A HREF=\"http://www.simgolfer.co.uk/downloadfiles.html#guide\" TARGET=\"_blank\">http://www.simgolfer.co.uk/downloadfiles.html#guide</A>",
       "body_text": "Have a look at the tips in the free unauthorised guide here: http://www.simgolfer.co.uk/downloadfiles.html#guide",
       "first_seen_capture": "20060516053650",
-      "last_seen_capture": "20060516055247",
+      "last_seen_capture": "20070817203406",
       "seen_in_captures": [
         "20060516053650",
-        "20060516055247"
+        "20060516055247",
+        "20070817203406"
       ],
       "edited": false,
       "versions": [],

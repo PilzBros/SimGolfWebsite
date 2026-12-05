@@ -7,14 +7,19 @@
   "post_count": 2,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053724",
-  "last_capture": "20060516053724",
+  "last_capture": "20070817203035",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053724",
       "wayback_url": "https://web.archive.org/web/20060516053724id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d47ccfd53acae576d508bb3698b87219&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203035",
+      "wayback_url": "https://web.archive.org/web/20070817203035id_/http://simgolf.ea.com/bbs/messages.php?threadID=d47ccfd53acae576d508bb3698b87219&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "Hey,<BR>\nthis is elliot. i need to no how to send a course to the site!! i have a really really good one!!!",
       "body_text": "Hey, this is elliot. i need to no how to send a course to the site!! i have a really really good one!!!",
       "first_seen_capture": "20060516053724",
-      "last_seen_capture": "20060516053724",
+      "last_seen_capture": "20070817203035",
       "seen_in_captures": [
-        "20060516053724"
+        "20060516053724",
+        "20070817203035"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "Go to the Exchange area and click on Upload Course. Good luck, you will need it, The teleporter doesn't work 90% of the time. It will tell you that you have to be product registered even though you are.",
       "body_text": "Go to the Exchange area and click on Upload Course. Good luck, you will need it, The teleporter doesn't work 90% of the time. It will tell you that you have to be product registered even though you are.",
       "first_seen_capture": "20060516053724",
-      "last_seen_capture": "20060516053724",
+      "last_seen_capture": "20070817203035",
       "seen_in_captures": [
-        "20060516053724"
+        "20060516053724",
+        "20070817203035"
       ],
       "edited": false,
       "versions": [],

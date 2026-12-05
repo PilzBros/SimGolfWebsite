@@ -7,14 +7,19 @@
   "post_count": 4,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053325",
-  "last_capture": "20060516053325",
+  "last_capture": "20070727225533",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053325",
       "wayback_url": "https://web.archive.org/web/20060516053325id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=85c815870b4234539c95a82a634dd501&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727225533",
+      "wayback_url": "https://web.archive.org/web/20070727225533id_/http://simgolf.ea.com/bbs/messages.php?threadID=85c815870b4234539c95a82a634dd501&directoryID=65&startRow=1&openItemID=item.65"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "Review some of the games, comics, and maby post some short clips from the show.",
       "body_text": "Review some of the games, comics, and maby post some short clips from the show.",
       "first_seen_capture": "20060516053325",
-      "last_seen_capture": "20060516053325",
+      "last_seen_capture": "20070727225533",
       "seen_in_captures": [
-        "20060516053325"
+        "20060516053325",
+        "20070727225533"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "u should do one based on the simpsons halloween stories. this way their would be 2 horror stories in the exchange.",
       "body_text": "u should do one based on the simpsons halloween stories. this way their would be 2 horror stories in the exchange.",
       "first_seen_capture": "20060516053325",
-      "last_seen_capture": "20060516053325",
+      "last_seen_capture": "20070727225533",
       "seen_in_captures": [
-        "20060516053325"
+        "20060516053325",
+        "20070727225533"
       ],
       "edited": false,
       "versions": [],
@@ -65,9 +72,10 @@
       "body_html": "basically im a simpsons nut, im starting to create a library of simpsons themes\n\n<P>\nsimpsons basic<BR>\nsimpsons trivia 1-3<BR>\nsimpsons moe trivia\n\n<P>\nthats it so far, anyone have any recquests?",
       "body_text": "basically im a simpsons nut, im starting to create a library of simpsons themes simpsons basic simpsons trivia 1-3 simpsons moe trivia thats it so far, anyone have any recquests?",
       "first_seen_capture": "20060516053325",
-      "last_seen_capture": "20060516053325",
+      "last_seen_capture": "20070727225533",
       "seen_in_captures": [
-        "20060516053325"
+        "20060516053325",
+        "20070727225533"
       ],
       "edited": false,
       "versions": [],
@@ -84,9 +92,10 @@
       "body_html": "Ralph Wiggum is a riot!  Incorporate him somehow.  Maybe create a conversation where one of the players talks like Ralph...I dunno.",
       "body_text": "Ralph Wiggum is a riot! Incorporate him somehow. Maybe create a conversation where one of the players talks like Ralph...I dunno.",
       "first_seen_capture": "20060516053325",
-      "last_seen_capture": "20060516053325",
+      "last_seen_capture": "20070727225533",
       "seen_in_captures": [
-        "20060516053325"
+        "20060516053325",
+        "20070727225533"
       ],
       "edited": false,
       "versions": [],

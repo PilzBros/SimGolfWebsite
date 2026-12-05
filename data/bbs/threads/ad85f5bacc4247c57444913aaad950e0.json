@@ -7,9 +7,9 @@
   "post_count": 4,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 2,
+  "capture_count": 3,
   "first_capture": "20060516053417",
-  "last_capture": "20070228202247",
+  "last_capture": "20070708072149",
   "captures": [
     {
       "startRow": "1",
@@ -20,6 +20,11 @@
       "startRow": "1",
       "capture_timestamp": "20070228202247",
       "wayback_url": "https://web.archive.org/web/20070228202247id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=ad85f5bacc4247c57444913aaad950e0&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070708072149",
+      "wayback_url": "https://web.archive.org/web/20070708072149id_/http://simgolf.ea.com/bbs/messages.php?threadID=ad85f5bacc4247c57444913aaad950e0&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -32,10 +37,11 @@
       "body_html": "Im new to sim golf i got it last week and i made a course but everybody hated it so i made a new one which was easier and they hated that too so how do u get the golfers to like the courses plaese help",
       "body_text": "Im new to sim golf i got it last week and i made a course but everybody hated it so i made a new one which was easier and they hated that too so how do u get the golfers to like the courses plaese help",
       "first_seen_capture": "20060516053417",
-      "last_seen_capture": "20070228202247",
+      "last_seen_capture": "20070708072149",
       "seen_in_captures": [
         "20060516053417",
-        "20070228202247"
+        "20070228202247",
+        "20070708072149"
       ],
       "edited": false,
       "versions": [],
@@ -52,10 +58,11 @@
       "body_html": "G'day vixen. The SimGolf community is pretty much gone, although we are trying to start up one last site. As to make a course that people like:\n\n<P>\n - don't place steep slopes<BR>\n - don't make the courses too hard, eg don't make every second tile water<BR>\n - on your first courses, place plenty of fairways and firmfairways, so your golfers are happy at the start of your harder courses<BR>\n - cater for your golfers' needs, place water vendors, snack bars, benches, etc. at appropriate locations\n\n<P>\nHope this helps.",
       "body_text": "G'day vixen. The SimGolf community is pretty much gone, although we are trying to start up one last site. As to make a course that people like: - don't place steep slopes - don't make the courses too hard, eg don't make every second tile water - on your first courses, place plenty of fairways and firmfairways, so your golfers are happy at the start of your harder courses - cater for your golfers' needs, place water vendors, snack bars, benches, etc. at appropriate locations Hope this helps.",
       "first_seen_capture": "20060516053417",
-      "last_seen_capture": "20070228202247",
+      "last_seen_capture": "20070708072149",
       "seen_in_captures": [
         "20060516053417",
-        "20070228202247"
+        "20070228202247",
+        "20070708072149"
       ],
       "edited": false,
       "versions": [],
@@ -72,10 +79,11 @@
       "body_html": "thank you sooooo much ive been stuck for ages",
       "body_text": "thank you sooooo much ive been stuck for ages",
       "first_seen_capture": "20060516053417",
-      "last_seen_capture": "20070228202247",
+      "last_seen_capture": "20070708072149",
       "seen_in_captures": [
         "20060516053417",
-        "20070228202247"
+        "20070228202247",
+        "20070708072149"
       ],
       "edited": false,
       "versions": [],
@@ -92,10 +100,11 @@
       "body_html": "also the right hand side and bottom of of the game screen are white so i can't choose various objects is this my comp or the game???",
       "body_text": "also the right hand side and bottom of of the game screen are white so i can't choose various objects is this my comp or the game???",
       "first_seen_capture": "20060516053417",
-      "last_seen_capture": "20070228202247",
+      "last_seen_capture": "20070708072149",
       "seen_in_captures": [
         "20060516053417",
-        "20070228202247"
+        "20070228202247",
+        "20070708072149"
       ],
       "edited": false,
       "versions": [],

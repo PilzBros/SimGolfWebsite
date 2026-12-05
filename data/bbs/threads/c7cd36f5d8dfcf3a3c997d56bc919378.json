@@ -7,14 +7,19 @@
   "post_count": 4,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053604",
-  "last_capture": "20060516053604",
+  "last_capture": "20070817203214",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053604",
       "wayback_url": "https://web.archive.org/web/20060516053604id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c7cd36f5d8dfcf3a3c997d56bc919378&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203214",
+      "wayback_url": "https://web.archive.org/web/20070817203214id_/http://simgolf.ea.com/bbs/messages.php?threadID=c7cd36f5d8dfcf3a3c997d56bc919378&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "Do you know how much money you need? Because I know a fast way to get money...",
       "body_text": "Do you know how much money you need? Because I know a fast way to get money...",
       "first_seen_capture": "20060516053604",
-      "last_seen_capture": "20060516053604",
+      "last_seen_capture": "20070817203214",
       "seen_in_captures": [
-        "20060516053604"
+        "20060516053604",
+        "20070817203214"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "There are some courses that I've downloaded that have somthing like 10-20 Pagodas and Budhas.  Is there something that I'm missing or are all of those just Happy Endings.",
       "body_text": "There are some courses that I've downloaded that have somthing like 10-20 Pagodas and Budhas. Is there something that I'm missing or are all of those just Happy Endings.",
       "first_seen_capture": "20060516053604",
-      "last_seen_capture": "20060516053604",
+      "last_seen_capture": "20070817203214",
       "seen_in_captures": [
-        "20060516053604"
+        "20060516053604",
+        "20070817203214"
       ],
       "edited": false,
       "versions": [],
@@ -65,9 +72,10 @@
       "body_html": "After you have so much money you can buy all the monuments you want.",
       "body_text": "After you have so much money you can buy all the monuments you want.",
       "first_seen_capture": "20060516053604",
-      "last_seen_capture": "20060516053604",
+      "last_seen_capture": "20070817203214",
       "seen_in_captures": [
-        "20060516053604"
+        "20060516053604",
+        "20070817203214"
       ],
       "edited": false,
       "versions": [],
@@ -84,9 +92,10 @@
       "body_html": "After you have downloaded the patch 1.02 in the download page, you can place as  many as you want.  But they do cost a little more.",
       "body_text": "After you have downloaded the patch 1.02 in the download page, you can place as many as you want. But they do cost a little more.",
       "first_seen_capture": "20060516053604",
-      "last_seen_capture": "20060516053604",
+      "last_seen_capture": "20070817203214",
       "seen_in_captures": [
-        "20060516053604"
+        "20060516053604",
+        "20070817203214"
       ],
       "edited": false,
       "versions": [],

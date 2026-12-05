@@ -1,0 +1,284 @@
+
+		<html>
+		<head>
+			<title>SimGolf BBS - Messages</title> 
+			<link rel="stylesheet" type="text/css" href="/mainstyle.css">
+			<script language="javascript" type="text/javascript">
+			// Global variable(s)
+			var gbPreloadFlag = false;
+			
+			// Change navbar images.  (rollovers)
+			function changeNavbarImages(xsImageName, xsSuffix) {
+				var vsCurSection = "chatbbs";
+				
+				if(xsImageName != vsCurSection && gbPreloadFlag) {
+					document.images[xsImageName].src = "/shared/images/navbar/" + xsImageName + xsSuffix + ".gif";
+				}
+			}
+			
+			// Preload navbar images for rollovers.  This is included in this file because rollovers are used primarily only on
+			// navigation buttons, which every pages has.
+			function preloadImages() {
+				var vaFilenames = new Array( "home", "about", "exchange", "chatbbs", "downloads", "register", "help", "sitemap", "eacom", "eastore");
+				var vsPrefix = "/shared/images/navbar/";
+				var vsSuffix = "over.gif";
+				if (document.images) {
+					for (var i=0; i < vaFilenames.length; i++) {
+						var voTheImage = new Image();
+						voTheImage.src = vsPrefix + vaFilenames[i] + vsSuffix;
+					}
+				}
+				gbPreloadFlag = true;	// Set global variable
+			}
+			function main() {
+				preloadImages();
+							}
+			</script>
+								</head>
+		
+		<body marginheight="2" topmargin="2" marginwidth="4" leftmargin="4" style="margin:2; padding:2" onload="main();" >
+		
+		
+<!-- Begin (top) Toolbar Section [toolbar.php]-->
+<table border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td>
+			<a href="/"><img src="/shared/images/navbar/simgolflogo.gif" border="0" width="188" height="68" alt=""></a></td>
+		<td>
+			<a href="/news/register.php" ONMOUSEOVER="changeNavbarImages('register','over');" ONMOUSEOUT="changeNavbarImages('register','');" ONMOUSEUP="changeNavbarImages('register','');"><img src="/shared/images/navbar/register.gif" border="0" name="register" alt="Register" width="140" height="68"></a></td>
+		<td>
+			<a href="/help/" ONMOUSEOVER="changeNavbarImages('help','over');" ONMOUSEOUT="changeNavbarImages('help','');"><img src="/shared/images/navbar/help.gif" border="0" name="help" alt="Help" width="84" height="68"></a></td>
+		<td>
+			<a href="/sitemap/" ONMOUSEOVER="changeNavbarImages('sitemap','over');" ONMOUSEOUT="changeNavbarImages('sitemap','');"><img src="/shared/images/navbar/sitemap.gif" border="0" name="sitemap" alt="Site Map" width="106" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com" target="_blank" ONMOUSEOVER="changeNavbarImages('eacom','over');" ONMOUSEOUT="changeNavbarImages('eacom','');" ONMOUSEUP="changeNavbarImages('eacom','');"><img src="/shared/images/navbar/eacom.gif" border="0" name="eacom" alt="EA.com" width="96" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com/storeEntry.jsp?sSku=14349&sDestinationURL=DETAIL&sEntryPoint=EXPSITE" target="_blank" ONMOUSEOVER="changeNavbarImages('eastore','over');" ONMOUSEOUT="changeNavbarImages('eastore','');" ONMOUSEUP="changeNavbarImages('eastore','');"><img src="/shared/images/navbar/eastore.gif" border="0" name="eastore" alt="EA Store" width="136" height="68"></a></td>
+	</tr>
+</table>
+<!-- End (top) Toolbar Section -->
+		
+		<table width="764" border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td width="163"><img src="/shared/images/spacer.gif" alt="" width="163" height="1"></td>
+			<td width="600"><img src="/shared/images/spacer.gif" alt="" width="600" height="1"></td>
+			<td width="1"><img src="/shared/images/spacer.gif" alt="" width="1" height="1"></td>
+		</tr>
+		<tr>
+			<td valign="top" rowspan="2">
+		
+		<!-- Begin Navbar Section [navbar.php] -->
+
+			<!-- HOME BUTTON -->
+			<a href="/" ONMOUSEOVER="changeNavbarImages('home','over');"  onmouseout="changeNavbarImages('home','');"><img src="/shared/images/navbar/home.gif" border="0" name="home" alt="Home" width="145" height="66"></a><br>
+
+			<!-- ABOUT BUTTON -->
+			<a href="/about/" ONMOUSEOVER="changeNavbarImages('about','over');" onmouseout="changeNavbarImages('about','');"><img src="/shared/images/navbar/about.gif" border="0" name="about" alt="About" width="145" height="60"></a><br>
+
+			<!-- exchange BUTTON -->
+			<a href="/exchange/" ONMOUSEOVER="changeNavbarImages('exchange','over');"  onmouseout="changeNavbarImages('exchange','');"><img src="/shared/images/navbar/exchange.gif" border="0" name="exchange" alt="Exchange" width="145" height="55"></a><br>
+
+			<!-- chatbbs BUTTON -->
+			<a href="/chatbbs/" ONMOUSEOVER="changeNavbarImages('chatbbs','over');"  onmouseout="changeNavbarImages('chatbbs','');"><img src="/shared/images/navbar/chatbbsdown.gif" border="0" name="chatbbs" alt="Chat/BBS" width="145" height="52"></a><br>
+
+			<!-- downloads BUTTON -->
+			<a href="/dloads/" ONMOUSEOVER="changeNavbarImages('downloads','over');"  onmouseout="changeNavbarImages('downloads','');"><img src="/shared/images/navbar/downloads.gif" border="0" name="downloads" alt="Downloads" width="145" height="75"></a><br>
+
+			<!-- firaxis logo -->
+			<a href="http://www.firaxis.com" target="_blank"><img src="/shared/images/navbar/firaxislogo.gif" border="0" alt="Firaxis" width="145" height="64"></a><br>
+
+			<!-- maxis logo -->
+			<a href="http://www.maxis.com" target="_blank"><img src="/shared/images/navbar/maxislogo.gif" border="0" alt="Maxis" width="145" height="64"></a><br>
+
+		<!-- End Navbar Section -->
+
+			</td>
+			<td valign="top" align="center">
+				<!-- Begin Banner Section -->
+				<table border="0" cellspacing="0" cellpadding="0">
+				<tr>
+					<td>
+						<script language="JavaScript1.1" src="/images_common/bannerad_1of2.js"></script>
+					</td>
+					<td><img src="/shared/images/banner/rightbanner.gif" alt="" width="6" height="60" border="0"></td>
+				</tr>
+				<tr>
+					<td valign="top" colspan=2><img src="/shared/images/banner/bottombanner.gif" alt="" width="474" height="6" border="0"></td>
+				</tr>
+				</table>
+				<!-- End Banner Section -->
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="76"></td>
+		</tr>
+		<tr>
+			<td valign="top" align="left">
+		
+<table width="580" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td width="430">
+		<font face="Arial, Helvetica, Sans-serif" size="2">
+		<span class="Title">SimGolf BBS - Messages</span>
+		</font>
+		</td>
+		
+		<td width="150" align="right" valign="top" nowrap><A HREF="search.php?&openItemID=item.64" TARGET="_self"><IMG SRC="images/icon_search.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP">Search the Forum</A></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+		<A HREF="start.php?&openItemID=item.64&startRow=1">Start page</A> &gt; <A HREF="start.php?&openItemID=item.64&startRow=1#69e6c36889d17fdf3e0ca5d3bd4197b6">Course Designers Corner</A> &gt; "SGA Rating"		</td>
+	</tr>
+</table>
+
+<p>		<a name="bbsTop"></a>
+		
+<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="#c2fcf08bde9326b9588623b053b137da" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="565" COLSPAN="2" class="wrap" style="width: 565px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 565;display: block;"><A class="Link" HREF="#c2fcf08bde9326b9588623b053b137da" TARGET="_self">SGA Rating</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR class="stats">Read 1355 times</NOBR> <NOBR>(lackoftalent)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Mar-12-03 10:10 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20"><IMG SRC="images/icon_tree_end.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="#a99e353cfecdaa95656ab2e855d89426" TARGET="_self"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545"  class="wrap" style="width: 545px; word-wrap: break-word;"><span style="font-family: Arial, Helvetica, Sans-serif;font-size: 12px; width: 545;display: block;"><A class="Link" HREF="#a99e353cfecdaa95656ab2e855d89426" TARGET="_self">Make sure that you design from the start with the goal of getting the 90/100 or above...</A>  <FONT FACE="Arial, Helvetica, Sans-serif" SIZE="1"><span class="detailText"><NOBR>(Rybolton)</NOBR></span> <FONT COLOR="#000000"><span class="detailText"><NOBR>Apr-12-03 07:46 AM PDT</NOBR></span></FONT></FONT></span></TD></TR>
+</TABLE>				<P>
+	<P>
+	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20" VALIGN="top"><A NAME="c2fcf08bde9326b9588623b053b137da"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="553">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="428"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=7101628&threadID=69e6c36889d17fdf3e0ca5d3bd4197b6&directoryID=64&startRow=1">lackoftalent</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=7101628&threadID=69e6c36889d17fdf3e0ca5d3bd4197b6&directoryID=64&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Mar-12-03 10:10 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:403px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">SGA Rating </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="559" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 553;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:553;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										What's the best way after you have made 18 holes to get the SGA rating over 90 to get the Grand Slam?? Any tips										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<P>	
+	<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+		<TR>
+			<TD WIDTH="20"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="1" BORDER="0" ALIGN="TOP"></TD><TD WIDTH="20" VALIGN="top"><A NAME="a99e353cfecdaa95656ab2e855d89426"><IMG SRC="images/icon_message.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP" VSPACE="6"></A></TD>
+			<TD>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+								<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="3" width="533">
+								<TR VALIGN="top">
+									<TD width="75"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Author:&nbsp;</B></FONT></TD>
+									<TD width="408"><span class="bbsmessagehead"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=5951959&threadID=69e6c36889d17fdf3e0ca5d3bd4197b6&directoryID=64&startRow=1">Rybolton</a></FONT><span></TD>
+									<TD width="50" rowspan="3" align="center">
+											<span class="bbsmessagehead"><a href="profile.php?&openItemID=item.64&mode=view&bbs_user_id_profile=5951959&threadID=69e6c36889d17fdf3e0ca5d3bd4197b6&directoryID=64&startRow=1">Profile</a></span>
+									</TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Date:&nbsp;</B></FONT></TD>
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#000000">Apr-12-03 07:46 AM PDT</FONT></FONT></TD>
+								</TR>
+								<TR VALIGN="top">
+									<TD><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>Subject:&nbsp;</B></FONT></TD>
+									<TD><div class="wrap" style="width:383px;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Re: SGA Rating </FONT></div></TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+						<TR>
+						<TD WIDTH="539" BGCOLOR="#FFFEE6">
+							<TABLE WIDTH="100%" BORDER="0" CELLSPACING="0" CELLPADDING="3" class="bbsborder">
+								<TR>
+									<TD STYLE="word-wrap: break-word; width: 533;overflow:hidden;" BGCOLOR="#FFFFFF">
+										<br>
+										<div class="wrap bbslink" style="width:533;position:relative;word-wrap: break-word;overflow: hidden;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+										Make sure that you design from the start with the goal of getting the 90/100 or above rating.  Holes with variety is a difficult thing to accomplish if you don't plan ahead.  I gave the following tips to a friend of mine who is new to the game.
+
+<P>
+Building a hole:<BR>
+ <BR>
+I usually consult my course report before I build the next hole.  I decide what I need to build next by looking at what I have just built.  I look at hole direction, hole designation, par, and skills.  Then I place the tee close to the green of the last hole and then build what I need next.  I try not to repeat the direction of holes much at all and mix up the par regularly.  I then place the green for that hole and look at the distance.  It is displayed in white above the green.  Along with the par.  This information will most likely change as you place fairway trees hazards and such.  Just because you have the tee and green built, doesn't mean that you have to open the hole.  I tweak the hole and decide how I want the hole played.  In depth tools are available for your use.  Press the "." or "/" key from any point on your hole to display some random results of players shots.  These help you design for each skill to build your course better.  You want to always design so that the golfers with all skills score birdies (1 under par for a hole) while all the others score a bogey.  Incidentally your golfers are identifiable by the clothes that they wear.  Women lack length, men with shorts have no imagination, men with high socks, have no accuracy and men with long pants have all three.  The score differential between the golfers who lack a skill and the golfer with all skills determines the holes skill ratings.										</FONT></div>
+									</TD>
+								</TR>
+							</TABLE>
+						</TD>
+					</TR>
+					<TR>
+						<TD BGCOLOR="#FFFEE6">
+							<FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+								</FONT>
+						</TD>
+					</TR>
+				</TABLE>
+				</TD>
+		</TR>
+	</TABLE>
+	<p>
+<A HREF="start.php?&openItemID=item.64&startRow=1">Start page</A> &gt; <A HREF="start.php?&openItemID=item.64&startRow=1#69e6c36889d17fdf3e0ca5d3bd4197b6">Course Designers Corner</A> &gt; "SGA Rating"
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="400"></td> <!-- Needed for Mac Netscape <=4.7 to align the content to the top. -->
+		</tr>
+		</table>
+		
+		<p>
+		<table cellspacing="0" cellpadding="0" border="0" width="763">
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center">
+				<a href="http://www.simcity.com" target="_blank"><img src="/shared/images/footer/simcitylogo.gif" alt="SimCity" hspace="5" vspace="0" border="0" width="97" height="33"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.thesims.com" target="_blank"><img src="/shared/images/footer/thesims.gif" alt="The Sims" hspace="5" vspace="0" border="0" width="85" height="43"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.simthemepark.com" target="_blank"><img src="/shared/images/footer/simthemepark.gif" alt="Sim Theme Park" hspace="5" vspace="0" border="0" width="85" height="29"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://simcoaster.ea.com" target="_blank"><img src="/shared/images/footer/simcoaster.jpg" alt="Sim Coaster" hspace="5" vspace="0" border="0" width="93" height="30"></a>
+			</td>
+		</tr>
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center" valign="middle">
+				<a href="http://www.esrb.com" target="_blank"><img src="/shared/images/footer/esrbe.gif" hspace="5" vspace="0" border="0" width="48" height="68" alt="Comic Mischief, Gambling"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><img src="/shared/images/footer/priv.jpg" alt="Privacy Policy" hspace="5" vspace="0" border="0" width="116" height="43"></a>
+			</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td align="center">			
+			<!-- Begin Copyright [copyright.php] -->
+			<a href="http://www.ea.com/global/legal/legalnotice.jsp" target="_blank"><span class="FinePrint">&copy 2002 Electronic Arts Inc. All rights reserved</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/tos.jsp" target="_blank"><span class="FinePrint">Terms of Service</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><span class="FinePrint">Privacy Policy</span></a>			
+			<!-- End Copyright -->
+</td>
+		</tr>
+		</table>
+		
+		<script language="JavaScript1.1" src="/images_common/bannerad_2of2.js"></script>
+		</body>
+		</html>
+		

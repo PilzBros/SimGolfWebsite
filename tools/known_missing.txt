@@ -4,14 +4,14 @@
 # prose record lives in MISSING.md. One URL substring per line; '#' starts a comment.
 #
 # Add nothing here to "make the check pass" — only entries that are real, verified,
-# and documented losses. If an entry stops matching any link, linkcheck flags it as
-# stale so this file can't silently rot.
+# and documented losses. A line may be scoped to source pages with
+# `SOURCE_PREFIX -> URL_SUBSTRING` (PIL-1483).
 
 # --- Forum emoticons never captured by the Wayback Machine -------------------
-# Posts used these EA emoticons, but they are absent from all 19,625 domain
-# captures in the CDX index (only icon_emot_happy.gif and icon_emot_sad.gif were
-# ever archived). The <img> references are preserved as written; the GIFs are lost.
-/bbs/images/icon_emot_wink.gif
+# Posts used this EA emoticon, but it is absent from all 21,711 domain captures in
+# the full (paged) CDX index. icon_emot_wink.gif, listed here before PIL-1483, was
+# found in the full index and is now recovered. The <img> reference is preserved
+# as written; the GIF is lost.
 /bbs/images/icon_emot_tongue.gif
 
 # --- Chat board (/chatbbs) landing never recovered ---------------------------
@@ -47,37 +47,33 @@ SimGolfDemo.exe
 
 # Course detail pages referenced by a listing's first page but
 # never captured by Wayback (no 200 in the CDX index; absent from
-# data/exchange/courses.json). 87 pages:
+# data/exchange/courses.json). 68 pages:
 /detail/1021.html
 /detail/108.html
 /detail/11.html
 /detail/119.html
 /detail/127.html
 /detail/1407.html
-/detail/1408.html
 /detail/1423.html
-/detail/143.html
 /detail/15427.html
 /detail/15429.html
 /detail/15554.html
 /detail/16014.html
-/detail/16054.html
-/detail/16075.html
+/detail/16074.html
+/detail/16094.html
+/detail/16095.html
 /detail/16114.html
+/detail/16134.html
 /detail/16154.html
-/detail/16555.html
+/detail/16174.html
 /detail/16634.html
-/detail/16654.html
 /detail/1741.html
 /detail/17435.html
 /detail/175.html
-/detail/17534.html
-/detail/17574.html
 /detail/17735.html
 /detail/17755.html
 /detail/17796.html
 /detail/18119.html
-/detail/1881.html
 /detail/211.html
 /detail/213.html
 /detail/2141.html
@@ -86,12 +82,9 @@ SimGolfDemo.exe
 /detail/2941.html
 /detail/3041.html
 /detail/305.html
-/detail/3141.html
 /detail/3182.html
-/detail/3241.html
 /detail/342.html
 /detail/3628.html
-/detail/3961.html
 /detail/4.html
 /detail/40.html
 /detail/4483.html
@@ -101,36 +94,24 @@ SimGolfDemo.exe
 /detail/4666.html
 /detail/4667.html
 /detail/485.html
-/detail/5064.html
-/detail/5065.html
-/detail/5066.html
-/detail/5084.html
 /detail/5104.html
 /detail/5383.html
 /detail/5448.html
 /detail/5903.html
-/detail/603.html
 /detail/65.html
-/detail/6783.html
-/detail/6823.html
+/detail/6745.html
 /detail/7043.html
 /detail/7063.html
-/detail/7103.html
 /detail/7163.html
 /detail/7164.html
-/detail/7244.html
 /detail/7807.html
 /detail/789.html
 /detail/790.html
 /detail/7905.html
 /detail/8344.html
 /detail/8543.html
-/detail/8708.html
 /detail/8883.html
-/detail/8904.html
-/detail/8943.html
 /detail/8963.html
-/detail/8964.html
 /detail/9592.html
 /detail/9594.html
 /detail/9729.html
@@ -141,3 +122,46 @@ SimGolfDemo.exe
 images/global/blue.gif
 
 # exchange-generated:end >>>
+
+# --- 2001 pre-launch site: never archived (PIL-1483) -------------------------
+# The 2001 pages (restored at /features.html, /sid.html, /demo.html, /news.html,
+# /index-2001.html, /screenshots/, /chatlogs/ ... and their /history/ versions)
+# link to pages and images the Wayback Machine never stored: each is absent from
+# the full CDX index or only ever returned 404/302. Verified per-URL.
+images/template_r1_c1.gif
+images/template_r1_c5.gif
+images/template_r3_c1.gif
+images/template_r3_c2.gif
+images/template_r3_c4.gif
+images/template_r9_c4.gif
+images/contentbox_bottom.gif
+images/corner_lr.gif
+images/corner_ur.gif
+images/othersimgames.gif
+images/EIcon.jpg
+images/e_interactive.jpg
+images/aboutsid.gif
+images/downloadthedemo.gif
+images/firaxisthemepack.gif
+../images/shot1.jpg
+../images/shot2_sm.jpg
+../images/shot4.jpg
+../images/shot5.jpg
+../images/shot7.jpg
+../images/shot8.jpg
+reviews.html
+screenshots.html
+sid_quotes.html
+pressrelease_golfships.html
+index2.html
+downloads/Fansite%20Kit.zip
+downloads/SimGolf_FiraxisThemePack.zip
+downloads/Sid%20Meier%27s%20SimGolf%20DEMO.exe
+
+# --- Old page versions with links that were already broken (PIL-1483) -------
+# Early /news/news_old.php captures linked "dloads/", "help/patch2.php" and
+# "news/fansites.php" relative to /news/, which 404ed on the live site too
+# (/news/dloads/ and /news/help/patch2.php are 404 in every capture).
+history/news-news_old_php/ -> dloads/
+history/news-news_old_php/ -> help/patch2.php
+history/news-news_old_php/ -> news/fansites.php

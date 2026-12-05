@@ -7,14 +7,19 @@
   "post_count": 1,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053736",
-  "last_capture": "20060516053736",
+  "last_capture": "20070817203333",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053736",
       "wayback_url": "https://web.archive.org/web/20060516053736id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=193643ffd4b2af03079d2439ff7bed6e&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203333",
+      "wayback_url": "https://web.archive.org/web/20070817203333id_/http://simgolf.ea.com/bbs/messages.php?threadID=193643ffd4b2af03079d2439ff7bed6e&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "McCarthy Graphics has begun the WEC 2.0 project, the fiscal starter Westwood course is in the newest exchange right now, but that's a test dummy to see if others like are style, well mine considering i own the company, but Westwood Elite 2.0 will use the \"whole\" terrain and stress the game's golf engine to the max with drops,plots, Chicanes, and are famous three-level Cliff Drop......It's worth the wait, trust me, me myself and my fellow designers will pain-stakingly scour the course for any problems and mistakes to provide you the best possible gaming (golfing) experience. Thank You : Shaun McCarthy, Lead Designer",
       "body_text": "McCarthy Graphics has begun the WEC 2.0 project, the fiscal starter Westwood course is in the newest exchange right now, but that's a test dummy to see if others like are style, well mine considering i own the company, but Westwood Elite 2.0 will use the \"whole\" terrain and stress the game's golf engine to the max with drops,plots, Chicanes, and are famous three-level Cliff Drop......It's worth the wait, trust me, me myself and my fellow designers will pain-stakingly scour the course for any problems and mistakes to provide you the best possible gaming (golfing) experience. Thank You : Shaun McCarthy, Lead Designer",
       "first_seen_capture": "20060516053736",
-      "last_seen_capture": "20060516053736",
+      "last_seen_capture": "20070817203333",
       "seen_in_captures": [
-        "20060516053736"
+        "20060516053736",
+        "20070817203333"
       ],
       "edited": false,
       "versions": [],

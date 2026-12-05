@@ -15,3 +15,6 @@ __pycache__/
 tools/.finalize.lock/
 tools/.finalize.done
 tools/finalize.log
+
+# PIL-1483 recover_extras.py history fetch cache (transient)
+tools/.history_cache/

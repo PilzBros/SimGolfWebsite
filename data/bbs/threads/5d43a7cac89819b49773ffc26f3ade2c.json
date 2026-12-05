@@ -7,9 +7,9 @@
   "post_count": 17,
   "deleted_count": 0,
   "edited_count": 1,
-  "capture_count": 4,
+  "capture_count": 5,
   "first_capture": "20060516053501",
-  "last_capture": "20070323030540",
+  "last_capture": "20070727225241",
   "captures": [
     {
       "startRow": "1",
@@ -30,6 +30,11 @@
       "startRow": "1",
       "capture_timestamp": "20070323030540",
       "wayback_url": "https://web.archive.org/web/20070323030540id_/http://simgolf.ea.com:80/bbs/messages.php?&openItemID=item.63&threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727225241",
+      "wayback_url": "https://web.archive.org/web/20070727225241id_/http://simgolf.ea.com/bbs/messages.php?threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -42,12 +47,13 @@
       "body_html": "Yep!  Still hoping for an update.  What astounds me is why do the powers-that-be keep up this website?",
       "body_text": "Yep! Still hoping for an update. What astounds me is why do the powers-that-be keep up this website?",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -64,12 +70,13 @@
       "body_html": "Oh, and DickPierce, they have to keep a website up for a certain amount of time until the game loses support and stops being manufactured. I remember for the Maxis website (<A HREF=\"http://www.maxis.com)\" TARGET=\"_blank\">http://www.maxis.com)</A> , you were able to get cheats and hints for their old games. Not once the Sims came out in popularity. Weeel, it's a pity completely. Look at the sections. Most are 0 and this one's 2. <BR>\ncopter<BR>\ncopter",
       "body_text": "Oh, and DickPierce, they have to keep a website up for a certain amount of time until the game loses support and stops being manufactured. I remember for the Maxis website ( http://www.maxis.com) , you were able to get cheats and hints for their old games. Not once the Sims came out in popularity. Weeel, it's a pity completely. Look at the sections. Most are 0 and this one's 2. copter copter",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": true,
       "versions": [
@@ -109,12 +116,13 @@
       "body_html": "Ok. There still a few people left. And the ideas are good. Three people now.<BR>\ncopter",
       "body_text": "Ok. There still a few people left. And the ideas are good. Three people now. copter",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -131,12 +139,13 @@
       "body_html": "Well, the game is in the discount bin in many stores already.  There is no support for it by the makers, and most people playing this game have moved on to other things.",
       "body_text": "Well, the game is in the discount bin in many stores already. There is no support for it by the makers, and most people playing this game have moved on to other things.",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -153,12 +162,13 @@
       "body_html": "yeah. I noticed that. SImGolf was for sale at the electronics and computer store yesterday for twenty dollars (Australian-Thats $10 american). Yeah, your're right, it doesn't seem as though there is any support. The only way you get tech. help is by email to EA. <BR>\nWell, this game is done for. Sid Meirs moved onto new things and so has the rest of the gaming world. <BR>\nWell, nice to talk to you! <IMG SRC=\"images/icon_emot_happy.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\"><BR>\ncopter",
       "body_text": "yeah. I noticed that. SImGolf was for sale at the electronics and computer store yesterday for twenty dollars (Australian-Thats $10 american). Yeah, your're right, it doesn't seem as though there is any support. The only way you get tech. help is by email to EA. Well, this game is done for. Sid Meirs moved onto new things and so has the rest of the gaming world. Well, nice to talk to you! copter",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -175,12 +185,13 @@
       "body_html": "And Here We have it !!! The results. It was not good. Overall, there were four different people here, me, dickpierce, gregez and rybolton. Thanks for taking part all of you. Conclusion: For the remaining ones, it might be worth it but on a long term side of things, no. <BR>\nWeeeeeeel, Thanks again!<BR>\ncopter",
       "body_text": "And Here We have it !!! The results. It was not good. Overall, there were four different people here, me, dickpierce, gregez and rybolton. Thanks for taking part all of you. Conclusion: For the remaining ones, it might be worth it but on a long term side of things, no. Weeeeeeel, Thanks again! copter",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -197,12 +208,13 @@
       "body_html": "I'm a new user.  In fact, this is my first post to the boards.  I just picked up the game 2 days ago (in the bargain bin,) and haven't been able to get away from the computer since.  I'm just upset that I'm finding the game on its decline.  However, with the bargain bin status, I hope and I'm sure that there will be new users coming on here, just like me, and hopefully the boards will thrive.",
       "body_text": "I'm a new user. In fact, this is my first post to the boards. I just picked up the game 2 days ago (in the bargain bin,) and haven't been able to get away from the computer since. I'm just upset that I'm finding the game on its decline. However, with the bargain bin status, I hope and I'm sure that there will be new users coming on here, just like me, and hopefully the boards will thrive.",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -219,12 +231,13 @@
       "body_html": "I hope so too! Well anyone, tell your friends!!<BR>\ncopter",
       "body_text": "I hope so too! Well anyone, tell your friends!! copter",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -241,12 +254,13 @@
       "body_html": "this is a waste i hate you all go burn in hell",
       "body_text": "this is a waste i hate you all go burn in hell",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -263,12 +277,13 @@
       "body_html": "Shut up.<BR>\ncopter",
       "body_text": "Shut up. copter",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -285,12 +300,13 @@
       "body_html": "New user here too ... just starting my 2nd course (after a 3am stint). Having some fun for sure ...",
       "body_text": "New user here too ... just starting my 2nd course (after a 3am stint). Having some fun for sure ...",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -307,12 +323,13 @@
       "body_html": "Newbie here.... was the best $10 I've spent in a long time.  Having fun with this game",
       "body_text": "Newbie here.... was the best $10 I've spent in a long time. Having fun with this game",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -329,12 +346,13 @@
       "body_html": "Good work to both of you! You guys might just keep this community alive, though not too many people are here now. Thanks both of you!<IMG SRC=\"images/icon_emot_wink.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\"><BR>\ncopter <IMG SRC=\"images/icon_emot_happy.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">",
       "body_text": "Good work to both of you! You guys might just keep this community alive, though not too many people are here now. Thanks both of you! copter",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -351,12 +369,13 @@
       "body_html": "This game is king I love it. It was in a 4 pack of Sim's game for $20 us but I got it for the other games and I don't play the other game only Sid. If they tried to relaunch this game as a Sim's game it would come back to <A HREF=\"mailto:life.thetaynors@earthlink.net\">life.thetaynors@earthlink.net</A>",
       "body_text": "This game is king I love it. It was in a 4 pack of Sim's game for $20 us but I got it for the other games and I don't play the other game only Sid. If they tried to relaunch this game as a Sim's game it would come back to life.thetaynors@earthlink.net",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -373,12 +392,13 @@
       "body_html": "Does anyone visit here or post?? I was wondering. Just reply and we'll do a tally and see if theres any point having a BBS anymore.<BR>\ncopter",
       "body_text": "Does anyone visit here or post?? I was wondering. Just reply and we'll do a tally and see if theres any point having a BBS anymore. copter",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -395,12 +415,13 @@
       "body_html": "G'day. Maybe if there was a programmer out there that was willing, they could make their own SimGolf. It would never be as good as Firaxis (they're a commercial company and have a whole team), but at least they could add requests by the fans.",
       "body_text": "G'day. Maybe if there was a programmer out there that was willing, they could make their own SimGolf. It would never be as good as Firaxis (they're a commercial company and have a whole team), but at least they could add requests by the fans.",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],
@@ -417,12 +438,13 @@
       "body_html": "I check it for new posts every now and then.",
       "body_text": "I check it for new posts every now and then.",
       "first_seen_capture": "20060516053501",
-      "last_seen_capture": "20070323030540",
+      "last_seen_capture": "20070727225241",
       "seen_in_captures": [
         "20060516053501",
         "20070228202237",
         "20070322064711",
-        "20070323030540"
+        "20070323030540",
+        "20070727225241"
       ],
       "edited": false,
       "versions": [],

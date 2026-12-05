@@ -7,9 +7,9 @@
   "post_count": 2,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 3,
+  "capture_count": 4,
   "first_capture": "20060516053336",
-  "last_capture": "20070302054519",
+  "last_capture": "20070708072013",
   "captures": [
     {
       "startRow": "1",
@@ -25,6 +25,11 @@
       "startRow": "1",
       "capture_timestamp": "20070302054519",
       "wayback_url": "https://web.archive.org/web/20070302054519id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=a783e18e863d81f5a091bd11baf9fdc4&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070708072013",
+      "wayback_url": "https://web.archive.org/web/20070708072013id_/http://simgolf.ea.com/bbs/messages.php?threadID=a783e18e863d81f5a091bd11baf9fdc4&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -37,11 +42,12 @@
       "body_html": "What about a Sim golf upgrade to include weather conditions, more locations to design courses, custom design golf carts. Would this not inject new life to an already great game and give us more to play with?",
       "body_text": "What about a Sim golf upgrade to include weather conditions, more locations to design courses, custom design golf carts. Would this not inject new life to an already great game and give us more to play with?",
       "first_seen_capture": "20060516053336",
-      "last_seen_capture": "20070302054519",
+      "last_seen_capture": "20070708072013",
       "seen_in_captures": [
         "20060516053336",
         "20060516054859",
-        "20070302054519"
+        "20070302054519",
+        "20070708072013"
       ],
       "edited": false,
       "versions": [],
@@ -58,11 +64,12 @@
       "body_html": "It would but you'll have to bug Firaxis about it.",
       "body_text": "It would but you'll have to bug Firaxis about it.",
       "first_seen_capture": "20060516053336",
-      "last_seen_capture": "20070302054519",
+      "last_seen_capture": "20070708072013",
       "seen_in_captures": [
         "20060516053336",
         "20060516054859",
-        "20070302054519"
+        "20070302054519",
+        "20070708072013"
       ],
       "edited": false,
       "versions": [],

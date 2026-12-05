@@ -7,14 +7,19 @@
   "post_count": 2,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053646",
-  "last_capture": "20060516053646",
+  "last_capture": "20070817203129",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053646",
       "wayback_url": "https://web.archive.org/web/20060516053646id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=e14ec7461dbff09ed8446fb8cc3e719d&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203129",
+      "wayback_url": "https://web.archive.org/web/20070817203129id_/http://simgolf.ea.com/bbs/messages.php?threadID=e14ec7461dbff09ed8446fb8cc3e719d&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "- how to make a classic hole ?<BR>\n- how to play a grand slam course ?",
       "body_text": "- how to make a classic hole ? - how to play a grand slam course ?",
       "first_seen_capture": "20060516053646",
-      "last_seen_capture": "20060516053646",
+      "last_seen_capture": "20070817203129",
       "seen_in_captures": [
-        "20060516053646"
+        "20060516053646",
+        "20070817203129"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "All is revealed in the free guide at <A HREF=\"http://www.simgolfer.co.uk/downloadfiles.html#guide\" TARGET=\"_blank\">http://www.simgolfer.co.uk/downloadfiles.html#guide</A>\n\n<P>\nHTH - Simjez",
       "body_text": "All is revealed in the free guide at http://www.simgolfer.co.uk/downloadfiles.html#guide HTH - Simjez",
       "first_seen_capture": "20060516053646",
-      "last_seen_capture": "20060516053646",
+      "last_seen_capture": "20070817203129",
       "seen_in_captures": [
-        "20060516053646"
+        "20060516053646",
+        "20070817203129"
       ],
       "edited": false,
       "versions": [],

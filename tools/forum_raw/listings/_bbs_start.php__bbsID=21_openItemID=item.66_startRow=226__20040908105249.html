@@ -1,0 +1,234 @@
+
+		<html>
+		<head>
+			<title>SimGolf BBS - Start page</title> 
+			<link rel="stylesheet" type="text/css" href="/mainstyle.css">
+			<script language="javascript" type="text/javascript">
+			// Global variable(s)
+			var gbPreloadFlag = false;
+			
+			// Change navbar images.  (rollovers)
+			function changeNavbarImages(xsImageName, xsSuffix) {
+				var vsCurSection = "chatbbs";
+				
+				if(xsImageName != vsCurSection && gbPreloadFlag) {
+					document.images[xsImageName].src = "/shared/images/navbar/" + xsImageName + xsSuffix + ".gif";
+				}
+			}
+			
+			// Preload navbar images for rollovers.  This is included in this file because rollovers are used primarily only on
+			// navigation buttons, which every pages has.
+			function preloadImages() {
+				var vaFilenames = new Array( "home", "about", "exchange", "chatbbs", "downloads", "register", "help", "sitemap", "eacom", "eastore");
+				var vsPrefix = "/shared/images/navbar/";
+				var vsSuffix = "over.gif";
+				if (document.images) {
+					for (var i=0; i < vaFilenames.length; i++) {
+						var voTheImage = new Image();
+						voTheImage.src = vsPrefix + vaFilenames[i] + vsSuffix;
+					}
+				}
+				gbPreloadFlag = true;	// Set global variable
+			}
+			function main() {
+				preloadImages();
+							}
+			</script>
+								</head>
+		
+		<body marginheight="2" topmargin="2" marginwidth="4" leftmargin="4" style="margin:2; padding:2" onload="main();" >
+		
+		
+<!-- Begin (top) Toolbar Section [toolbar.php]-->
+<table border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td>
+			<a href="/"><img src="/shared/images/navbar/simgolflogo.gif" border="0" width="188" height="68" alt=""></a></td>
+		<td>
+			<a href="/news/register.php" ONMOUSEOVER="changeNavbarImages('register','over');" ONMOUSEOUT="changeNavbarImages('register','');" ONMOUSEUP="changeNavbarImages('register','');"><img src="/shared/images/navbar/register.gif" border="0" name="register" alt="Register" width="140" height="68"></a></td>
+		<td>
+			<a href="/help/" ONMOUSEOVER="changeNavbarImages('help','over');" ONMOUSEOUT="changeNavbarImages('help','');"><img src="/shared/images/navbar/help.gif" border="0" name="help" alt="Help" width="84" height="68"></a></td>
+		<td>
+			<a href="/sitemap/" ONMOUSEOVER="changeNavbarImages('sitemap','over');" ONMOUSEOUT="changeNavbarImages('sitemap','');"><img src="/shared/images/navbar/sitemap.gif" border="0" name="sitemap" alt="Site Map" width="106" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com" target="_blank" ONMOUSEOVER="changeNavbarImages('eacom','over');" ONMOUSEOUT="changeNavbarImages('eacom','');" ONMOUSEUP="changeNavbarImages('eacom','');"><img src="/shared/images/navbar/eacom.gif" border="0" name="eacom" alt="EA.com" width="96" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com/storeEntry.jsp?sSku=14349&sDestinationURL=DETAIL&sEntryPoint=EXPSITE" target="_blank" ONMOUSEOVER="changeNavbarImages('eastore','over');" ONMOUSEOUT="changeNavbarImages('eastore','');" ONMOUSEUP="changeNavbarImages('eastore','');"><img src="/shared/images/navbar/eastore.gif" border="0" name="eastore" alt="EA Store" width="136" height="68"></a></td>
+	</tr>
+</table>
+<!-- End (top) Toolbar Section -->
+		
+		<table width="764" border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td width="163"><img src="/shared/images/spacer.gif" alt="" width="163" height="1"></td>
+			<td width="600"><img src="/shared/images/spacer.gif" alt="" width="600" height="1"></td>
+			<td width="1"><img src="/shared/images/spacer.gif" alt="" width="1" height="1"></td>
+		</tr>
+		<tr>
+			<td valign="top" rowspan="2">
+		
+		<!-- Begin Navbar Section [navbar.php] -->
+
+			<!-- HOME BUTTON -->
+			<a href="/" ONMOUSEOVER="changeNavbarImages('home','over');"  onmouseout="changeNavbarImages('home','');"><img src="/shared/images/navbar/home.gif" border="0" name="home" alt="Home" width="145" height="66"></a><br>
+
+			<!-- ABOUT BUTTON -->
+			<a href="/about/" ONMOUSEOVER="changeNavbarImages('about','over');" onmouseout="changeNavbarImages('about','');"><img src="/shared/images/navbar/about.gif" border="0" name="about" alt="About" width="145" height="60"></a><br>
+
+			<!-- exchange BUTTON -->
+			<a href="/exchange/" ONMOUSEOVER="changeNavbarImages('exchange','over');"  onmouseout="changeNavbarImages('exchange','');"><img src="/shared/images/navbar/exchange.gif" border="0" name="exchange" alt="Exchange" width="145" height="55"></a><br>
+
+			<!-- chatbbs BUTTON -->
+			<a href="/chatbbs/" ONMOUSEOVER="changeNavbarImages('chatbbs','over');"  onmouseout="changeNavbarImages('chatbbs','');"><img src="/shared/images/navbar/chatbbsdown.gif" border="0" name="chatbbs" alt="Chat/BBS" width="145" height="52"></a><br>
+
+			<!-- downloads BUTTON -->
+			<a href="/dloads/" ONMOUSEOVER="changeNavbarImages('downloads','over');"  onmouseout="changeNavbarImages('downloads','');"><img src="/shared/images/navbar/downloads.gif" border="0" name="downloads" alt="Downloads" width="145" height="75"></a><br>
+
+			<!-- firaxis logo -->
+			<a href="http://www.firaxis.com" target="_blank"><img src="/shared/images/navbar/firaxislogo.gif" border="0" alt="Firaxis" width="145" height="64"></a><br>
+
+			<!-- maxis logo -->
+			<a href="http://www.maxis.com" target="_blank"><img src="/shared/images/navbar/maxislogo.gif" border="0" alt="Maxis" width="145" height="64"></a><br>
+
+		<!-- End Navbar Section -->
+
+			</td>
+			<td valign="top" align="center">
+				<!-- Begin Banner Section -->
+				<table border="0" cellspacing="0" cellpadding="0">
+				<tr>
+					<td>
+						<script language="JavaScript1.1" src="/images_common/bannerad_1of2.js"></script>
+					</td>
+					<td><img src="/shared/images/banner/rightbanner.gif" alt="" width="6" height="60" border="0"></td>
+				</tr>
+				<tr>
+					<td valign="top" colspan=2><img src="/shared/images/banner/bottombanner.gif" alt="" width="474" height="6" border="0"></td>
+				</tr>
+				</table>
+				<!-- End Banner Section -->
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="76"></td>
+		</tr>
+		<tr>
+			<td valign="top" align="left">
+		
+<table width="580" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td width="430">
+		<font face="Arial, Helvetica, Sans-serif" size="2">
+		<span class="Title">SimGolf BBS - Start page</span>
+		</font>
+		</td>
+		
+		<td width="150" align="right" valign="top" nowrap><A HREF="search.php?&bbsID=21&openItemID=item.66" TARGET="_self"><IMG SRC="images/icon_search.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP">Search the BBS</A></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+				</td>
+	</tr>
+</table>
+
+<p>				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+					<TR>
+						<TD WIDTH="579"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Official administrative messages display a gold shield <img src="images/icon_badge.gif">in front. Reply counts or dates in <FONT COLOR="Red">red</FONT> indicate replies/posts are new since your last login.</FONT></TD>
+					</TR>
+				</TABLE>
+				
+				<P>
+						<a name="bbsTop"></a>
+		
+Your last login was Wed Sep 08, 2004 at 03:47 AM PDT.
+
+
+<br>
+Sort threads by <b>date started</b> | <a href="start.php?setOptionThreadDate=replyDate&bbsID=21&openItemID=item.66">date updated/replied to</a>.
+
+<P>
+<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><IMG SRC="images/icon_folder_open.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></TD><TD WIDTH="565" COLSPAN="2"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>SimGolf BBS</B> (4)</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up_down.gif"><A HREF="start.php?openItemID=item.63&bbsID=21" TARGET="_self"><IMG SRC="images/icon_tree_node_collapsed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A HREF="start.php?openItemID=item.63&bbsID=21" TARGET="_self"><IMG SRC="images/icon_folder_thread_closed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545" ><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="start.php?openItemID=item.63&bbsID=21" TARGET="_self"><B>SimGolf Clubhouse</B></A> <BR><B>203</B> total thread(s), <B><FONT COLOR="#FF0000">0</FONT></B> active in last 3 day(s)<BR>Basic discussion area for all things SimGolf.</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up_down.gif"><A HREF="start.php?openItemID=item.64&bbsID=21" TARGET="_self"><IMG SRC="images/icon_tree_node_collapsed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A HREF="start.php?openItemID=item.64&bbsID=21" TARGET="_self"><IMG SRC="images/icon_folder_thread_closed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545" ><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="start.php?openItemID=item.64&bbsID=21" TARGET="_self"><B>Course Designers Corner</B></A> <BR><B>64</B> total thread(s), <B><FONT COLOR="#FF0000">0</FONT></B> active in last 3 day(s)<BR>This is the place to go for everyone interested in designing courses.</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up_down.gif"><A HREF="start.php?openItemID=item.65&bbsID=21" TARGET="_self"><IMG SRC="images/icon_tree_node_collapsed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A HREF="start.php?openItemID=item.65&bbsID=21" TARGET="_self"><IMG SRC="images/icon_folder_thread_closed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545" ><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="start.php?openItemID=item.65&bbsID=21" TARGET="_self"><B>Story Room</B></A> <BR><B>9</B> total thread(s), <B><FONT COLOR="#FF0000">0</FONT></B> active in last 3 day(s)<BR>Interested in creating stories?  Post your questions here!</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><A HREF="start.php?openItemID=root.1&bbsID=21" TARGET="_self"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A HREF="start.php?openItemID=root.1&bbsID=21" TARGET="_self"><IMG SRC="images/icon_folder_thread_open.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545" ><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="start.php?openItemID=root.1&bbsID=21" TARGET="_self"><B><I>Help</I></B></A> <BR><B>271</B> total thread(s), <B><FONT COLOR="#FF0000">0</FONT></B> active in last 3 day(s)<BR>Need help or have a question?  Post them here.<BR>
+<A HREF="start.php?&bbsID=21&openItemID=item.66&startRow=201"><IMG SRC="images/icon_arrow_up.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="top">Newer 25 thread(s)</A> | Threads 226 - 250 of 271 shown | <A HREF="start.php?&bbsID=21&openItemID=item.66&startRow=251">Older 25 thread(s)<IMG SRC="images/icon_arrow_down.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="top"></A></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="4"></TD><TD WIDTH="565" COLSPAN="2"><TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+<TR VALIGN="middle"><TD WIDTH="20" HEIGHT="24" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><IMG SRC="images/icon_thread_post.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD COLSPAN="2"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#FF0000">User in read-only mode</FONT></A></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=c2fd12e65d706e9232005d0b58b49073&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=c2fd12e65d706e9232005d0b58b49073&directoryID=66&startRow=226">What happened to my money?</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">RockCreeker</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-25-02 08:58 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=95ed08a1adb011a6e8d8e5305a1101b7&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=95ed08a1adb011a6e8d8e5305a1101b7&directoryID=66&startRow=226">Game startup</A> <NOBR>(<FONT COLOR="#000000">0 replies</FONT>)</NOBR><BR><FONT SIZE="1">meeee1243543</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-25-02 08:03 AM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=5eb0ed8954aeb8f5955d514bccd38dc6&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=5eb0ed8954aeb8f5955d514bccd38dc6&directoryID=66&startRow=226">Problem - I.M. Picky</A> <NOBR>(<FONT COLOR="#000000">3 replies</FONT>)</NOBR><BR><FONT SIZE="1">vballercae</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-25-02 07:02 AM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=f76769a3072b3dff61c29c0ace692f3e&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=f76769a3072b3dff61c29c0ace692f3e&directoryID=66&startRow=226">debugger detected...cannot start game.  Anyone had this?</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">prothius</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-24-02 09:37 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=0cf8d8f45ee25c555501d1239e04dd9a&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=0cf8d8f45ee25c555501d1239e04dd9a&directoryID=66&startRow=226">Simgolf</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">meeee1243543</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-24-02 02:32 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=61f41773977dcf74736001315550a069&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=61f41773977dcf74736001315550a069&directoryID=66&startRow=226">help</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">KBlack2595</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-24-02 01:46 AM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=daea3f7693fcbf5f59c5e3c690b6f180&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=daea3f7693fcbf5f59c5e3c690b6f180&directoryID=66&startRow=226">I have NO Courses.</A> <NOBR>(<FONT COLOR="#000000">3 replies</FONT>)</NOBR><BR><FONT SIZE="1">Should_A_Been</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-23-02 06:27 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=0e1a116ce49798987d3daa56192baa71&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=0e1a116ce49798987d3daa56192baa71&directoryID=66&startRow=226">What file to use to download Courses?</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">Should_A_Been</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-23-02 06:25 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=5f6f8fcff8891c91e71ae157d26df468&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=5f6f8fcff8891c91e71ae157d26df468&directoryID=66&startRow=226">Real names?</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">mattfraser</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-19-02 08:15 AM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=2f68e1071fdae2976947c358c4f7be03&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=2f68e1071fdae2976947c358c4f7be03&directoryID=66&startRow=226">Screen problem...</A> <NOBR>(<FONT COLOR="#000000">0 replies</FONT>)</NOBR><BR><FONT SIZE="1">Mightymus</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-19-02 12:54 AM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=5137d8b7cd3514d9e3cc92bdb3560bfe&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=5137d8b7cd3514d9e3cc92bdb3560bfe&directoryID=66&startRow=226">House and lots</A> <NOBR>(<FONT COLOR="#000000">2 replies</FONT>)</NOBR><BR><FONT SIZE="1">jedi_exsel</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-18-02 10:51 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=738d0223ccd8553621c90967d43a26a6&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=738d0223ccd8553621c90967d43a26a6&directoryID=66&startRow=226">GRAND SLAM</A> <NOBR>(<FONT COLOR="#000000">3 replies</FONT>)</NOBR><BR><FONT SIZE="1">jedi_exsel</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-18-02 09:18 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=040499d2d750868a938e2c37cd243a9e&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=040499d2d750868a938e2c37cd243a9e&directoryID=66&startRow=226">color</A> <NOBR>(<FONT COLOR="#000000">0 replies</FONT>)</NOBR><BR><FONT SIZE="1">philly_mick_ey</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-18-02 02:04 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=0869d02b2055f18dd7d622d1d45d2b08&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=0869d02b2055f18dd7d622d1d45d2b08&directoryID=66&startRow=226">Can't even start....</A> <NOBR>(<FONT COLOR="#000000">3 replies</FONT>)</NOBR><BR><FONT SIZE="1">Ragin_Cajun</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-18-02 12:07 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=8038c2e4d324f30e2f6380a966732987&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=8038c2e4d324f30e2f6380a966732987&directoryID=66&startRow=226">Landmarks not appearing</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">megapod</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-18-02 11:30 AM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=67dd8ba59bb34754828112ec837b8789&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=67dd8ba59bb34754828112ec837b8789&directoryID=66&startRow=226">I.M. Picky doesn't want to play</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">megapod</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-18-02 11:25 AM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=48114f7bf1265d609dfe40fb3615e03f&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=48114f7bf1265d609dfe40fb3615e03f&directoryID=66&startRow=226">Losing money on 1st hole!</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">mattfraser</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-17-02 10:20 AM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=8c43c8903a63bd8365b7d212474d6f1b&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=8c43c8903a63bd8365b7d212474d6f1b&directoryID=66&startRow=226">Maxis : Bugs in the game</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">tjubang</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-17-02 02:59 AM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=b1fdc7b8cb9996e287fb8dacd247b35a&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=b1fdc7b8cb9996e287fb8dacd247b35a&directoryID=66&startRow=226">Too Many Joe Pros</A> <NOBR>(<FONT COLOR="#000000">2 replies</FONT>)</NOBR><BR><FONT SIZE="1">pitzert</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-16-02 12:00 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=a5f83c58278287dbbf62886333773425&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=a5f83c58278287dbbf62886333773425&directoryID=66&startRow=226">installed patch, deleted old saves, still can't enter tournament</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">troutman1</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-16-02 11:28 AM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=b620f18c25b595c110706da280990096&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=b620f18c25b595c110706da280990096&directoryID=66&startRow=226">playing downloaded courses</A> <NOBR>(<FONT COLOR="#000000">2 replies</FONT>)</NOBR><BR><FONT SIZE="1">baltman1000</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-16-02 10:43 AM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=69d63b48523ffad04f46b1842459a310&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=69d63b48523ffad04f46b1842459a310&directoryID=66&startRow=226">Small trees go large!</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">dkbert</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-15-02 03:33 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=2642a7c0d95f96a68f7a4586133b9e92&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=2642a7c0d95f96a68f7a4586133b9e92&directoryID=66&startRow=226">Patch Problems</A> <NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1">Neil069</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-14-02 04:26 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=ef41ac85a9809c91bb5125e4de53510e&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=ef41ac85a9809c91bb5125e4de53510e&directoryID=66&startRow=226">Editing Progolfers.dta files</A> <NOBR>(<FONT COLOR="#000000">0 replies</FONT>)</NOBR><BR><FONT SIZE="1">RoyalHankey</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-14-02 03:29 PM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20"><IMG SRC="images/icon_tree_end.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=bc689feb06e22d7054f81a68b9b10a19&directoryID=66&startRow=226"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="700" BGCOLOR="#FFFEE6"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="messages.php?&bbsID=21&openItemID=item.66&threadID=bc689feb06e22d7054f81a68b9b10a19&directoryID=66&startRow=226">Still can't download</A> <NOBR>(<FONT COLOR="#000000">2 replies</FONT>)</NOBR><BR><FONT SIZE="1">cm57</FONT></FONT></TD><TD WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000">Jul-14-02 09:32 AM PDT</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20"></TD><TD COLSPAN="3"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A HREF="start.php?&bbsID=21&openItemID=item.66&startRow=201"><IMG SRC="images/icon_arrow_up.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="top">Newer 25 thread(s)</A> | Threads 226 - 250 of 271 shown | <A HREF="start.php?&bbsID=21&openItemID=item.66&startRow=251">Older 25 thread(s)<IMG SRC="images/icon_arrow_down.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="top"></A></FONT></TD></TR>
+</TABLE></TD></TR>
+</TABLE>
+				<P>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+					<TR>
+						<TD WIDTH="579"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+
+<P>
+<FONT SIZE="1">This BBS is for exchanging tips and commentary with other SimGolf players. It is not intended to answer technical- or customer-support questions. To contact EA customer support, please visit our <a href="/help/">Help page</a>. Inappropriate posts (including profanity, personal attacks, "flooding," etc.) may be deleted. Site abuse may result in being banned.</FONT></FONT></TD>
+					</TR>
+				</TABLE>
+				<p>
+
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="400"></td> <!-- Needed for Mac Netscape <=4.7 to align the content to the top. -->
+		</tr>
+		</table>
+		
+		<p>
+		<table cellspacing="0" cellpadding="0" border="0" width="763">
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center">
+				<a href="http://www.simcity.com" target="_blank"><img src="/shared/images/footer/simcitylogo.gif" alt="SimCity" hspace="5" vspace="0" border="0" width="97" height="33"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.thesims.com" target="_blank"><img src="/shared/images/footer/thesims.gif" alt="The Sims" hspace="5" vspace="0" border="0" width="85" height="43"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.simthemepark.com" target="_blank"><img src="/shared/images/footer/simthemepark.gif" alt="Sim Theme Park" hspace="5" vspace="0" border="0" width="85" height="29"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://simcoaster.ea.com" target="_blank"><img src="/shared/images/footer/simcoaster.jpg" alt="Sim Coaster" hspace="5" vspace="0" border="0" width="93" height="30"></a>
+			</td>
+		</tr>
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center" valign="middle">
+				<a href="http://www.esrb.com" target="_blank"><img src="/shared/images/footer/esrbe.gif" hspace="5" vspace="0" border="0" width="48" height="68" alt="Comic Mischief, Gambling"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><img src="/shared/images/footer/priv.jpg" alt="Privacy Policy" hspace="5" vspace="0" border="0" width="116" height="43"></a>
+			</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td align="center">			
+			<!-- Begin Copyright [copyright.php] -->
+			<a href="http://www.ea.com/global/legal/legalnotice.jsp" target="_blank"><span class="FinePrint">&copy 2002 Electronic Arts Inc. All rights reserved</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/tos.jsp" target="_blank"><span class="FinePrint">Terms of Service</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><span class="FinePrint">Privacy Policy</span></a>			
+			<!-- End Copyright -->
+</td>
+		</tr>
+		</table>
+		
+		<script language="JavaScript1.1" src="/images_common/bannerad_2of2.js"></script>
+		</body>
+		</html>
+		

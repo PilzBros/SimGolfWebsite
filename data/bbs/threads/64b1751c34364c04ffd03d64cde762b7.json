@@ -7,9 +7,9 @@
   "post_count": 1,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 2,
+  "capture_count": 3,
   "first_capture": "20060516053434",
-  "last_capture": "20070302054402",
+  "last_capture": "20070708072907",
   "captures": [
     {
       "startRow": "1",
@@ -20,6 +20,11 @@
       "startRow": "1",
       "capture_timestamp": "20070302054402",
       "wayback_url": "https://web.archive.org/web/20070302054402id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=64b1751c34364c04ffd03d64cde762b7&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070708072907",
+      "wayback_url": "https://web.archive.org/web/20070708072907id_/http://simgolf.ea.com/bbs/messages.php?threadID=64b1751c34364c04ffd03d64cde762b7&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -32,10 +37,11 @@
       "body_html": "Dose anyone know how to get the manual now that the web site is shut down hay also the cheat to get over 100% please please please",
       "body_text": "Dose anyone know how to get the manual now that the web site is shut down hay also the cheat to get over 100% please please please",
       "first_seen_capture": "20060516053434",
-      "last_seen_capture": "20070302054402",
+      "last_seen_capture": "20070708072907",
       "seen_in_captures": [
         "20060516053434",
-        "20070302054402"
+        "20070302054402",
+        "20070708072907"
       ],
       "edited": false,
       "versions": [],

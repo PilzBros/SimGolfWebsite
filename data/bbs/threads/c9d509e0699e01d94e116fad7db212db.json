@@ -7,14 +7,19 @@
   "post_count": 3,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053654",
-  "last_capture": "20060516053654",
+  "last_capture": "20070817203433",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053654",
       "wayback_url": "https://web.archive.org/web/20060516053654id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=c9d509e0699e01d94e116fad7db212db&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203433",
+      "wayback_url": "https://web.archive.org/web/20070817203433id_/http://simgolf.ea.com/bbs/messages.php?threadID=c9d509e0699e01d94e116fad7db212db&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "My experience:\n\n<P>\nPar 3:  135 - 195.  Have 2 short, 2 long in each course.<BR>\nPar 4:  335 - 415.  Again, mix it up.  Make shorter holes more challenging around the green. <BR>\nPar 5:  475 - 535.",
       "body_text": "My experience: Par 3: 135 - 195. Have 2 short, 2 long in each course. Par 4: 335 - 415. Again, mix it up. Make shorter holes more challenging around the green. Par 5: 475 - 535.",
       "first_seen_capture": "20060516053654",
-      "last_seen_capture": "20060516053654",
+      "last_seen_capture": "20070817203433",
       "seen_in_captures": [
-        "20060516053654"
+        "20060516053654",
+        "20070817203433"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "What are the ideal lengths of par 3. par 4 and par 5 holes?",
       "body_text": "What are the ideal lengths of par 3. par 4 and par 5 holes?",
       "first_seen_capture": "20060516053654",
-      "last_seen_capture": "20060516053654",
+      "last_seen_capture": "20070817203433",
       "seen_in_captures": [
-        "20060516053654"
+        "20060516053654",
+        "20070817203433"
       ],
       "edited": false,
       "versions": [],
@@ -65,9 +72,10 @@
       "body_html": "par3 125-175yds<BR>\npar4 350-465<BR>\npar5 475-600",
       "body_text": "par3 125-175yds par4 350-465 par5 475-600",
       "first_seen_capture": "20060516053654",
-      "last_seen_capture": "20060516053654",
+      "last_seen_capture": "20070817203433",
       "seen_in_captures": [
-        "20060516053654"
+        "20060516053654",
+        "20070817203433"
       ],
       "edited": false,
       "versions": [],

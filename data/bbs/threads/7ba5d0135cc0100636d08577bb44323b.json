@@ -7,14 +7,19 @@
   "post_count": 2,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053600",
-  "last_capture": "20060516053600",
+  "last_capture": "20070817203252",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053600",
       "wayback_url": "https://web.archive.org/web/20060516053600id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=7ba5d0135cc0100636d08577bb44323b&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203252",
+      "wayback_url": "https://web.archive.org/web/20070817203252id_/http://simgolf.ea.com/bbs/messages.php?threadID=7ba5d0135cc0100636d08577bb44323b&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "This is my first course that I have put on the Internet. Please give it a try. I guarantee that u will love it. Id like feedback on anything that can be improved upon or just general comments if u want to also.",
       "body_text": "This is my first course that I have put on the Internet. Please give it a try. I guarantee that u will love it. Id like feedback on anything that can be improved upon or just general comments if u want to also.",
       "first_seen_capture": "20060516053600",
-      "last_seen_capture": "20060516053600",
+      "last_seen_capture": "20070817203252",
       "seen_in_captures": [
-        "20060516053600"
+        "20060516053600",
+        "20070817203252"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "whats it under",
       "body_text": "whats it under",
       "first_seen_capture": "20060516053600",
-      "last_seen_capture": "20060516053600",
+      "last_seen_capture": "20070817203252",
       "seen_in_captures": [
-        "20060516053600"
+        "20060516053600",
+        "20070817203252"
       ],
       "edited": false,
       "versions": [],

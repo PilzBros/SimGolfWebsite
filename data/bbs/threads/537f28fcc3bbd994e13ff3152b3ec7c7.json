@@ -7,9 +7,9 @@
   "post_count": 6,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 4,
+  "capture_count": 5,
   "first_capture": "20060516053344",
-  "last_capture": "20070325081427",
+  "last_capture": "20070727225311",
   "captures": [
     {
       "startRow": "1",
@@ -30,6 +30,11 @@
       "startRow": "1",
       "capture_timestamp": "20070325081427",
       "wayback_url": "https://web.archive.org/web/20070325081427id_/http://simgolf.ea.com:80/bbs/messages.php?&openItemID=item.63&threadID=537f28fcc3bbd994e13ff3152b3ec7c7&directoryID=63&startRow=1"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727225311",
+      "wayback_url": "https://web.archive.org/web/20070727225311id_/http://simgolf.ea.com/bbs/messages.php?threadID=537f28fcc3bbd994e13ff3152b3ec7c7&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -42,12 +47,13 @@
       "body_html": "This is an old website. Obviously, because this is the first active message in three days starting the ninth. Anyways, I just wanted to know how many visit here. Reply with something to inform me. Thank you.",
       "body_text": "This is an old website. Obviously, because this is the first active message in three days starting the ninth. Anyways, I just wanted to know how many visit here. Reply with something to inform me. Thank you.",
       "first_seen_capture": "20060516053344",
-      "last_seen_capture": "20070325081427",
+      "last_seen_capture": "20070727225311",
       "seen_in_captures": [
         "20060516053344",
         "20070228202225",
         "20070324055313",
-        "20070325081427"
+        "20070325081427",
+        "20070727225311"
       ],
       "edited": false,
       "versions": [],
@@ -64,12 +70,13 @@
       "body_html": "Copter9 did one of these threads a month or two ago. You can find it at\n\n<P>\n<A HREF=\"http://simgolf.ea.com/bbs/messages.php?&bbsID=21&openItemID=item.63&threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1\" TARGET=\"_blank\">http://simgolf.ea.com/bbs/messages.php?&bbsID=21&openItemID=item.63&threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1</A>\n\n<P>\nI still visit here even though I don't normally post.",
       "body_text": "Copter9 did one of these threads a month or two ago. You can find it at http://simgolf.ea.com/bbs/messages.php?&bbsID=21&openItemID=item.63&threadID=5d43a7cac89819b49773ffc26f3ade2c&directoryID=63&startRow=1 I still visit here even though I don't normally post.",
       "first_seen_capture": "20060516053344",
-      "last_seen_capture": "20070325081427",
+      "last_seen_capture": "20070727225311",
       "seen_in_captures": [
         "20060516053344",
         "20070228202225",
         "20070324055313",
-        "20070325081427"
+        "20070325081427",
+        "20070727225311"
       ],
       "edited": false,
       "versions": [],
@@ -86,12 +93,13 @@
       "body_html": "Hey",
       "body_text": "Hey",
       "first_seen_capture": "20060516053344",
-      "last_seen_capture": "20070325081427",
+      "last_seen_capture": "20070727225311",
       "seen_in_captures": [
         "20060516053344",
         "20070228202225",
         "20070324055313",
-        "20070325081427"
+        "20070325081427",
+        "20070727225311"
       ],
       "edited": false,
       "versions": [],
@@ -108,12 +116,13 @@
       "body_html": "I visit here!\n\n<P>\nbut not too often :( not much going on\n\n<P>\nmy ICQ is 306387433   if u ever wanna chat about simgolf :) I play golf aswell to handicap of 3",
       "body_text": "I visit here! but not too often :( not much going on my ICQ is 306387433 if u ever wanna chat about simgolf :) I play golf aswell to handicap of 3",
       "first_seen_capture": "20060516053344",
-      "last_seen_capture": "20070325081427",
+      "last_seen_capture": "20070727225311",
       "seen_in_captures": [
         "20060516053344",
         "20070228202225",
         "20070324055313",
-        "20070325081427"
+        "20070325081427",
+        "20070727225311"
       ],
       "edited": false,
       "versions": [],
@@ -130,12 +139,13 @@
       "body_html": "still kicking around",
       "body_text": "still kicking around",
       "first_seen_capture": "20060516053344",
-      "last_seen_capture": "20070325081427",
+      "last_seen_capture": "20070727225311",
       "seen_in_captures": [
         "20060516053344",
         "20070228202225",
         "20070324055313",
-        "20070325081427"
+        "20070325081427",
+        "20070727225311"
       ],
       "edited": false,
       "versions": [],
@@ -152,12 +162,13 @@
       "body_html": "A little late in replying but here from Cape Town, South Africa.<BR>\nHi to all",
       "body_text": "A little late in replying but here from Cape Town, South Africa. Hi to all",
       "first_seen_capture": "20060516053344",
-      "last_seen_capture": "20070325081427",
+      "last_seen_capture": "20070727225311",
       "seen_in_captures": [
         "20060516053344",
         "20070228202225",
         "20070324055313",
-        "20070325081427"
+        "20070325081427",
+        "20070727225311"
       ],
       "edited": false,
       "versions": [],

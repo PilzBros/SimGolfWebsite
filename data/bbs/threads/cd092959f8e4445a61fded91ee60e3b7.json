@@ -7,9 +7,9 @@
   "post_count": 2,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 3,
+  "capture_count": 4,
   "first_capture": "20060516053426",
-  "last_capture": "20070326171428",
+  "last_capture": "20070708072424",
   "captures": [
     {
       "startRow": "1",
@@ -25,6 +25,11 @@
       "startRow": "1",
       "capture_timestamp": "20070326171428",
       "wayback_url": "https://web.archive.org/web/20070326171428id_/http://simgolf.ea.com:80/bbs/messages.php?&openItemID=item.63&threadID=cd092959f8e4445a61fded91ee60e3b7&directoryID=63&startRow=1"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070708072424",
+      "wayback_url": "https://web.archive.org/web/20070708072424id_/http://simgolf.ea.com/bbs/messages.php?threadID=cd092959f8e4445a61fded91ee60e3b7&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -37,11 +42,12 @@
       "body_html": "This version of SimGolf is actually the second. The first version was made by Maxis around 10 years ago. They probably called this version Sid Meier's SimGolf because they didn't want to call it SimGolf 2. As far as I know there are no plans to make a new SimGolf.",
       "body_text": "This version of SimGolf is actually the second. The first version was made by Maxis around 10 years ago. They probably called this version Sid Meier's SimGolf because they didn't want to call it SimGolf 2. As far as I know there are no plans to make a new SimGolf.",
       "first_seen_capture": "20060516053426",
-      "last_seen_capture": "20070326171428",
+      "last_seen_capture": "20070708072424",
       "seen_in_captures": [
         "20060516053426",
         "20070301063416",
-        "20070326171428"
+        "20070326171428",
+        "20070708072424"
       ],
       "edited": false,
       "versions": [],
@@ -58,11 +64,12 @@
       "body_html": "does anyone know if there are any plans to release a sim golf 2",
       "body_text": "does anyone know if there are any plans to release a sim golf 2",
       "first_seen_capture": "20060516053426",
-      "last_seen_capture": "20070326171428",
+      "last_seen_capture": "20070708072424",
       "seen_in_captures": [
         "20060516053426",
         "20070301063416",
-        "20070326171428"
+        "20070326171428",
+        "20070708072424"
       ],
       "edited": false,
       "versions": [],

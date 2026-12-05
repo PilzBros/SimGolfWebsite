@@ -7,14 +7,19 @@
   "post_count": 2,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053745",
-  "last_capture": "20060516053745",
+  "last_capture": "20070817203358",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053745",
       "wayback_url": "https://web.archive.org/web/20060516053745id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=91f2bf3aca03ab1685ed357fe4249fd3&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203358",
+      "wayback_url": "https://web.archive.org/web/20070817203358id_/http://simgolf.ea.com/bbs/messages.php?threadID=91f2bf3aca03ab1685ed357fe4249fd3&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "when is the next patch or are they even gonna make a new one??",
       "body_text": "when is the next patch or are they even gonna make a new one??",
       "first_seen_capture": "20060516053745",
-      "last_seen_capture": "20060516053745",
+      "last_seen_capture": "20070817203358",
       "seen_in_captures": [
-        "20060516053745"
+        "20060516053745",
+        "20070817203358"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "most likely not they don't care about us no more",
       "body_text": "most likely not they don't care about us no more",
       "first_seen_capture": "20060516053745",
-      "last_seen_capture": "20060516053745",
+      "last_seen_capture": "20070817203358",
       "seen_in_captures": [
-        "20060516053745"
+        "20060516053745",
+        "20070817203358"
       ],
       "edited": false,
       "versions": [],

@@ -88,15 +88,58 @@ def cdx_url():
     return "http://web.archive.org/cdx/search/cdx?" + q
 
 
+def _cdx_get(url, tries=12):
+    """GET a CDX URL, riding out Wayback's frequent 503s / refusals."""
+    last = None
+    for attempt in range(tries):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA})
+            with urllib.request.urlopen(req, timeout=300) as r:
+                return r.read().decode("utf-8", "replace")
+        except Exception as e:
+            last = e
+            time.sleep(min(60, 5 * (attempt + 1)))
+    raise last
+
+
 def refresh_cdx():
+    """Pull the FULL domain CDX and merge it into the cached index.
+
+    PIL-1483: a single unpaged CDX query is silently capped by the Wayback CDX
+    server, so the original cache held 19,403 captures while the paged index
+    holds 21,570+. We page through every block (showNumPages) and union the
+    result with what is already cached, so a capture is never dropped."""
     os.makedirs(os.path.dirname(CDX_PATH), exist_ok=True)
-    print("Fetching CDX index from Wayback ...")
-    req = urllib.request.Request(cdx_url(), headers={"User-Agent": UA})
-    with urllib.request.urlopen(req, timeout=180) as r:
-        data = r.read()
-    with open(CDX_PATH, "wb") as f:
-        f.write(data)
-    print("  wrote %s (%d bytes)" % (CDX_PATH, len(data)))
+    merged = {}
+    if os.path.exists(CDX_PATH):
+        for row in json.load(open(CDX_PATH))[1:]:
+            merged[tuple(row)] = row
+    base = "http://web.archive.org/cdx/search/cdx?" + urllib.parse.urlencode(
+        {"url": DOMAIN, "matchType": "domain"})
+    pages = int(_cdx_get(base + "&showNumPages=true").strip() or 1)
+    print("Fetching CDX index from Wayback (%d pages) ..." % pages)
+    fresh = 0
+    for page in range(pages):
+        text = _cdx_get(base + "&fl=original,timestamp,statuscode,mimetype,length&page=%d" % page)
+        for line in text.splitlines():
+            row = line.split(" ")
+            if len(row) == 5:
+                merged[tuple(row)] = row
+                fresh += 1
+        time.sleep(2)
+    write_cdx(merged.values())
+    print("  %d rows from Wayback; merged cache now %d captures" % (fresh, len(merged)))
+
+
+def write_cdx(rows):
+    """Write the cache in Wayback's own JSON layout — one row per line, so a
+    refresh produces a readable, row-level git diff."""
+    out = [["original", "timestamp", "statuscode", "mimetype", "length"]]
+    out.extend(list(r) for r in rows)   # keep cache order; new rows append at the end
+    tmp = CDX_PATH + ".tmp"
+    with open(tmp, "w") as f:
+        f.write("[" + ",\n".join(json.dumps(r, separators=(",", ":")) for r in out) + "]\n")
+    os.replace(tmp, CDX_PATH)
 
 
 def norm_path(original):
@@ -161,7 +204,7 @@ def local_rel(path):
     return rel
 
 
-def fetch(ts, original, retries=5):
+def fetch(ts, original, retries=8):
     raw_url = "https://web.archive.org/web/%sid_/%s" % (ts, original)
     req = urllib.request.Request(raw_url, headers={"User-Agent": UA})
     last = None
@@ -169,9 +212,15 @@ def fetch(ts, original, retries=5):
         try:
             with urllib.request.urlopen(req, timeout=90) as r:
                 return raw_url, r.read()
+        except urllib.error.HTTPError as e:
+            if e.code == 404:  # a real miss; retrying won't change it
+                raise
+            last = e
         except Exception as e:  # Wayback throttles bursts with 429s / refusals
             last = e
-            time.sleep(4 * (attempt + 1))
+        # PIL-1483: the old 4s/8s/.../20s ladder gave up inside a typical
+        # throttle window, losing ~50 captures to "Connection refused".
+        time.sleep(min(60, 6 * (attempt + 1)))
     raise last
 
 
@@ -198,6 +247,8 @@ def valid(kind, path, data):
         return head[:4] in (b"PK\x03\x04", b"PK\x05\x06"), "zip-magic"
     if base.endswith(".exe"):
         return head[:2] == b"MZ", "exe-magic"
+    if base.endswith(".cab"):  # PIL-1483: Teleport ActiveX control (MaxisGolfTeleX.cab)
+        return head[:4] == b"MSCF", "cab-magic"
     if base.endswith(".css"):
         return not data.lstrip()[:6].lower().startswith(b"<html"), "css-nothtml"
     if base.endswith(".js"):
@@ -245,6 +296,47 @@ def restrip():
     print("Restrip done. files changed=%d" % changed)
 
 
+def page_raw_path(rel):
+    """Where build_pages.py parks a landing page: about/index.html -> page_raw/about.html."""
+    name = "index.html" if rel == "index.html" else rel.replace("/index.html", ".html")
+    return os.path.join(HERE, "page_raw", name)
+
+
+DL_START = "<!-- download-missing:start -->"
+DL_END = "<!-- download-missing:end -->"
+
+
+def write_missing_block(failures):
+    """Upsert this tool's section of MISSING.md in place.
+
+    PIL-1483: this used to open MISSING.md with "w", which silently erased the
+    forum / Exchange / template sections the other tools maintain. Now only the
+    marker-delimited block is replaced (a legacy unmarked header at the top of
+    the file is adopted as this block on first run)."""
+    block = [DL_START, "# Could not recover — simgolf.ea.com mirror (PIL-64)", "",
+             "These in-scope URLs had a 200 capture in the CDX index but failed to "
+             "download or validate as their expected type.", "",
+             "_Generated by archive_download.py_", ""]
+    if failures:
+        block += ["- `%s` — %s" % (path, why) for path, _original, why in failures]
+    else:
+        block.append("_None — every in-scope capture downloaded and validated._")
+    block += ["", DL_END]
+    text = "\n".join(block) + "\n"
+    existing = open(MISSING).read() if os.path.exists(MISSING) else ""
+    if DL_START in existing and DL_END in existing:
+        pre, rest = existing.split(DL_START, 1)
+        post = rest.split(DL_END, 1)[1].lstrip("\n")
+        new = pre + text + ("\n" + post if post else "")
+    elif existing.startswith("# Could not recover"):
+        cut = existing.find("<!--")
+        new = text + ("\n" + existing[cut:] if cut != -1 else "")
+    else:
+        new = text + ("\n" + existing if existing else "")
+    with open(MISSING, "w") as m:
+        m.write(new)
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--refresh-cdx", action="store_true")
@@ -254,6 +346,9 @@ def main():
     ap.add_argument("--restrip", action="store_true",
                     help="re-apply cruft stripping to already-downloaded HTML, "
                          "rewrite changed files, and refresh their manifest hashes")
+    ap.add_argument("--missing-only", action="store_true",
+                    help="only fetch URLs with no file on disk yet; never replace an "
+                         "existing file just because a closer capture was indexed later")
     args = ap.parse_args()
 
     if args.restrip:
@@ -319,8 +414,17 @@ def main():
         dest = os.path.join(dest_root, rel)
 
         prev = by_local.get(rel)
-        if prev and prev.get("capture_timestamp") == ts and not to_r2 \
+        same_capture = prev and (prev.get("capture_timestamp") == ts or args.missing_only)
+        if same_capture and not to_r2 \
                 and os.path.exists(dest) and os.path.getsize(dest) > 0:
+            skip += 1
+            continue
+
+        # PIL-1483: build_pages.py MOVES landing-page captures into tools/page_raw/
+        # (Hugo renders them from content/). Re-fetching them would drop a raw
+        # static/index.html on top of the Hugo home page — so a page that already
+        # lives in page_raw is recovered, not missing.
+        if kind == "page" and prev and os.path.exists(page_raw_path(rel)):
             skip += 1
             continue
 
@@ -328,6 +432,11 @@ def main():
         # is on disk and passes validation, record provenance and skip the fetch.
         if not to_r2 and os.path.exists(dest) and os.path.getsize(dest) > 0:
             disk = open(dest, "rb").read()
+            if b"SimGolf Archive</title>" in disk[:600]:
+                # one of OUR generated redirect shims (gen_redirects.py), not a
+                # Wayback capture — never record it as recovered provenance.
+                skip += 1
+                continue
             ok, _ = valid(kind, path, disk)
             if ok:
                 by_local[rel] = {
@@ -383,14 +492,7 @@ def main():
 
     flush_manifest()
 
-    if failures:
-        with open(MISSING, "w") as m:
-            m.write("# Could not recover — simgolf.ea.com mirror (PIL-64)\n\n")
-            m.write("These in-scope URLs had a 200 capture in the CDX index but "
-                    "failed to download or validate as their expected type.\n\n")
-            m.write("_Generated by archive_download.py_\n\n")
-            for path, original, why in failures:
-                m.write("- `%s` — %s\n" % (path, why))
+    write_missing_block(failures)
 
     print("\nDone. downloaded=%d skipped=%d deferred-to-R2=%d failed=%d"
           % (got, skip, deferred, fail))

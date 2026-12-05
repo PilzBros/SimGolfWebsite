@@ -7,14 +7,19 @@
   "post_count": 2,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053719",
-  "last_capture": "20060516053719",
+  "last_capture": "20070817203310",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053719",
       "wayback_url": "https://web.archive.org/web/20060516053719id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=d5957cd9054b0e4acf11c2909f42415c&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203310",
+      "wayback_url": "https://web.archive.org/web/20070817203310id_/http://simgolf.ea.com/bbs/messages.php?threadID=d5957cd9054b0e4acf11c2909f42415c&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "my guy has 100,100,100,100,100,100,40,100,100,100",
       "body_text": "my guy has 100,100,100,100,100,100,40,100,100,100",
       "first_seen_capture": "20060516053719",
-      "last_seen_capture": "20060516053719",
+      "last_seen_capture": "20070817203310",
       "seen_in_captures": [
-        "20060516053719"
+        "20060516053719",
+        "20070817203310"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "Just wondering who is the best simgolfer? Please reply to me (asap) with the skills your golfer has.<BR>\nCan you upload characters?<BR>\nI'll post a reply soon giving my golfer's skills very soon.",
       "body_text": "Just wondering who is the best simgolfer? Please reply to me (asap) with the skills your golfer has. Can you upload characters? I'll post a reply soon giving my golfer's skills very soon.",
       "first_seen_capture": "20060516053719",
-      "last_seen_capture": "20060516053719",
+      "last_seen_capture": "20070817203310",
       "seen_in_captures": [
-        "20060516053719"
+        "20060516053719",
+        "20070817203310"
       ],
       "edited": false,
       "versions": [],

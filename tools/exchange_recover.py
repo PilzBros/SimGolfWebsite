@@ -379,6 +379,9 @@ def main():
                     help="concurrent Wayback connections; overlaps throttle backoff")
     ap.add_argument("--parse-only", action="store_true",
                     help="skip downloading; re-parse on-disk HTML into data/*.json")
+    ap.add_argument("--missing-only", action="store_true",
+                    help="only fetch items with no file on disk yet; never replace an "
+                         "existing file just because a closer capture was indexed later")
     args = ap.parse_args()
 
     os.makedirs(DATA, exist_ok=True)
@@ -412,7 +415,7 @@ def main():
             kind = kind_of(rel, mime, path.split("?", 1)[0])
             dest = os.path.join(STATIC, rel)
             prev = by_local.get(rel)
-            if prev and prev.get("capture_timestamp") == ts \
+            if prev and (prev.get("capture_timestamp") == ts or args.missing_only) \
                     and os.path.exists(dest) and os.path.getsize(dest) > 0:
                 skip += 1
                 if kind == "course":

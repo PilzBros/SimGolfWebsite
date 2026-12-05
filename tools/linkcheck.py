@@ -58,9 +58,12 @@ class PageParser(HTMLParser):
         super().__init__(convert_charrefs=True)
         self.refs = []          # (link string)
         self.anchors = set()    # id= and name= values present on this page
+        self.base = None        # <base href> — relative refs resolve against it
 
     def handle_starttag(self, tag, attrs):
         d = dict(attrs)
+        if tag == "base" and d.get("href") and self.base is None:
+            self.base = d["href"].strip()
         attr = LINK_ATTRS.get(tag)
         if attr and d.get(attr):
             self.refs.append(d[attr].strip())
@@ -77,6 +80,20 @@ def is_external(url):
 
 def is_inert(url):
     return url == "" or url.startswith(INERT_PREFIXES)
+
+
+def is_known(patterns, src_rel, url):
+    """A pattern is a URL substring, or `SOURCE_PREFIX -> URL_SUBSTRING` to scope
+    it to source pages under one prefix (PIL-1483), so a narrow, verified gap in
+    one place can't hide a real break of the same URL elsewhere."""
+    for pat in patterns:
+        if " -> " in pat:
+            src, sub = pat.split(" -> ", 1)
+            if src_rel.startswith(src.strip()) and sub.strip() in url:
+                return True
+        elif pat in url:
+            return True
+    return False
 
 
 def resolve_internal(public_root, src_rel, url):
@@ -148,6 +165,7 @@ def main():
     # Pass 1: parse every page; record its anchors and its outbound refs.
     anchors = {}    # rel -> set of anchor names
     page_refs = {}  # rel -> list of link strings
+    page_base = {}  # rel -> <base href> (absolute-path bases only)
     pages = []
     for dirpath, _dirs, files in os.walk(root):
         for name in files:
@@ -167,6 +185,8 @@ def main():
                 continue
             anchors[rel] = p.anchors
             page_refs[rel] = p.refs
+            if p.base and p.base.startswith("/"):
+                page_base[rel] = p.base
 
     broken_internal = []   # (src_rel, url, resolved_guess)
     known_missing = []     # (src_rel, url) — documented gaps, not failures
@@ -194,9 +214,16 @@ def main():
                 external[host] = external.get(host, 0) + 1
                 external_urls.add(url if url.startswith("http") else "https:" + url)
                 continue
-            fs, target_rel = resolve_internal(root, rel, url)
+            # PIL-1483: pages saved away from their original directory (BBS
+            # profiles, /history/ versions) carry <base href>, exactly as a
+            # browser resolves them — so resolve relative refs against it.
+            src = rel
+            if rel in page_base:
+                b = page_base[rel]
+                src = b.lstrip("/") + ("_" if b.endswith("/") else "")
+            fs, target_rel = resolve_internal(root, src, url)
             if fs == "ESCAPE" or fs is None:
-                if any(pat in url for pat in known_patterns):
+                if is_known(known_patterns, rel, url):
                     known_missing.append((rel, url))
                 else:
                     broken_internal.append((rel, url, target_rel))

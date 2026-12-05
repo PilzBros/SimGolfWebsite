@@ -7,14 +7,19 @@
   "post_count": 1,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053728",
-  "last_capture": "20060516053728",
+  "last_capture": "20070817203423",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053728",
       "wayback_url": "https://web.archive.org/web/20060516053728id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=5cc6c9528b3fa9d64a48697d14e212e3&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203423",
+      "wayback_url": "https://web.archive.org/web/20070817203423id_/http://simgolf.ea.com/bbs/messages.php?threadID=5cc6c9528b3fa9d64a48697d14e212e3&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "well for one you got play against other pros everytime there is a challenge.the better you know your courses you will know  were to  play the ball in a tourney.",
       "body_text": "well for one you got play against other pros everytime there is a challenge.the better you know your courses you will know were to play the ball in a tourney.",
       "first_seen_capture": "20060516053728",
-      "last_seen_capture": "20060516053728",
+      "last_seen_capture": "20070817203423",
       "seen_in_captures": [
-        "20060516053728"
+        "20060516053728",
+        "20070817203423"
       ],
       "edited": false,
       "versions": [],

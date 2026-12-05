@@ -7,9 +7,9 @@
   "post_count": 1,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 2,
+  "capture_count": 3,
   "first_capture": "20060516053408",
-  "last_capture": "20070302054342",
+  "last_capture": "20070708073036",
   "captures": [
     {
       "startRow": "1",
@@ -20,6 +20,11 @@
       "startRow": "1",
       "capture_timestamp": "20070302054342",
       "wayback_url": "https://web.archive.org/web/20070302054342id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=416a59a3a19bd130d6c51a39e363b523&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070708073036",
+      "wayback_url": "https://web.archive.org/web/20070708073036id_/http://simgolf.ea.com/bbs/messages.php?threadID=416a59a3a19bd130d6c51a39e363b523&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -32,10 +37,11 @@
       "body_html": "First Frustration:<BR>\n1. I have been tracking this site for a while, to see if anything new came up, but alas no.  So I decided to post something.  It said I needed to be registered.  I am product-registered for SC4, so I assumed I would fill the form out and this game would be added to the existing account.  But no, I had to create a new name(Texas_Brigade is my SC4 name, and XBOX Live, and other things, so if you see a texas brigade, it is probably me), so I could post.  So here I am.\n\n<P>\nDepression:<BR>\nIt is such a great game.  I remember almost two years ago, that I went to Hawaii over the summer, but I couldn't think straight about, because I was so excited about buying it when I got home.  I spent the time on the plane planning out the holes, and guessing the difficulty ratings.  I was hooked when I started and kept hoping for more patches and other things after the first patch, but they never came.  I weep for you, O great golf sim",
       "body_text": "First Frustration: 1. I have been tracking this site for a while, to see if anything new came up, but alas no. So I decided to post something. It said I needed to be registered. I am product-registered for SC4, so I assumed I would fill the form out and this game would be added to the existing account. But no, I had to create a new name(Texas_Brigade is my SC4 name, and XBOX Live, and other things, so if you see a texas brigade, it is probably me), so I could post. So here I am. Depression: It is such a great game. I remember almost two years ago, that I went to Hawaii over the summer, but I couldn't think straight about, because I was so excited about buying it when I got home. I spent the time on the plane planning out the holes, and guessing the difficulty ratings. I was hooked when I started and kept hoping for more patches and other things after the first patch, but they never came. I weep for you, O great golf sim",
       "first_seen_capture": "20060516053408",
-      "last_seen_capture": "20070302054342",
+      "last_seen_capture": "20070708073036",
       "seen_in_captures": [
         "20060516053408",
-        "20070302054342"
+        "20070302054342",
+        "20070708073036"
       ],
       "edited": false,
       "versions": [],

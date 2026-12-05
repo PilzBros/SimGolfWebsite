@@ -7,14 +7,19 @@
   "post_count": 2,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053628",
-  "last_capture": "20060516053628",
+  "last_capture": "20070817202955",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053628",
       "wayback_url": "https://web.archive.org/web/20060516053628id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=2941e2ac919a49f6e80234f3dacb8b53&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817202955",
+      "wayback_url": "https://web.archive.org/web/20070817202955id_/http://simgolf.ea.com/bbs/messages.php?threadID=2941e2ac919a49f6e80234f3dacb8b53&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "I thought Bridges would work like Buildings - if you hit TAB after selecting them, they would rotate, but that doesn't seem to be the case.  Kind of a pain to design if they onmly go from lower left to upper right...\n\n<P>\nAm I missing some simple instruction or hot key???  Thanks.",
       "body_text": "I thought Bridges would work like Buildings - if you hit TAB after selecting them, they would rotate, but that doesn't seem to be the case. Kind of a pain to design if they onmly go from lower left to upper right... Am I missing some simple instruction or hot key??? Thanks.",
       "first_seen_capture": "20060516053628",
-      "last_seen_capture": "20060516053628",
+      "last_seen_capture": "20070817202955",
       "seen_in_captures": [
-        "20060516053628"
+        "20060516053628",
+        "20070817202955"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "put a path on each side of the bridge, and it will rotate automatically.\n\n<P>\nJohnny",
       "body_text": "put a path on each side of the bridge, and it will rotate automatically. Johnny",
       "first_seen_capture": "20060516053628",
-      "last_seen_capture": "20060516053628",
+      "last_seen_capture": "20070817202955",
       "seen_in_captures": [
-        "20060516053628"
+        "20060516053628",
+        "20070817202955"
       ],
       "edited": false,
       "versions": [],

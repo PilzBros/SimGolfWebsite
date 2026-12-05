@@ -1,0 +1,41 @@
+{
+  "threadID": "56e02f15fbcddfc2e571e0a1fd0c732f",
+  "directoryID": "64",
+  "category": "Course Designers Corner",
+  "title": "SimGolf BBS - Messages",
+  "subject": "New Scenerios",
+  "post_count": 1,
+  "deleted_count": 0,
+  "edited_count": 0,
+  "capture_count": 1,
+  "first_capture": "20070817203151",
+  "last_capture": "20070817203151",
+  "captures": [
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203151",
+      "wayback_url": "https://web.archive.org/web/20070817203151id_/http://simgolf.ea.com/bbs/messages.php?threadID=56e02f15fbcddfc2e571e0a1fd0c732f&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ],
+  "posts": [
+    {
+      "id": "71df9c86f8f63ab3dcec7ff1cd1209b4",
+      "author": "sheilasnursery64",
+      "author_id": "10157377",
+      "date": "Aug-23-03 04:08 PM PDT",
+      "subject": "New Scenerios",
+      "body_html": "I'm trying to figure out how to get new scenerios for my Sim Golf. If anyone has any suggestions or answers you can e-mail them to me at: <A HREF=\"mailto:sheilasnursery64@netscape.net\">sheilasnursery64@netscape.net</A> <BR>\n Thanks for everyones help.<BR>\n                                                   Sincerely,<BR>\n                                                   Patrick",
+      "body_text": "I'm trying to figure out how to get new scenerios for my Sim Golf. If anyone has any suggestions or answers you can e-mail them to me at: sheilasnursery64@netscape.net Thanks for everyones help. Sincerely, Patrick",
+      "first_seen_capture": "20070817203151",
+      "last_seen_capture": "20070817203151",
+      "seen_in_captures": [
+        "20070817203151"
+      ],
+      "edited": false,
+      "versions": [],
+      "likely_deleted": false,
+      "deleted_after_capture": null,
+      "source_capture_url": "https://web.archive.org/web/20070817203151id_/http://simgolf.ea.com/bbs/messages.php?threadID=56e02f15fbcddfc2e571e0a1fd0c732f&directoryID=64&startRow=1&openItemID=item.64"
+    }
+  ]
+}

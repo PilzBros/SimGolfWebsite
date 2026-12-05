@@ -7,9 +7,9 @@
   "post_count": 3,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 2,
+  "capture_count": 3,
   "first_capture": "20060516053522",
-  "last_capture": "20070302054352",
+  "last_capture": "20070708072117",
   "captures": [
     {
       "startRow": "1",
@@ -20,6 +20,11 @@
       "startRow": "1",
       "capture_timestamp": "20070302054352",
       "wayback_url": "https://web.archive.org/web/20070302054352id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=516e1d08eb403e6bdd553371eb368958&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070708072117",
+      "wayback_url": "https://web.archive.org/web/20070708072117id_/http://simgolf.ea.com/bbs/messages.php?threadID=516e1d08eb403e6bdd553371eb368958&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -32,10 +37,11 @@
       "body_html": "i was just wondering whether my computer was rubbish or whether the game is normally like this. Well anyway the bottom of the screen for bout two cm is white so is the right hand side is this the comp or the game please help me!!",
       "body_text": "i was just wondering whether my computer was rubbish or whether the game is normally like this. Well anyway the bottom of the screen for bout two cm is white so is the right hand side is this the comp or the game please help me!!",
       "first_seen_capture": "20060516053522",
-      "last_seen_capture": "20070302054352",
+      "last_seen_capture": "20070708072117",
       "seen_in_captures": [
         "20060516053522",
-        "20070302054352"
+        "20070302054352",
+        "20070708072117"
       ],
       "edited": false,
       "versions": [],
@@ -52,10 +58,11 @@
       "body_html": "My game is not like that so it most be a bug with your computer",
       "body_text": "My game is not like that so it most be a bug with your computer",
       "first_seen_capture": "20060516053522",
-      "last_seen_capture": "20070302054352",
+      "last_seen_capture": "20070708072117",
       "seen_in_captures": [
         "20060516053522",
-        "20070302054352"
+        "20070302054352",
+        "20070708072117"
       ],
       "edited": false,
       "versions": [],
@@ -72,10 +79,11 @@
       "body_html": "ok thanks ill try and sort it out",
       "body_text": "ok thanks ill try and sort it out",
       "first_seen_capture": "20060516053522",
-      "last_seen_capture": "20070302054352",
+      "last_seen_capture": "20070708072117",
       "seen_in_captures": [
         "20060516053522",
-        "20070302054352"
+        "20070302054352",
+        "20070708072117"
       ],
       "edited": false,
       "versions": [],

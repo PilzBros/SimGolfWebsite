@@ -7,9 +7,9 @@
   "post_count": 14,
   "deleted_count": 0,
   "edited_count": 1,
-  "capture_count": 2,
+  "capture_count": 3,
   "first_capture": "20060516053443",
-  "last_capture": "20070302054300",
+  "last_capture": "20070708072254",
   "captures": [
     {
       "startRow": "1",
@@ -20,6 +20,11 @@
       "startRow": "1",
       "capture_timestamp": "20070302054300",
       "wayback_url": "https://web.archive.org/web/20070302054300id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=a024be1f61e1603158a302d7be707cf3&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070708072254",
+      "wayback_url": "https://web.archive.org/web/20070708072254id_/http://simgolf.ea.com/bbs/messages.php?threadID=a024be1f61e1603158a302d7be707cf3&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -32,10 +37,11 @@
       "body_html": "We are gathered here today not to mourn the loss of a woefully under promoted game but to celebrate what made this game so much fun in the first place. At one time or another, who hasn't stayed up past bedtime in the hopes of opening just one more hole or tweaking a course so it plays just right. \n\n<P>\nEven though I only purchased this game 10 months ago, I am proud to say I have developed about 8 or 9 courses. Although only one appears on this site, every course I have created holds a special place in my gaming heart. I have a course named after the streets in the neighborhood I grew up in and another dedicated to my grandmother who passed away 6 years ago. I also have a links course that doesn't have any trees - not a one. It was a lot of fun trying to give each course it's own theme and style.\n\n<P>\nPlaying these courses was even more fun than creating them. Quite often, I have wanted to wrap my \"pixelated\" clubs around a scenic tree or throw them under a scenic bridge because my shot didn't go where I wanted and this caused a loss of skill points. As much as this aggravated me, I was that much more excited when I'd hit a great shot. The one time I shot a 2 on a par-5, which I consider the toughest hole I have ever created, I was jumping up and down in disbelief.\n\n<P>\nI have considered my self a member of the community although not an active one. I have been a lurker on many SimGolf sites. I have downloaded Simjez's Guide and Golf_Bunnies Story Writer. I, too, have been waiting to see how this great game could be made even better and Rybolton has done an incredible job with his mods. My only regret is not knowing the community even existed until it was in decline.\n\n<P>\nNow, this wonderfully unique game rests at the bottom of the bargain bin. It doesn't seem like a fitting end. Although recently, I have seen SimGolf included in a \"Best-of-the-Sims\" package, it looked like it was an afterthought. However, instead of complaining about that, I will rejoice. I will rejoice knowing that I can still play a quick round whenever I feel like it. I will rejoice knowing that the community may fade but will never go away completely. I will rejoice it the magic that is SimGolf.\n\n<P>\nMishuno, old friend. Mishuno.",
       "body_text": "We are gathered here today not to mourn the loss of a woefully under promoted game but to celebrate what made this game so much fun in the first place. At one time or another, who hasn't stayed up past bedtime in the hopes of opening just one more hole or tweaking a course so it plays just right. Even though I only purchased this game 10 months ago, I am proud to say I have developed about 8 or 9 courses. Although only one appears on this site, every course I have created holds a special place in my gaming heart. I have a course named after the streets in the neighborhood I grew up in and another dedicated to my grandmother who passed away 6 years ago. I also have a links course that doesn't have any trees - not a one. It was a lot of fun trying to give each course it's own theme and style. Playing these courses was even more fun than creating them. Quite often, I have wanted to wrap my \"pixelated\" clubs around a scenic tree or throw them under a scenic bridge because my shot didn't go where I wanted and this caused a loss of skill points. As much as this aggravated me, I was that much more excited when I'd hit a great shot. The one time I shot a 2 on a par-5, which I consider the toughest hole I have ever created, I was jumping up and down in disbelief. I have considered my self a member of the community although not an active one. I have been a lurker on many SimGolf sites. I have downloaded Simjez's Guide and Golf_Bunnies Story Writer. I, too, have been waiting to see how this great game could be made even better and Rybolton has done an incredible job with his mods. My only regret is not knowing the community even existed until it was in decline. Now, this wonderfully unique game rests at the bottom of the bargain bin. It doesn't seem like a fitting end. Although recently, I have seen SimGolf included in a \"Best-of-the-Sims\" package, it looked like it was an afterthought. However, instead of complaining about that, I will rejoice. I will rejoice knowing that I can still play a quick round whenever I feel like it. I will rejoice knowing that the community may fade but will never go away completely. I will rejoice it the magic that is SimGolf. Mishuno, old friend. Mishuno.",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],
@@ -52,10 +58,11 @@
       "body_html": "*sniffle*",
       "body_text": "*sniffle*",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],
@@ -72,10 +79,11 @@
       "body_html": "Is Mishuno like Aloha?  Can it mean Hello, and Goodbye?\n\n<P>\nBeautiful eulogy Hormancm, but I can't and I won't accept this final fate for this beloved game.  (As I try in vain to climb into the coffin containing SimGolf)",
       "body_text": "Is Mishuno like Aloha? Can it mean Hello, and Goodbye? Beautiful eulogy Hormancm, but I can't and I won't accept this final fate for this beloved game. (As I try in vain to climb into the coffin containing SimGolf)",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],
@@ -92,10 +100,11 @@
       "body_html": "Beautiful. But I too can't accept the fate. Hmmmm. I the worst comes to the worst and the communtity goes, maybe us regulars could make a website for SimGolf, in place of this one. At least there would be a place for a BBS and a community. <BR>\nTell me what you think!<BR>\nAnd *sniffle* That was a good but a good kind of sad eulogy.<BR>\ncopter <IMG SRC=\"images/icon_emot_happy.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">",
       "body_text": "Beautiful. But I too can't accept the fate. Hmmmm. I the worst comes to the worst and the communtity goes, maybe us regulars could make a website for SimGolf, in place of this one. At least there would be a place for a BBS and a community. Tell me what you think! And *sniffle* That was a good but a good kind of sad eulogy. copter",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],
@@ -112,10 +121,11 @@
       "body_html": "I would be happy to make a website. But unfortunately my courses aren't that good, and my imagination is pretty boring... I'd make a website if other people submitted downloads and stuff.",
       "body_text": "I would be happy to make a website. But unfortunately my courses aren't that good, and my imagination is pretty boring... I'd make a website if other people submitted downloads and stuff.",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],
@@ -132,10 +142,11 @@
       "body_html": "Same. But we could at least have a place for people to be members, I guess. Then expand from there. <BR>\ncopter<IMG SRC=\"images/icon_emot_wink.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">",
       "body_text": "Same. But we could at least have a place for people to be members, I guess. Then expand from there. copter",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],
@@ -152,10 +163,11 @@
       "body_html": "Hmmm...Same layout, I reckon. <BR>\ncopter <IMG SRC=\"images/icon_emot_happy.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">",
       "body_text": "Hmmm...Same layout, I reckon. copter",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],
@@ -172,10 +184,11 @@
       "body_html": "What name do you want for the site? I was thinking either SimGolf Gamer or SimGolf Resource. And it would probably be better as a separate site to the one I have now, so I'll need to find another URL.\n\n<P>\nI know a bit of programming. I'm thinking of making a \"Sims Importer\" type program, that loads the Sims from \"The Sims 1\" and creates characters for them in SimGolf. Faces I wouldn't be able to do, but names, age, gender, etc. Length could be determined by Body, Imagination could be determined by Creativity, and Accuracy could be determined by Logic. Eg, if Body skill is more than five, than the character has length in SimGolf. I already know where the age, bio and gender is saved in the files, but I'll need someone else's help to find where the rest of the info is kept.",
       "body_text": "What name do you want for the site? I was thinking either SimGolf Gamer or SimGolf Resource. And it would probably be better as a separate site to the one I have now, so I'll need to find another URL. I know a bit of programming. I'm thinking of making a \"Sims Importer\" type program, that loads the Sims from \"The Sims 1\" and creates characters for them in SimGolf. Faces I wouldn't be able to do, but names, age, gender, etc. Length could be determined by Body, Imagination could be determined by Creativity, and Accuracy could be determined by Logic. Eg, if Body skill is more than five, than the character has length in SimGolf. I already know where the age, bio and gender is saved in the files, but I'll need someone else's help to find where the rest of the info is kept.",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],
@@ -192,10 +205,11 @@
       "body_html": "I have a site at <A onClick=\"return confirm('You are about to leave TheSims2.com.\\nWe are not responsible for any content you are about to view.');\" HREF=\"http://okiville.simresource.net.\" TARGET=\"_blank\">http://okiville.simresource.net.</A> Do you want to keep the same layout, or make a new layout from scratch?",
       "body_text": "I have a site at http://okiville.simresource.net. Do you want to keep the same layout, or make a new layout from scratch?",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": true,
       "versions": [
@@ -235,10 +249,11 @@
       "body_html": "Hmm...I rather like The SimGolf Resource, because it would accurately describe the site. Thanks for doing all of this! <BR>\nGood idea with The Sims Importer program! I have some sims  from the Sims 1 that we could load. And that sounds really good for the skills. It would work out really well!<BR>\nThanks,<BR>\ncopter",
       "body_text": "Hmm...I rather like The SimGolf Resource, because it would accurately describe the site. Thanks for doing all of this! Good idea with The Sims Importer program! I have some sims from the Sims 1 that we could load. And that sounds really good for the skills. It would work out really well! Thanks, copter",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],
@@ -255,10 +270,11 @@
       "body_html": "Cool! Does that mean The Sims heads?<BR>\ncopter",
       "body_text": "Cool! Does that mean The Sims heads? copter",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],
@@ -275,10 +291,11 @@
       "body_html": "If you want to copy heads from The Sims into SimGolf, that would be cool. That could be some of the first additions to the site. I've already tried making my own heads. Half of them don't show up and the other half the colours go wierd.\n\n<P>\nAlso, has anybody seen cars in SimGolf? I was looking through all the images in the SimGolf directory and found some interesting stuff.",
       "body_text": "If you want to copy heads from The Sims into SimGolf, that would be cool. That could be some of the first additions to the site. I've already tried making my own heads. Half of them don't show up and the other half the colours go wierd. Also, has anybody seen cars in SimGolf? I was looking through all the images in the SimGolf directory and found some interesting stuff.",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],
@@ -295,10 +312,11 @@
       "body_html": "I've started working on the site. If you have any courses, golfers, heads or mods that you would like to submit, email them to <A HREF=\"mailto:greges1986@hotmail.com\">greges1986@hotmail.com</A>",
       "body_text": "I've started working on the site. If you have any courses, golfers, heads or mods that you would like to submit, email them to greges1986@hotmail.com",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],
@@ -315,10 +333,11 @@
       "body_html": "hmmm...and you know those skill things? I may have some interesting Sims, I'll check next time i'm in the game. What's the URL?<BR>\ncopter <IMG SRC=\"images/icon_emot_happy.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">",
       "body_text": "hmmm...and you know those skill things? I may have some interesting Sims, I'll check next time i'm in the game. What's the URL? copter",
       "first_seen_capture": "20060516053443",
-      "last_seen_capture": "20070302054300",
+      "last_seen_capture": "20070708072254",
       "seen_in_captures": [
         "20060516053443",
-        "20070302054300"
+        "20070302054300",
+        "20070708072254"
       ],
       "edited": false,
       "versions": [],

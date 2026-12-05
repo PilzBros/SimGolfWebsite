@@ -1,8 +1,8 @@
 {
-  "generated_utc": "2026-06-16T16:22:18Z",
+  "generated_utc": "2026-12-05T08:11:25Z",
   "source": "simgolf.ea.com Exchange story listings (Wayback Machine)",
   "note": "Stories have no standalone detail page; these rows are parsed from the surviving listing pages.",
-  "count": 266,
+  "count": 272,
   "stories": [
     {
       "id": 1,
@@ -170,6 +170,11 @@
       "author": "eep002"
     },
     {
+      "id": 61,
+      "title": "Mafia Boys",
+      "author": "hitman2107"
+    },
+    {
       "id": 71,
       "title": "Porno Film",
       "author": "ADirtyRumour"
@@ -190,9 +195,19 @@
       "author": "mlsq42"
     },
     {
+      "id": 77,
+      "title": "The Great Trade",
+      "author": "SylverRaven"
+    },
+    {
       "id": 79,
       "title": "Pet Time",
       "author": "everworlder_2001"
+    },
+    {
+      "id": 81,
+      "title": "Life's a Bitch then you Marry one!",
+      "author": "hitman2107"
     },
     {
       "id": 82,
@@ -268,6 +283,11 @@
       "id": 121,
       "title": "Come Back to My Place",
       "author": "nighttimerabbit"
+    },
+    {
+      "id": 122,
+      "title": "Smashing stuff",
+      "author": "mckeeba3"
     },
     {
       "id": 123,
@@ -465,6 +485,11 @@
       "author": "Krinkles"
     },
     {
+      "id": 762,
+      "title": "How Bout those M's",
+      "author": "IGONWA"
+    },
+    {
       "id": 782,
       "title": "Romeo and Juliet Present",
       "author": "DY86"
@@ -498,6 +523,11 @@
       "id": 845,
       "title": "Simpsons Trivia",
       "author": "Baron_Scot92"
+    },
+    {
+      "id": 846,
+      "title": "Cinema",
+      "author": "GraemeK"
     },
     {
       "id": 882,

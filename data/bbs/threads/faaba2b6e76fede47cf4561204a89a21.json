@@ -7,14 +7,19 @@
   "post_count": 5,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053321",
-  "last_capture": "20060516053321",
+  "last_capture": "20070727225942",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053321",
       "wayback_url": "https://web.archive.org/web/20060516053321id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=faaba2b6e76fede47cf4561204a89a21&directoryID=65&startRow=1&openItemID=item.65"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070727225942",
+      "wayback_url": "https://web.archive.org/web/20070727225942id_/http://simgolf.ea.com/bbs/messages.php?threadID=faaba2b6e76fede47cf4561204a89a21&directoryID=65&startRow=1&openItemID=item.65"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "how do you save it?",
       "body_text": "how do you save it?",
       "first_seen_capture": "20060516053321",
-      "last_seen_capture": "20060516053321",
+      "last_seen_capture": "20070727225942",
       "seen_in_captures": [
-        "20060516053321"
+        "20060516053321",
+        "20070727225942"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "I am really good in Simgolf and creating stories that I'm creating a book.The only question is...<BR>\nHow to create a story?Tell me and I'll tell you how to have a good golf course.",
       "body_text": "I am really good in Simgolf and creating stories that I'm creating a book.The only question is... How to create a story?Tell me and I'll tell you how to have a good golf course.",
       "first_seen_capture": "20060516053321",
-      "last_seen_capture": "20060516053321",
+      "last_seen_capture": "20070727225942",
       "seen_in_captures": [
-        "20060516053321"
+        "20060516053321",
+        "20070727225942"
       ],
       "edited": false,
       "versions": [],
@@ -65,9 +72,10 @@
       "body_html": "If you go to <A HREF=\"http://www.simgolfer.co.uk\" TARGET=\"_blank\">http://www.simgolfer.co.uk</A> and click on the Stories page, there is a Storywriter Program at the bottom. It was created by Mike Douglas to help fans write their own stories.\n\n<P>\nA story is usually made up of 4 paragraphs.<BR>\nWhen you write a story, \"Golfer A\" starts the conversation.<BR>\n\"Golfer B\" then usually has the choices of 3 different replies. The 1st reply is always good. The other replies are bad. \n\n<P>\nIf \"Golfer B\" is happy, then they will give a good response and the story goes on to paragraph 2.<BR>\nIf \"Golfer B\" is unhappy, then they will give a bad response and the story ends.\n\n<P>\nIf the golfers work their way through the whole story, then SimGolf classes this as a happy ending, and you get the \"reward\".\n\n<P>\nHope this helps, but if need more info, then just ask. We'll get you writing stories successfully.\n\n<P>\nsimgolfer.co.uk",
       "body_text": "If you go to http://www.simgolfer.co.uk and click on the Stories page, there is a Storywriter Program at the bottom. It was created by Mike Douglas to help fans write their own stories. A story is usually made up of 4 paragraphs. When you write a story, \"Golfer A\" starts the conversation. \"Golfer B\" then usually has the choices of 3 different replies. The 1st reply is always good. The other replies are bad. If \"Golfer B\" is happy, then they will give a good response and the story goes on to paragraph 2. If \"Golfer B\" is unhappy, then they will give a bad response and the story ends. If the golfers work their way through the whole story, then SimGolf classes this as a happy ending, and you get the \"reward\". Hope this helps, but if need more info, then just ask. We'll get you writing stories successfully. simgolfer.co.uk",
       "first_seen_capture": "20060516053321",
-      "last_seen_capture": "20060516053321",
+      "last_seen_capture": "20070727225942",
       "seen_in_captures": [
-        "20060516053321"
+        "20060516053321",
+        "20070727225942"
       ],
       "edited": false,
       "versions": [],
@@ -84,9 +92,10 @@
       "body_html": "Just one little correction... unhappy (negative) responses don't END the story, they just stall on that chapter until they DO get the Happy response.",
       "body_text": "Just one little correction... unhappy (negative) responses don't END the story, they just stall on that chapter until they DO get the Happy response.",
       "first_seen_capture": "20060516053321",
-      "last_seen_capture": "20060516053321",
+      "last_seen_capture": "20070727225942",
       "seen_in_captures": [
-        "20060516053321"
+        "20060516053321",
+        "20070727225942"
       ],
       "edited": false,
       "versions": [],
@@ -103,9 +112,10 @@
       "body_html": "Thanks.Heres the secret on having a good golf course!You must build the golf course far away.Then,Put firmway.",
       "body_text": "Thanks.Heres the secret on having a good golf course!You must build the golf course far away.Then,Put firmway.",
       "first_seen_capture": "20060516053321",
-      "last_seen_capture": "20060516053321",
+      "last_seen_capture": "20070727225942",
       "seen_in_captures": [
-        "20060516053321"
+        "20060516053321",
+        "20070727225942"
       ],
       "edited": false,
       "versions": [],

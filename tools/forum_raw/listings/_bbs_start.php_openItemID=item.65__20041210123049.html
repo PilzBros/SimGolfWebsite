@@ -1,0 +1,226 @@
+
+		<html>
+		<head>
+			<title>SimGolf BBS - Start page</title> 
+			<link rel="stylesheet" type="text/css" href="/mainstyle.css">
+			<script language="javascript" type="text/javascript">
+			// Global variable(s)
+			var gbPreloadFlag = false;
+			
+			// Change navbar images.  (rollovers)
+			function changeNavbarImages(xsImageName, xsSuffix) {
+				var vsCurSection = "chatbbs";
+				
+				if(xsImageName != vsCurSection && gbPreloadFlag) {
+					document.images[xsImageName].src = "/shared/images/navbar/" + xsImageName + xsSuffix + ".gif";
+				}
+			}
+			
+			// Preload navbar images for rollovers.  This is included in this file because rollovers are used primarily only on
+			// navigation buttons, which every pages has.
+			function preloadImages() {
+				var vaFilenames = new Array( "home", "about", "exchange", "chatbbs", "downloads", "register", "help", "sitemap", "eacom", "eastore");
+				var vsPrefix = "/shared/images/navbar/";
+				var vsSuffix = "over.gif";
+				if (document.images) {
+					for (var i=0; i < vaFilenames.length; i++) {
+						var voTheImage = new Image();
+						voTheImage.src = vsPrefix + vaFilenames[i] + vsSuffix;
+					}
+				}
+				gbPreloadFlag = true;	// Set global variable
+			}
+			function main() {
+				preloadImages();
+							}
+			</script>
+								</head>
+		
+		<body marginheight="2" topmargin="2" marginwidth="4" leftmargin="4" style="margin:2; padding:2" onload="main();" >
+		
+		
+<!-- Begin (top) Toolbar Section [toolbar.php]-->
+<table border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td>
+			<a href="/"><img src="/shared/images/navbar/simgolflogo.gif" border="0" width="188" height="68" alt=""></a></td>
+		<td>
+			<a href="/news/register.php" ONMOUSEOVER="changeNavbarImages('register','over');" ONMOUSEOUT="changeNavbarImages('register','');" ONMOUSEUP="changeNavbarImages('register','');"><img src="/shared/images/navbar/register.gif" border="0" name="register" alt="Register" width="140" height="68"></a></td>
+		<td>
+			<a href="/help/" ONMOUSEOVER="changeNavbarImages('help','over');" ONMOUSEOUT="changeNavbarImages('help','');"><img src="/shared/images/navbar/help.gif" border="0" name="help" alt="Help" width="84" height="68"></a></td>
+		<td>
+			<a href="/sitemap/" ONMOUSEOVER="changeNavbarImages('sitemap','over');" ONMOUSEOUT="changeNavbarImages('sitemap','');"><img src="/shared/images/navbar/sitemap.gif" border="0" name="sitemap" alt="Site Map" width="106" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com" target="_blank" ONMOUSEOVER="changeNavbarImages('eacom','over');" ONMOUSEOUT="changeNavbarImages('eacom','');" ONMOUSEUP="changeNavbarImages('eacom','');"><img src="/shared/images/navbar/eacom.gif" border="0" name="eacom" alt="EA.com" width="96" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com/storeEntry.jsp?sSku=14349&sDestinationURL=DETAIL&sEntryPoint=EXPSITE" target="_blank" ONMOUSEOVER="changeNavbarImages('eastore','over');" ONMOUSEOUT="changeNavbarImages('eastore','');" ONMOUSEUP="changeNavbarImages('eastore','');"><img src="/shared/images/navbar/eastore.gif" border="0" name="eastore" alt="EA Store" width="136" height="68"></a></td>
+	</tr>
+</table>
+<!-- End (top) Toolbar Section -->
+		
+		<table width="764" border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td width="163"><img src="/shared/images/spacer.gif" alt="" width="163" height="1"></td>
+			<td width="600"><img src="/shared/images/spacer.gif" alt="" width="600" height="1"></td>
+			<td width="1"><img src="/shared/images/spacer.gif" alt="" width="1" height="1"></td>
+		</tr>
+		<tr>
+			<td valign="top" rowspan="2">
+		
+		<!-- Begin Navbar Section [navbar.php] -->
+
+			<!-- HOME BUTTON -->
+			<a href="/" ONMOUSEOVER="changeNavbarImages('home','over');"  onmouseout="changeNavbarImages('home','');"><img src="/shared/images/navbar/home.gif" border="0" name="home" alt="Home" width="145" height="66"></a><br>
+
+			<!-- ABOUT BUTTON -->
+			<a href="/about/" ONMOUSEOVER="changeNavbarImages('about','over');" onmouseout="changeNavbarImages('about','');"><img src="/shared/images/navbar/about.gif" border="0" name="about" alt="About" width="145" height="60"></a><br>
+
+			<!-- exchange BUTTON -->
+			<a href="/exchange/" ONMOUSEOVER="changeNavbarImages('exchange','over');"  onmouseout="changeNavbarImages('exchange','');"><img src="/shared/images/navbar/exchange.gif" border="0" name="exchange" alt="Exchange" width="145" height="55"></a><br>
+
+			<!-- chatbbs BUTTON -->
+			<a href="/chatbbs/" ONMOUSEOVER="changeNavbarImages('chatbbs','over');"  onmouseout="changeNavbarImages('chatbbs','');"><img src="/shared/images/navbar/chatbbsdown.gif" border="0" name="chatbbs" alt="Chat/BBS" width="145" height="52"></a><br>
+
+			<!-- downloads BUTTON -->
+			<a href="/dloads/" ONMOUSEOVER="changeNavbarImages('downloads','over');"  onmouseout="changeNavbarImages('downloads','');"><img src="/shared/images/navbar/downloads.gif" border="0" name="downloads" alt="Downloads" width="145" height="75"></a><br>
+
+			<!-- firaxis logo -->
+			<a href="http://www.firaxis.com" target="_blank"><img src="/shared/images/navbar/firaxislogo.gif" border="0" alt="Firaxis" width="145" height="64"></a><br>
+
+			<!-- maxis logo -->
+			<a href="http://www.maxis.com" target="_blank"><img src="/shared/images/navbar/maxislogo.gif" border="0" alt="Maxis" width="145" height="64"></a><br>
+
+		<!-- End Navbar Section -->
+
+			</td>
+			<td valign="top" align="center">
+				<!-- Begin Banner Section -->
+				<table border="0" cellspacing="0" cellpadding="0">
+				<tr>
+					<td>
+						<script language="JavaScript1.1" src="/images_common/bannerad_1of2.js"></script>
+					</td>
+					<td><img src="/shared/images/banner/rightbanner.gif" alt="" width="6" height="60" border="0"></td>
+				</tr>
+				<tr>
+					<td valign="top" colspan=2><img src="/shared/images/banner/bottombanner.gif" alt="" width="474" height="6" border="0"></td>
+				</tr>
+				</table>
+				<!-- End Banner Section -->
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="76"></td>
+		</tr>
+		<tr>
+			<td valign="top" align="left">
+		
+<table width="580" border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td width="430">
+		<font face="Arial, Helvetica, Sans-serif" size="2">
+		<span class="Title">SimGolf BBS - Start page</span>
+		</font>
+		</td>
+		
+		<td width="150" align="right" valign="top" nowrap><A HREF="search.php?&openItemID=item.65" TARGET="_self"><IMG SRC="images/icon_search.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="TOP">Search the BBS</A></td>
+	</tr>
+	<tr>
+		<td colspan="2">
+				</td>
+	</tr>
+</table>
+
+<p>				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+					<TR>
+						<TD WIDTH="579"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">Official administrative messages display a gold shield <img src="images/icon_badge.gif">in front. Reply counts or dates in <FONT COLOR="Red">red</FONT> indicate replies/posts are new since your last login.</FONT></TD>
+					</TR>
+				</TABLE>
+				
+				<P>
+						<a name="bbsTop"></a>
+		
+<b>Your last login:</b> Fri Dec 10, 2004 at 04:24 AM PST
+
+
+<br>
+<b>Sort threads by:</b>   <b>date started</b> | <b><a href="start.php?setOptionThreadDate=replyDate&openItemID=item.65">date updated/replied to</a></b>
+<P>
+<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><IMG SRC="images/icon_folder_open.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></TD><TD WIDTH="565" COLSPAN="2" class="wrap" style="width: 565px; word-wrap: break-word;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><B>SimGolf BBS</B> (4)</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up_down.gif"><A class="Link" HREF="start.php?openItemID=item.63" TARGET="_self"><IMG SRC="images/icon_tree_node_collapsed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="start.php?openItemID=item.63" TARGET="_self"><IMG SRC="images/icon_folder_thread_closed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545"  class="wrap" style="width: 545px; word-wrap: break-word;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A class="Link" HREF="start.php?openItemID=item.63" TARGET="_self"><B class='bbsdirectory'>SimGolf Clubhouse</B></A> <br /><span class='detailText'><b>144</b> total thread(s), <b><!--<FONT COLOR="#FF0000">-->0<!--</FONT>--></b> active in last 3 day(s) </span><BR>Basic discussion area for all things SimGolf.</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up_down.gif"><A class="Link" HREF="start.php?openItemID=item.64" TARGET="_self"><IMG SRC="images/icon_tree_node_collapsed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="start.php?openItemID=item.64" TARGET="_self"><IMG SRC="images/icon_folder_thread_closed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545"  class="wrap" style="width: 545px; word-wrap: break-word;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A class="Link" HREF="start.php?openItemID=item.64" TARGET="_self"><B class='bbsdirectory'>Course Designers Corner</B></A> <br /><span class='detailText'><b>58</b> total thread(s), <b><!--<FONT COLOR="#FF0000">-->0<!--</FONT>--></b> active in last 3 day(s) </span><BR>This is the place to go for everyone interested in designing courses.</FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up_down.gif"><A class="Link" HREF="start.php?openItemID=root.1" TARGET="_self"><IMG SRC="images/icon_tree_node_expanded.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer_down.gif"><A class="Link" HREF="start.php?openItemID=root.1" TARGET="_self"><IMG SRC="images/icon_folder_thread_open.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545"  class="wrap" style="width: 545px; word-wrap: break-word;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A class="Link" HREF="start.php?openItemID=root.1" TARGET="_self"><B class='bbsdirectory'><I>Story Room</I></B></A> <br /><span class='detailText'><b>9</b> total thread(s), <b><!--<FONT COLOR="#FF0000">-->0<!--</FONT>--></b> active in last 3 day(s) </span><BR>Interested in creating stories?  Post your questions here!<BR>
+<IMG SRC="images/icon_arrow_up.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="top"><span class='detailText'>Newer 25 thread(s)</span> | <span class='detailtext'>Threads 1 - 9 of 9 shown</span> | <span class='detailText'>Older 25 thread(s)</span><IMG SRC="images/icon_arrow_down.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="top"></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" ROWSPAN="1" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/clear.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALT=""></TD><TD WIDTH="565" COLSPAN="2"><TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+<TR VALIGN="middle"><TD WIDTH="20" HEIGHT="24" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><IMG SRC="images/icon_thread_post.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD COLSPAN="2"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><FONT COLOR="#FF0000"><span class="bbsdirectory">User in read-only mode</span></FONT></A></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&openItemID=item.65&threadID=b7c0de5ba86d59fb53db90ad1b358423&directoryID=65&startRow=1"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="505" BGCOLOR="#FFFEE6" class='bbsmessage'><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" class='bbsmessagehead'><div class='wrap' style='width:305px;position:relative;
+word-wrap: break-word;overflow: hidden;'><A HREF="messages.php?&openItemID=item.65&threadID=b7c0de5ba86d59fb53db90ad1b358423&directoryID=65&startRow=1">animals</A></div><NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1"><span class='detailText'>justin_street228</span></FONT></FONT></TD><TD class='bbsmessageDate' WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000"><span class='detailText'>Apr-27-03 08:25 PM PST</span></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&openItemID=item.65&threadID=5bb589cfef0c16851bec2a67462b18fd&directoryID=65&startRow=1"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="505" class='bbsmessage'><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" class='bbsmessagehead'><div class='wrap' style='width:305px;position:relative;
+word-wrap: break-word;overflow: hidden;'><A HREF="messages.php?&openItemID=item.65&threadID=5bb589cfef0c16851bec2a67462b18fd&directoryID=65&startRow=1">What about a Star Wars story?</A></div><NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1"><span class='detailText'>Ickle_Ronnie</span></FONT></FONT></TD><TD class='bbsmessageDate' WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000"><span class='detailText'>Aug-11-02 09:52 AM PST</span></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&openItemID=item.65&threadID=523abbdceb8ace7982168a23f6f6d052&directoryID=65&startRow=1"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="505" BGCOLOR="#FFFEE6" class='bbsmessage'><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" class='bbsmessagehead'><div class='wrap' style='width:305px;position:relative;
+word-wrap: break-word;overflow: hidden;'><A HREF="messages.php?&openItemID=item.65&threadID=523abbdceb8ace7982168a23f6f6d052&directoryID=65&startRow=1">What's the thing with love stories...?</A></div><NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1"><span class='detailText'>MortenMolf</span></FONT></FONT></TD><TD class='bbsmessageDate' WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000"><span class='detailText'>Jul-29-02 12:17 PM PST</span></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&openItemID=item.65&threadID=faaba2b6e76fede47cf4561204a89a21&directoryID=65&startRow=1"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="505" class='bbsmessage'><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" class='bbsmessagehead'><div class='wrap' style='width:305px;position:relative;
+word-wrap: break-word;overflow: hidden;'><A HREF="messages.php?&openItemID=item.65&threadID=faaba2b6e76fede47cf4561204a89a21&directoryID=65&startRow=1">How to create the story?</A></div><NOBR>(<FONT COLOR="#000000">4 replies</FONT>)</NOBR><BR><FONT SIZE="1"><span class='detailText'>Author_1990</span></FONT></FONT></TD><TD class='bbsmessageDate' WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000"><span class='detailText'>Jul-27-02 01:49 AM PST</span></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&openItemID=item.65&threadID=85c815870b4234539c95a82a634dd501&directoryID=65&startRow=1"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="505" BGCOLOR="#FFFEE6" class='bbsmessage'><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" class='bbsmessagehead'><div class='wrap' style='width:305px;position:relative;
+word-wrap: break-word;overflow: hidden;'><A HREF="messages.php?&openItemID=item.65&threadID=85c815870b4234539c95a82a634dd501&directoryID=65&startRow=1">any suggestions for simpsons stories?</A></div><NOBR>(<FONT COLOR="#000000">3 replies</FONT>)</NOBR><BR><FONT SIZE="1"><span class='detailText'>Baron_Scot92</span></FONT></FONT></TD><TD class='bbsmessageDate' WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000"><span class='detailText'>May-17-02 02:54 PM PST</span></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&openItemID=item.65&threadID=9737c28c37d5b140280debfa13a525e9&directoryID=65&startRow=1"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="505" class='bbsmessage'><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" class='bbsmessagehead'><div class='wrap' style='width:305px;position:relative;
+word-wrap: break-word;overflow: hidden;'><A HREF="messages.php?&openItemID=item.65&threadID=9737c28c37d5b140280debfa13a525e9&directoryID=65&startRow=1">ALL MY STORIES GOT 1ST PLACE, AND I BEAT EVERY PLAYER, INCLUDING THE ACE!!!!!</A></div><NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1"><span class='detailText'>SuperSimSeven</span></FONT></FONT></TD><TD class='bbsmessageDate' WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000"><span class='detailText'>May-10-02 12:16 PM PST</span></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&openItemID=item.65&threadID=5d30678207f9bf0fd29bdd26b9591037&directoryID=65&startRow=1"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="505" BGCOLOR="#FFFEE6" class='bbsmessage'><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" class='bbsmessagehead'><div class='wrap' style='width:305px;position:relative;
+word-wrap: break-word;overflow: hidden;'><A HREF="messages.php?&openItemID=item.65&threadID=5d30678207f9bf0fd29bdd26b9591037&directoryID=65&startRow=1">So what exactly is the purpose of Stories ?</A></div><NOBR>(<FONT COLOR="#000000">2 replies</FONT>)</NOBR><BR><FONT SIZE="1"><span class='detailText'>KombatKarl</span></FONT></FONT></TD><TD class='bbsmessageDate' WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000"><span class='detailText'>Feb-17-02 07:28 AM PST</span></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_streamer.gif"><IMG SRC="images/icon_tree_continue.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&openItemID=item.65&threadID=9b71cc59bed5afcd78da0b4ba22fd3c7&directoryID=65&startRow=1"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="505" class='bbsmessage'><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" class='bbsmessagehead'><div class='wrap' style='width:305px;position:relative;
+word-wrap: break-word;overflow: hidden;'><A HREF="messages.php?&openItemID=item.65&threadID=9b71cc59bed5afcd78da0b4ba22fd3c7&directoryID=65&startRow=1">Tips and format... (continued)</A></div><NOBR>(<FONT COLOR="#000000">1 reply</FONT>)</NOBR><BR><FONT SIZE="1"><span class='detailText'>MaxisSid</span></FONT></FONT></TD><TD class='bbsmessageDate' WIDTH="160" ALIGN="right" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000"><span class='detailText'>Feb-15-02 04:25 PM PST</span></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20"><IMG SRC="images/icon_tree_end.gif" WIDTH="20" HEIGHT="16" BORDER="0"></TD><TD WIDTH="20"><A HREF="messages.php?&openItemID=item.65&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1"><IMG SRC="images/icon_thread.gif" WIDTH="20" HEIGHT="16" BORDER="0"></A></TD><TD WIDTH="505" BGCOLOR="#FFFEE6" class='bbsmessage bbsmessagebottom'><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" class='bbsmessagehead'><div class='wrap' style='width:305px;position:relative;
+word-wrap: break-word;overflow: hidden;'><A HREF="messages.php?&openItemID=item.65&threadID=c77b2a9a83ce6bc3510bddbeed7c89a2&directoryID=65&startRow=1">Tips and format for creating your own SimGolf stories. (long)</A></div><NOBR>(<FONT COLOR="#000000">3 replies</FONT>)</NOBR><BR><FONT SIZE="1"><span class='detailText'>MaxisSid</span></FONT></FONT></TD><TD class='bbsmessageDate bbsmessagebottom' WIDTH="160" ALIGN="right" BGCOLOR="#FFFEE6" NOWRAP><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2" COLOR="#000000"><span class='detailText'>Feb-15-02 04:15 PM PST</span></FONT></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20"></TD><TD COLSPAN="3"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><IMG SRC="images/icon_arrow_up.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="top"><span class='detailText'>Newer 25 thread(s)</span> | <span class='detailtext'>Threads 1 - 9 of 9 shown</span> | <span class='detailText'>Older 25 thread(s)</span><IMG SRC="images/icon_arrow_down.gif" WIDTH="20" HEIGHT="16" BORDER="0" ALIGN="top"></FONT></TD></TR>
+</TABLE></TD></TR>
+<TR VALIGN="top"><TD WIDTH="20" BACKGROUND="images/icon_tree_node_streamer_up.gif"><A class="Link" HREF="start.php?openItemID=item.66" TARGET="_self"><IMG SRC="images/icon_tree_node_collapsed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="20"><A class="Link" HREF="start.php?openItemID=item.66" TARGET="_self"><IMG SRC="images/icon_folder_thread_closed.gif" WIDTH="20" HEIGHT="16" ALT="" BORDER="0"></A></TD><TD WIDTH="545"  class="wrap" style="width: 545px; word-wrap: break-word;"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2"><A class="Link" HREF="start.php?openItemID=item.66" TARGET="_self"><B class='bbsdirectory'>Help</B></A> <br /><span class='detailText'><b>129</b> total thread(s), <b><!--<FONT COLOR="#FF0000">-->0<!--</FONT>--></b> active in last 3 day(s) </span><BR>Need help or have a question?  Post them here.</FONT></TD></TR>
+</TABLE>
+				<P>
+				<TABLE BORDER="0" CELLSPACING="0" CELLPADDING="0">
+					<TR>
+						<TD WIDTH="579"><FONT FACE="Arial, Helvetica, Sans-serif" SIZE="2">
+
+<P>
+<FONT SIZE="1">This BBS is for exchanging tips and commentary with other SimGolf players. It is not intended to answer technical- or customer-support questions. To contact EA customer support, please visit our <a href="/help/">Help page</a>. Inappropriate posts (including profanity, personal attacks, "flooding," etc.) may be deleted. Site abuse may result in being banned.</FONT></FONT></TD>
+					</TR>
+				</TABLE>
+				<p>
+
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="400"></td> <!-- Needed for Mac Netscape <=4.7 to align the content to the top. -->
+		</tr>
+		</table>
+		
+		<p>
+		<table cellspacing="0" cellpadding="0" border="0" width="763">
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center">
+				<a href="http://www.simcity.com" target="_blank"><img src="/shared/images/footer/simcitylogo.gif" alt="SimCity" hspace="5" vspace="0" border="0" width="97" height="33"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.thesims.com" target="_blank"><img src="/shared/images/footer/thesims.gif" alt="The Sims" hspace="5" vspace="0" border="0" width="85" height="43"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.simthemepark.com" target="_blank"><img src="/shared/images/footer/simthemepark.gif" alt="Sim Theme Park" hspace="5" vspace="0" border="0" width="85" height="29"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://simcoaster.ea.com" target="_blank"><img src="/shared/images/footer/simcoaster.jpg" alt="Sim Coaster" hspace="5" vspace="0" border="0" width="93" height="30"></a>
+			</td>
+		</tr>
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center" valign="middle">
+				<a href="http://www.esrb.com" target="_blank"><img src="/shared/images/footer/esrbe.gif" hspace="5" vspace="0" border="0" width="48" height="68" alt="Comic Mischief, Gambling"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><img src="/shared/images/footer/priv.jpg" alt="Privacy Policy" hspace="5" vspace="0" border="0" width="116" height="43"></a>
+			</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td align="center">			
+			<!-- Begin Copyright [copyright.php] -->
+			<a href="http://www.ea.com/global/legal/legalnotice.jsp" target="_blank"><span class="FinePrint">&copy 2002 Electronic Arts Inc. All rights reserved</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/tos.jsp" target="_blank"><span class="FinePrint">Terms of Service</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><span class="FinePrint">Privacy Policy</span></a>			
+			<!-- End Copyright -->
+</td>
+		</tr>
+		</table>
+		
+		<script language="JavaScript1.1" src="/images_common/bannerad_2of2.js"></script>
+		</body>
+		</html>
+		

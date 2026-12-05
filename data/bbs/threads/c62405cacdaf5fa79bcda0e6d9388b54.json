@@ -7,9 +7,9 @@
   "post_count": 3,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 2,
+  "capture_count": 3,
   "first_capture": "20060516053349",
-  "last_capture": "20070228202257",
+  "last_capture": "20070708072444",
   "captures": [
     {
       "startRow": "1",
@@ -20,6 +20,11 @@
       "startRow": "1",
       "capture_timestamp": "20070228202257",
       "wayback_url": "https://web.archive.org/web/20070228202257id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=c62405cacdaf5fa79bcda0e6d9388b54&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070708072444",
+      "wayback_url": "https://web.archive.org/web/20070708072444id_/http://simgolf.ea.com/bbs/messages.php?threadID=c62405cacdaf5fa79bcda0e6d9388b54&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -32,10 +37,11 @@
       "body_html": "I can download stories, but I can't download courses at the exchange. That's pretty wierd.",
       "body_text": "I can download stories, but I can't download courses at the exchange. That's pretty wierd.",
       "first_seen_capture": "20060516053349",
-      "last_seen_capture": "20070228202257",
+      "last_seen_capture": "20070708072444",
       "seen_in_captures": [
         "20060516053349",
-        "20070228202257"
+        "20070228202257",
+        "20070708072444"
       ],
       "edited": false,
       "versions": [],
@@ -52,10 +58,11 @@
       "body_html": "you need to save to championship courses and have to be logged in",
       "body_text": "you need to save to championship courses and have to be logged in",
       "first_seen_capture": "20060516053349",
-      "last_seen_capture": "20070228202257",
+      "last_seen_capture": "20070708072444",
       "seen_in_captures": [
         "20060516053349",
-        "20070228202257"
+        "20070228202257",
+        "20070708072444"
       ],
       "edited": false,
       "versions": [],
@@ -72,10 +79,11 @@
       "body_html": "Hey resreges, I have the same problem. An error comes up saying I am not registered but I know I am. I have tried this a hundred different times. For some reason it is only with the courses download on the exchange that I have problems. I was able to download 2 courses from another fansite. Can anyone help?",
       "body_text": "Hey resreges, I have the same problem. An error comes up saying I am not registered but I know I am. I have tried this a hundred different times. For some reason it is only with the courses download on the exchange that I have problems. I was able to download 2 courses from another fansite. Can anyone help?",
       "first_seen_capture": "20060516053349",
-      "last_seen_capture": "20070228202257",
+      "last_seen_capture": "20070708072444",
       "seen_in_captures": [
         "20060516053349",
-        "20070228202257"
+        "20070228202257",
+        "20070708072444"
       ],
       "edited": false,
       "versions": [],

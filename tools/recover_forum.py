@@ -136,9 +136,10 @@ def refresh_cdx():
             merged[tuple(row)] = row
         print("  /%s -> %d captures" % (prefix, len(rows) - 1))
     out = [["original", "timestamp", "statuscode", "mimetype", "length"]]
-    out.extend(sorted(merged.values(), key=lambda r: (r[0], r[1])))
+    out.extend(merged.values())  # keep cache order; new rows append (PIL-1483)
     tmp = CDX_PATH + ".tmp"
-    json.dump(out, open(tmp, "w"))
+    with open(tmp, "w") as f:  # one row per line, same layout as archive_download.write_cdx
+        f.write("[" + ",\n".join(json.dumps(r, separators=(",", ":")) for r in out) + "]\n")
     os.replace(tmp, CDX_PATH)
     print("  merged CDX now %d rows" % (len(out) - 1))
 
@@ -184,7 +185,7 @@ def enumerate_captures():
 # --------------------------------------------------------------------------- #
 # Fetch
 # --------------------------------------------------------------------------- #
-def fetch(ts, original, retries=5):
+def fetch(ts, original, retries=8):
     raw_url = "https://web.archive.org/web/%sid_/%s" % (ts, original)
     req = urllib.request.Request(raw_url, headers={"User-Agent": UA})
     last = None
@@ -194,7 +195,11 @@ def fetch(ts, original, retries=5):
                 return raw_url, r.read()
         except Exception as e:  # Wayback throttles bursts with 429s / refusals
             last = e
-            time.sleep(4 * (attempt + 1))
+            if getattr(e, "code", None) == 404:
+                break
+        # PIL-1483: longer backoff — the old ladder gave up inside a throttle
+        # window and lost listing captures to "Connection refused".
+        time.sleep(min(60, 6 * (attempt + 1)))
     raise last
 
 

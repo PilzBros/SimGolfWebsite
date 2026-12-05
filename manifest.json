@@ -730,6 +730,17 @@
       "sha256": "829a06bb57e907e0d5cce303710fc222a663ee02c59b2c082af749013aa88908"
     },
     {
+      "local": "bbs/images/icon_emot_wink.gif",
+      "kind": "asset",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com/bbs/images/icon_emot_wink.gif",
+      "wayback_url": "https://web.archive.org/web/20070708072326id_/http://simgolf.ea.com/bbs/images/icon_emot_wink.gif",
+      "capture_timestamp": "20070708072326",
+      "mimetype": "image/gif",
+      "bytes": 211,
+      "sha256": "270c70d63d64f356ad0c4a78704594073f04b9ec8bfd68b9ae0cb4e7e01a12c5"
+    },
+    {
       "local": "bbs/images/icon_folder_open.gif",
       "kind": "asset",
       "storage": "repo",
@@ -807,6 +818,17 @@
       "sha256": "1943e8aa47b00dd119251fd0b5a73038fe62ab9b0834872a898d0542606d06fc"
     },
     {
+      "local": "bbs/images/icon_tree_continue.gif",
+      "kind": "asset",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com/bbs/images/icon_tree_continue.gif",
+      "wayback_url": "https://web.archive.org/web/20070708071658id_/http://simgolf.ea.com/bbs/images/icon_tree_continue.gif",
+      "capture_timestamp": "20070708071658",
+      "mimetype": "image/gif",
+      "bytes": 120,
+      "sha256": "2ef6a468a563ef5510fd0209839ee8fd796150d798bbc77c9568ae4305e5fd4a"
+    },
+    {
       "local": "bbs/images/icon_tree_end.gif",
       "kind": "asset",
       "storage": "repo",
@@ -838,6 +860,50 @@
       "mimetype": "image/gif",
       "bytes": 119,
       "sha256": "2082ab3201d67503305efa8a3d2824c9c8dd1f1194df9a5bfe6b9b4a2770b417"
+    },
+    {
+      "local": "bbs/images/icon_tree_node_streamer_up.gif",
+      "kind": "asset",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com/bbs/images/icon_tree_node_streamer_up.gif",
+      "wayback_url": "https://web.archive.org/web/20070708070953id_/http://simgolf.ea.com/bbs/images/icon_tree_node_streamer_up.gif",
+      "capture_timestamp": "20070708070953",
+      "mimetype": "image/gif",
+      "bytes": 173,
+      "sha256": "7ebf45e3ab9e7d6f1cd05b78032d2375af1c134badc665d4cc324be5b7b39dd5"
+    },
+    {
+      "local": "bbs/images/icon_tree_node_streamer_up_down.gif",
+      "kind": "asset",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com/bbs/images/icon_tree_node_streamer_up_down.gif",
+      "wayback_url": "https://web.archive.org/web/20070708070849id_/http://simgolf.ea.com/bbs/images/icon_tree_node_streamer_up_down.gif",
+      "capture_timestamp": "20070708070849",
+      "mimetype": "image/gif",
+      "bytes": 358,
+      "sha256": "dc974d0f3a8c1a3fe4409a56184641c22e618193c335495939472071b929c2a8"
+    },
+    {
+      "local": "bbs/images/icon_tree_streamer.gif",
+      "kind": "asset",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com/bbs/images/icon_tree_streamer.gif",
+      "wayback_url": "https://web.archive.org/web/20070708071717id_/http://simgolf.ea.com/bbs/images/icon_tree_streamer.gif",
+      "capture_timestamp": "20070708071717",
+      "mimetype": "image/gif",
+      "bytes": 116,
+      "sha256": "db55e2b710c60d95858a41bea735f1edab6d536e2455a28d049d6c72a4311ddd"
+    },
+    {
+      "local": "bbs/images/icon_tree_streamer_down.gif",
+      "kind": "asset",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com/bbs/images/icon_tree_streamer_down.gif",
+      "wayback_url": "https://web.archive.org/web/20070708070940id_/http://simgolf.ea.com/bbs/images/icon_tree_streamer_down.gif",
+      "capture_timestamp": "20070708070940",
+      "mimetype": "image/gif",
+      "bytes": 353,
+      "sha256": "60bfc50384f9e47c77718247edf89ff3a7f660b060594e943f7f7018a5c12610"
     },
     {
       "local": "chatbbs/images/bbsheader.gif",
@@ -1655,6 +1721,17 @@
       "sha256": "b20bced912dc127a7ee41aa3f1d63119713170d7703fc9c45c3a7bf7b26a3551"
     },
     {
+      "local": "exchange/courses/browse/avatar10901806.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=10901806",
+      "wayback_url": "https://web.archive.org/web/20040203184618id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=10901806",
+      "capture_timestamp": "20040203184618",
+      "mimetype": "text/html",
+      "bytes": 16525,
+      "sha256": "18ff5b55bb1c6e85b512bce196e5b70c0310fcb2dbcfa5887149bfca09bb3837"
+    },
+    {
       "local": "exchange/courses/browse/avatar10973391.html",
       "kind": "listing",
       "storage": "repo",
@@ -1763,6 +1840,17 @@
       "mimetype": "text/html",
       "bytes": 19726,
       "sha256": "df87fab357d4a250316c1a6045f96f54c39722b80c77753c3398b24dd4330204"
+    },
+    {
+      "local": "exchange/courses/browse/avatar136595.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=136595",
+      "wayback_url": "https://web.archive.org/web/20020702205655id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=136595",
+      "capture_timestamp": "20020702205655",
+      "mimetype": "text/html",
+      "bytes": 19869,
+      "sha256": "e39574157a8c7d624e2ebef76ea5d2071701f7f74e023c4f680e1bdf6845e45e"
     },
     {
       "local": "exchange/courses/browse/avatar1608905.html",
@@ -1963,6 +2051,17 @@
       "sha256": "7beacd3b12c311c7f205d67c9a2a66fdf4777d6e2be006767fc14e3999fee8c9"
     },
     {
+      "local": "exchange/courses/browse/avatar5092758.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://www.simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=5092758",
+      "wayback_url": "https://web.archive.org/web/20030813062734id_/http://www.simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=5092758",
+      "capture_timestamp": "20030813062734",
+      "mimetype": "text/html",
+      "bytes": 20093,
+      "sha256": "249f2c308394fc849e187227cd97ea0610c2bc95269d7d678c72394314c6de44"
+    },
+    {
       "local": "exchange/courses/browse/avatar5327586.html",
       "kind": "listing",
       "storage": "repo",
@@ -2071,6 +2170,17 @@
       "mimetype": "text/html",
       "bytes": 26212,
       "sha256": "d81b5ec68184a2263aa01c041ed71812318ade31a7341e5948af7421045b3f62"
+    },
+    {
+      "local": "exchange/courses/browse/avatar5755744.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=5755744",
+      "wayback_url": "https://web.archive.org/web/20021020063509id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=5755744",
+      "capture_timestamp": "20021020063509",
+      "mimetype": "text/html",
+      "bytes": 20031,
+      "sha256": "56061010ec460418f66171ca9d92152fcbd98c0b822c7e6bc56c3d545f90612f"
     },
     {
       "local": "exchange/courses/browse/avatar5764548.html",
@@ -2414,6 +2524,17 @@
       "sha256": "a6d1b0f606e2a66f55c5032f2b0c7897971e98dcc7f195a87a5256abb345fb73"
     },
     {
+      "local": "exchange/courses/browse/avatar5966413.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=5966413",
+      "wayback_url": "https://web.archive.org/web/20020417211559id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=5966413",
+      "capture_timestamp": "20020417211559",
+      "mimetype": "text/html",
+      "bytes": 19775,
+      "sha256": "a930e6e7222e93daf1dc2ebc1fb4a39ea4a45349270104247f70006003b1865f"
+    },
+    {
       "local": "exchange/courses/browse/avatar5966499.html",
       "kind": "listing",
       "storage": "repo",
@@ -2711,6 +2832,17 @@
       "sha256": "f6e96c89631424eace310763be95228b8d64ab4f4ac6a7eed6461d650159c497"
     },
     {
+      "local": "exchange/courses/browse/avatar6603100.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=6603100",
+      "wayback_url": "https://web.archive.org/web/20020608220012id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=6603100",
+      "capture_timestamp": "20020608220012",
+      "mimetype": "text/html",
+      "bytes": 19873,
+      "sha256": "1ee1679383825d59113219c12999350810b2ac50ef9a26690dfd906adb26fd7b"
+    },
+    {
       "local": "exchange/courses/browse/avatar6649370.html",
       "kind": "listing",
       "storage": "repo",
@@ -2742,6 +2874,17 @@
       "mimetype": "text/html",
       "bytes": 26618,
       "sha256": "b711a3f38e3fac7fab2116d662a95aec556a799dbe616cf5c27ee8cb7d4d4611"
+    },
+    {
+      "local": "exchange/courses/browse/avatar6812477.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=6812477",
+      "wayback_url": "https://web.archive.org/web/20020609033407id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=6812477",
+      "capture_timestamp": "20020609033407",
+      "mimetype": "text/html",
+      "bytes": 19952,
+      "sha256": "5ff098151e99dfc6577ea09745a9671e24ba37f01d52f76ca9cc960db6b87626"
     },
     {
       "local": "exchange/courses/browse/avatar6843550.html",
@@ -2819,6 +2962,17 @@
       "mimetype": "text/html",
       "bytes": 34525,
       "sha256": "9a90017bb4873c41df519598831d8569a7e77bb25c785b3a87aa347b9f4e0d7b"
+    },
+    {
+      "local": "exchange/courses/browse/avatar7024555.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=7024555",
+      "wayback_url": "https://web.archive.org/web/20021027111727id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=7024555",
+      "capture_timestamp": "20021027111727",
+      "mimetype": "text/html",
+      "bytes": 19908,
+      "sha256": "15936abc88d0896500a98d440d8404b7d982a071b2336209cfdf86691fbd02cb"
     },
     {
       "local": "exchange/courses/browse/avatar7029768.html",
@@ -3195,6 +3349,17 @@
       "sha256": "c0794c069d6de62196ed4f1102d043125068dfbd6d0b2f8a7545fa216cd3a55b"
     },
     {
+      "local": "exchange/courses/browse/avatar7549755.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=7549755",
+      "wayback_url": "https://web.archive.org/web/20021027112717id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=7549755",
+      "capture_timestamp": "20021027112717",
+      "mimetype": "text/html",
+      "bytes": 20009,
+      "sha256": "8cfc8c344f16730c5c632905b2488923b7bd307e93e639f50a5af48c47f648f3"
+    },
+    {
       "local": "exchange/courses/browse/avatar7551222.html",
       "kind": "listing",
       "storage": "repo",
@@ -3204,6 +3369,28 @@
       "mimetype": "text/html",
       "bytes": 38761,
       "sha256": "7d787eab5dc232efefafb833705a4a9009ab16a0c24042ad389833e23a66c9cd"
+    },
+    {
+      "local": "exchange/courses/browse/avatar7556641.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=7556641",
+      "wayback_url": "https://web.archive.org/web/20021020061247id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=7556641",
+      "capture_timestamp": "20021020061247",
+      "mimetype": "text/html",
+      "bytes": 19989,
+      "sha256": "c16d1c2efc7e72dbf109c4b9b1b67438f0dac7e2f47aebbd3177d5acc4c66606"
+    },
+    {
+      "local": "exchange/courses/browse/avatar7572587.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=7572587",
+      "wayback_url": "https://web.archive.org/web/20021020062839id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=7572587",
+      "capture_timestamp": "20021020062839",
+      "mimetype": "text/html",
+      "bytes": 22067,
+      "sha256": "4cc0a3e170fd614902cb0337d6a9bcb09b9ddc48db63ab59a9f7af42ba165558"
     },
     {
       "local": "exchange/courses/browse/avatar7606913.html",
@@ -3349,6 +3536,17 @@
       "sha256": "7a33c33790a18b989e24c8366f54decf02b76755a293ee8bd02a67d747b4152c"
     },
     {
+      "local": "exchange/courses/browse/avatar8414852.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=8414852",
+      "wayback_url": "https://web.archive.org/web/20030205152724id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=8414852",
+      "capture_timestamp": "20030205152724",
+      "mimetype": "text/html",
+      "bytes": 20075,
+      "sha256": "3cae2d139bb386a992f207720f5ceda5b6dc0be48817f2ddb21c7efceb8866b8"
+    },
+    {
       "local": "exchange/courses/browse/avatar8417410.html",
       "kind": "listing",
       "storage": "repo",
@@ -3369,6 +3567,17 @@
       "mimetype": "text/html",
       "bytes": 32381,
       "sha256": "6b268fcc9c13f639ad93b0418ee76e1a440eb77a14ff763ecb54614e5ced2357"
+    },
+    {
+      "local": "exchange/courses/browse/avatar8542171.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=8542171",
+      "wayback_url": "https://web.archive.org/web/20030205152701id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=8542171",
+      "capture_timestamp": "20030205152701",
+      "mimetype": "text/html",
+      "bytes": 20010,
+      "sha256": "6bd3d293c9f954da452346c32196b0f605a2bd3b93bc8459ccea1732a770b6cd"
     },
     {
       "local": "exchange/courses/browse/avatar8575006.html",
@@ -3547,6 +3756,39 @@
       "sha256": "4d143c74c2e543ef116cfd01804eca6827fdc16f14d3ca175748052ae8232053"
     },
     {
+      "local": "exchange/courses/browse/avatar9780473.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://www.simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=9780473",
+      "wayback_url": "https://web.archive.org/web/20030727121357id_/http://www.simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=9780473",
+      "capture_timestamp": "20030727121357",
+      "mimetype": "text/html",
+      "bytes": 20160,
+      "sha256": "61bee3537eaeed00065d7e9068631703a0daeb6007ef30b3b11c8aa9579f3e3f"
+    },
+    {
+      "local": "exchange/courses/browse/avatar9798929.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=9798929",
+      "wayback_url": "https://web.archive.org/web/20030726075455id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=9798929",
+      "capture_timestamp": "20030726075455",
+      "mimetype": "text/html",
+      "bytes": 24268,
+      "sha256": "c7a8719051c43959ddfbaeb3c9802665c80feffabbbd9347b1819a42cd08edb6"
+    },
+    {
+      "local": "exchange/courses/browse/avatar9819076.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://www.simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=9819076",
+      "wayback_url": "https://web.archive.org/web/20030813062102id_/http://www.simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=9819076",
+      "capture_timestamp": "20030813062102",
+      "mimetype": "text/html",
+      "bytes": 20091,
+      "sha256": "1ed0c9b850e77d1a816300b86bcf070e0552d3fe78ca92793f4b6ae8a0958f13"
+    },
+    {
       "local": "exchange/courses/browse/avatar9833877.html",
       "kind": "listing",
       "storage": "repo",
@@ -3556,6 +3798,17 @@
       "mimetype": "text/html",
       "bytes": 22290,
       "sha256": "221dc41739595319aae4e04f65054f32c826148c8f55a3b6cfdb30fad8926bf6"
+    },
+    {
+      "local": "exchange/courses/browse/avatar9902190.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=9902190",
+      "wayback_url": "https://web.archive.org/web/20030726075536id_/http://simgolf.ea.com:80/exchange/courses/results.php?search_avatar_id=9902190",
+      "capture_timestamp": "20030726075536",
+      "mimetype": "text/html",
+      "bytes": 22250,
+      "sha256": "7bdd542d0aa0e6fdd6c3b165ff9f1fe47d24c892678aafeb5b8f5e2b750f39cf"
     },
     {
       "local": "exchange/courses/browse/avatar9902359.html",
@@ -4130,6 +4383,17 @@
       "sha256": "d6271d0f58ee9e4640f47e2e06613bd77729ea193cf19f4e9e456c817931ef27"
     },
     {
+      "local": "exchange/courses/detail/1408.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=1408",
+      "wayback_url": "https://web.archive.org/web/20020521220906id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=1408",
+      "capture_timestamp": "20020521220906",
+      "mimetype": "text/html",
+      "bytes": 3962,
+      "sha256": "59fb7f7d02b1444de5405f938e70ce743bb8482e71444e8f5c2ff77acf246f8b"
+    },
+    {
       "local": "exchange/courses/detail/1421.html",
       "kind": "course",
       "storage": "repo",
@@ -4161,6 +4425,17 @@
       "mimetype": "text/html",
       "bytes": 4126,
       "sha256": "a7e66bb97348d158c97f502a5f0a4262b837c75c42ff38c5f6a96e181c51a816"
+    },
+    {
+      "local": "exchange/courses/detail/143.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=143",
+      "wayback_url": "https://web.archive.org/web/20020608220044id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=143",
+      "capture_timestamp": "20020608220044",
+      "mimetype": "text/html",
+      "bytes": 4017,
+      "sha256": "bc262c01c38499f3957283aa559956547853e19f4d51764b0039edfc87ee88e8"
     },
     {
       "local": "exchange/courses/detail/1441.html",
@@ -4713,6 +4988,28 @@
       "sha256": "9d1861631519fb4690b011914ce494320157beb4bd9a00547180619cd757869c"
     },
     {
+      "local": "exchange/courses/detail/16054.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=16054",
+      "wayback_url": "https://web.archive.org/web/20030726075039id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=16054",
+      "capture_timestamp": "20030726075039",
+      "mimetype": "text/html",
+      "bytes": 4493,
+      "sha256": "25f38ae704de3f993b51d67118d5646bd001ca6778cf828aa2c3ca3b87c1db7a"
+    },
+    {
+      "local": "exchange/courses/detail/16075.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=16075",
+      "wayback_url": "https://web.archive.org/web/20030726075111id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=16075",
+      "capture_timestamp": "20030726075111",
+      "mimetype": "text/html",
+      "bytes": 4061,
+      "sha256": "24fa9a2066dcd66f9a59a3f27351a96bafca7b4daea6d03b669781530eb98908"
+    },
+    {
       "local": "exchange/courses/detail/161.html",
       "kind": "course",
       "storage": "repo",
@@ -4768,6 +5065,17 @@
       "sha256": "1ac1131cee7591820b8039767e5fa0ace0ed4eb4fe59069bb0531c418854d9e8"
     },
     {
+      "local": "exchange/courses/detail/16555.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://www.simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=16555",
+      "wayback_url": "https://web.archive.org/web/20030813070136id_/http://www.simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=16555",
+      "capture_timestamp": "20030813070136",
+      "mimetype": "text/html",
+      "bytes": 4379,
+      "sha256": "3d54d3546c5f78b4b6a2336ee16a0c8cc6b2d10d074a0b15800d692ce1e725b1"
+    },
+    {
       "local": "exchange/courses/detail/16594.html",
       "kind": "course",
       "storage": "repo",
@@ -4790,6 +5098,17 @@
       "sha256": "cb9524852748db67d0a3683a9ca6d52f5651f6727fdc29c9f336c6b79a183957"
     },
     {
+      "local": "exchange/courses/detail/16597.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://www.simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=16597",
+      "wayback_url": "https://web.archive.org/web/20030813071350id_/http://www.simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=16597",
+      "capture_timestamp": "20030813071350",
+      "mimetype": "text/html",
+      "bytes": 4110,
+      "sha256": "ccf9a650a68019ee6344cee32174730aa11467cbe13887cb8586bc612cfd5996"
+    },
+    {
       "local": "exchange/courses/detail/16614.html",
       "kind": "course",
       "storage": "repo",
@@ -4810,6 +5129,17 @@
       "mimetype": "text/html",
       "bytes": 4063,
       "sha256": "756ed3cabe593f3e299c90716cdcf5fd5041b96da7a33456f50601080e45c5da"
+    },
+    {
+      "local": "exchange/courses/detail/16654.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://www.simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=16654",
+      "wayback_url": "https://web.archive.org/web/20030813072342id_/http://www.simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=16654",
+      "capture_timestamp": "20030813072342",
+      "mimetype": "text/html",
+      "bytes": 4505,
+      "sha256": "07e10ecae202a240f460e9b15ab04b27b436d410bd94a5d9388ded26331e4730"
     },
     {
       "local": "exchange/courses/detail/16674.html",
@@ -5098,6 +5428,17 @@
       "sha256": "eb55136ecfc2109059a8fe05c4ee0dd9065304c04a6aaa6b8ee9667590978fbb"
     },
     {
+      "local": "exchange/courses/detail/17534.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://www.simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=17534",
+      "wayback_url": "https://web.archive.org/web/20031016132318id_/http://www.simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=17534",
+      "capture_timestamp": "20031016132318",
+      "mimetype": "text/html",
+      "bytes": 4059,
+      "sha256": "96ef15d565704c9812e684920f79a6c413d2dd1ba262d56be084afc368988724"
+    },
+    {
       "local": "exchange/courses/detail/17535.html",
       "kind": "course",
       "storage": "repo",
@@ -5118,6 +5459,17 @@
       "mimetype": "text/html",
       "bytes": 4048,
       "sha256": "2437a95b61390fa8b7a5c3b19d21396861b560b681df2abb3125f7c1bb387c3d"
+    },
+    {
+      "local": "exchange/courses/detail/17574.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=17574",
+      "wayback_url": "https://web.archive.org/web/20031022070256id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=17574",
+      "capture_timestamp": "20031022070256",
+      "mimetype": "text/html",
+      "bytes": 4128,
+      "sha256": "1af74783834dde8f97380d33d5949346f90e85b74e222442b88383609051d3f9"
     },
     {
       "local": "exchange/courses/detail/176.html",
@@ -5439,6 +5791,17 @@
       "sha256": "1ecd8830c6d8bdaee59af4d503698584e73b7228f5b89fcdf409e9166a968839"
     },
     {
+      "local": "exchange/courses/detail/1881.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=1881",
+      "wayback_url": "https://web.archive.org/web/20020608132752id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=1881",
+      "capture_timestamp": "20020608132752",
+      "mimetype": "text/html",
+      "bytes": 4086,
+      "sha256": "c90c66f4c2e6ff64ea261164a7a527c32b5776c2c737a6a50620a8350c4d2f53"
+    },
+    {
       "local": "exchange/courses/detail/18898.html",
       "kind": "course",
       "storage": "repo",
@@ -5635,6 +5998,17 @@
       "mimetype": "text/html",
       "bytes": 4058,
       "sha256": "c68b4adf56820f1558a580db6fb87575dc3d4fad02d36d684e98c5297c639cb6"
+    },
+    {
+      "local": "exchange/courses/detail/201.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=201",
+      "wayback_url": "https://web.archive.org/web/20020307022745id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=201",
+      "capture_timestamp": "20020307022745",
+      "mimetype": "text/html",
+      "bytes": 4070,
+      "sha256": "07eb7a7de1cf07e52eeb441c97484e39f911ce046aa331b0ef7a0e54a00ed8e0"
     },
     {
       "local": "exchange/courses/detail/202.html",
@@ -6154,6 +6528,17 @@
       "sha256": "0f085964f9f6cb4cac25097211987566a5122ea1bf4bedb3a7568e5ae066e24f"
     },
     {
+      "local": "exchange/courses/detail/280.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=280",
+      "wayback_url": "https://web.archive.org/web/20020525021126id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=280",
+      "capture_timestamp": "20020525021126",
+      "mimetype": "text/html",
+      "bytes": 3954,
+      "sha256": "33fd069dbc49cf0753c8b3a140b463ccd97b242baf5390b2870e3e1a10e26655"
+    },
+    {
       "local": "exchange/courses/detail/286.html",
       "kind": "course",
       "storage": "repo",
@@ -6352,6 +6737,17 @@
       "sha256": "2553766273dc02381dfbd514a574f98e883a3aa132ec28ca486d3a9ace8dffdc"
     },
     {
+      "local": "exchange/courses/detail/3141.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=3141",
+      "wayback_url": "https://web.archive.org/web/20020608142354id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=3141",
+      "capture_timestamp": "20020608142354",
+      "mimetype": "text/html",
+      "bytes": 4049,
+      "sha256": "6d06a1d41da9ed8449fdba2ed12c6244844c850cf07d83bc85e78bc27c8a433a"
+    },
+    {
       "local": "exchange/courses/detail/3142.html",
       "kind": "course",
       "storage": "repo",
@@ -6471,6 +6867,17 @@
       "mimetype": "text/html",
       "bytes": 4174,
       "sha256": "1c91f5fb5d967113e3cf207f54825e433e2d1cd1107430d5385039dc190431df"
+    },
+    {
+      "local": "exchange/courses/detail/3241.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=3241",
+      "wayback_url": "https://web.archive.org/web/20020608161152id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=3241",
+      "capture_timestamp": "20020608161152",
+      "mimetype": "text/html",
+      "bytes": 4313,
+      "sha256": "34732194c73722c91edebdb8ed7642958b0b83b96ab1ad965d45ced31b10e010"
     },
     {
       "local": "exchange/courses/detail/326.html",
@@ -6748,6 +7155,17 @@
       "sha256": "983dee5881b32627ba74af3c2aee0449b87bcce86f90e2ade5f67e01a9ff6f4d"
     },
     {
+      "local": "exchange/courses/detail/3901.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=3901",
+      "wayback_url": "https://web.archive.org/web/20020702210851id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=3901",
+      "capture_timestamp": "20020702210851",
+      "mimetype": "text/html",
+      "bytes": 4205,
+      "sha256": "421747e0097a6a9a3bf3a5bb7a66d24cd6f172dc7f45df10457f19c497fc829e"
+    },
+    {
       "local": "exchange/courses/detail/3902.html",
       "kind": "course",
       "storage": "repo",
@@ -6812,6 +7230,17 @@
       "mimetype": "text/html",
       "bytes": 4145,
       "sha256": "568fc7dbd83ab4c6c023d56028c33f4b716584ec718d6091641eae2d073b6d96"
+    },
+    {
+      "local": "exchange/courses/detail/3961.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=3961",
+      "wayback_url": "https://web.archive.org/web/20020702211919id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=3961",
+      "capture_timestamp": "20020702211919",
+      "mimetype": "text/html",
+      "bytes": 4058,
+      "sha256": "c7def6d6f5eac76e24b86ab01edec04899eeda80e4cba89a358cce65e4972025"
     },
     {
       "local": "exchange/courses/detail/4001.html",
@@ -7441,6 +7870,39 @@
       "sha256": "fcd1f67aee47332bccfada40cfa64fd928e822071f9b7399574a80385b90620b"
     },
     {
+      "local": "exchange/courses/detail/5064.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=5064",
+      "wayback_url": "https://web.archive.org/web/20020816003133id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=5064",
+      "capture_timestamp": "20020816003133",
+      "mimetype": "text/html",
+      "bytes": 4085,
+      "sha256": "7205d9242e7a82b8208caec25dafd27f41d2e9d8e5550847c09668fe41039d8c"
+    },
+    {
+      "local": "exchange/courses/detail/5065.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=5065",
+      "wayback_url": "https://web.archive.org/web/20020816004041id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=5065",
+      "capture_timestamp": "20020816004041",
+      "mimetype": "text/html",
+      "bytes": 4086,
+      "sha256": "65a63e75b46ee8499d7fc126b288ce581f01edd60b69c9fbb6574856d85ccdf5"
+    },
+    {
+      "local": "exchange/courses/detail/5066.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=5066",
+      "wayback_url": "https://web.archive.org/web/20020816004224id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=5066",
+      "capture_timestamp": "20020816004224",
+      "mimetype": "text/html",
+      "bytes": 4079,
+      "sha256": "7be408f74f6c34f91f659af3720267119174d4c76d9a3473812b1f00034b89d2"
+    },
+    {
       "local": "exchange/courses/detail/5067.html",
       "kind": "course",
       "storage": "repo",
@@ -7461,6 +7923,17 @@
       "mimetype": "text/html",
       "bytes": 4255,
       "sha256": "d3020aea223519f614514989298a55414afe04af277305d6ae33e41df37c2aa2"
+    },
+    {
+      "local": "exchange/courses/detail/5084.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=5084",
+      "wayback_url": "https://web.archive.org/web/20020816005222id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=5084",
+      "capture_timestamp": "20020816005222",
+      "mimetype": "text/html",
+      "bytes": 4244,
+      "sha256": "e8582f516a7c83d87686462e37df6e4a3c6735682e3882d9f8ed7168eb8c3662"
     },
     {
       "local": "exchange/courses/detail/5085.html",
@@ -7760,6 +8233,17 @@
       "sha256": "78666d188d4b6ff9d427a56baa2398f08d7be8d0bf32888b4c0ff9ef7e41749c"
     },
     {
+      "local": "exchange/courses/detail/603.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=603",
+      "wayback_url": "https://web.archive.org/web/20021219103735id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=603",
+      "capture_timestamp": "20021219103735",
+      "mimetype": "text/html",
+      "bytes": 4171,
+      "sha256": "294747aa204fd9818859b8ba44bc5e0ac91a2648f2d470eb9d3bf91cbe8d18e1"
+    },
+    {
       "local": "exchange/courses/detail/604.html",
       "kind": "course",
       "storage": "repo",
@@ -8046,6 +8530,17 @@
       "sha256": "c5c0aa203d15e300630a816309264c1ba5933524619170867d6e6911c3fc377a"
     },
     {
+      "local": "exchange/courses/detail/6746.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=6746",
+      "wayback_url": "https://web.archive.org/web/20021020062003id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=6746",
+      "capture_timestamp": "20021020062003",
+      "mimetype": "text/html",
+      "bytes": 4046,
+      "sha256": "69ed7d2311c7d4d0672c0ecdd801997296bfa1dba43debd7ea7ccc700fd9b2f0"
+    },
+    {
       "local": "exchange/courses/detail/6747.html",
       "kind": "course",
       "storage": "repo",
@@ -8090,6 +8585,17 @@
       "sha256": "4bafd892806b8af5a5af7172885fd291df6b2342507634bd8f5b458cb0f7799c"
     },
     {
+      "local": "exchange/courses/detail/6783.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=6783",
+      "wayback_url": "https://web.archive.org/web/20021020063819id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=6783",
+      "capture_timestamp": "20021020063819",
+      "mimetype": "text/html",
+      "bytes": 4143,
+      "sha256": "c7e3eb9a22709e94cc2cb082a5def8f1e4fe39ce0e2b9c3250c15d25e079da26"
+    },
+    {
       "local": "exchange/courses/detail/68.html",
       "kind": "course",
       "storage": "repo",
@@ -8121,6 +8627,17 @@
       "mimetype": "text/html",
       "bytes": 4111,
       "sha256": "e83509b45893840475421428ae7484c505ebfa1654204b54471c64542693492e"
+    },
+    {
+      "local": "exchange/courses/detail/6823.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=6823",
+      "wayback_url": "https://web.archive.org/web/20021020063541id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=6823",
+      "capture_timestamp": "20021020063541",
+      "mimetype": "text/html",
+      "bytes": 4005,
+      "sha256": "f007dfb906b297230b8dad3098bf19bb3779f56ae2d01698e209fa02715128b2"
     },
     {
       "local": "exchange/courses/detail/69.html",
@@ -8178,6 +8695,17 @@
       "sha256": "2b23a208b9e816bb531753df6a1216f9a7440256153f35956cfec043df552a8e"
     },
     {
+      "local": "exchange/courses/detail/7103.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=7103",
+      "wayback_url": "https://web.archive.org/web/20021027113016id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=7103",
+      "capture_timestamp": "20021027113016",
+      "mimetype": "text/html",
+      "bytes": 4100,
+      "sha256": "5e5c9cf07363fa3b79508dee2cf6628d2eea7a99b3baffad39d37658821258cf"
+    },
+    {
       "local": "exchange/courses/detail/7104.html",
       "kind": "course",
       "storage": "repo",
@@ -8220,6 +8748,17 @@
       "mimetype": "text/html",
       "bytes": 4063,
       "sha256": "c1366bbcd9d663df5d3029020556d712ded21ee734c41eba8e78aadbcd9a5de7"
+    },
+    {
+      "local": "exchange/courses/detail/7244.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=7244",
+      "wayback_url": "https://web.archive.org/web/20021219114135id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=7244",
+      "capture_timestamp": "20021219114135",
+      "mimetype": "text/html",
+      "bytes": 4049,
+      "sha256": "768b547ed81aa9c12f7eb3ce1dd203fb5c3ceac52c9a67628fbaa0d860d1645a"
     },
     {
       "local": "exchange/courses/detail/7385.html",
@@ -8706,6 +9245,17 @@
       "sha256": "ea91b640fd0281ffc8ebf8a3f841d479fa9ca1ccca9d99139df73c3d06325953"
     },
     {
+      "local": "exchange/courses/detail/8708.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=8708",
+      "wayback_url": "https://web.archive.org/web/20030219000716id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=8708",
+      "capture_timestamp": "20030219000716",
+      "mimetype": "text/html",
+      "bytes": 3956,
+      "sha256": "ad935057864c7106cf54cf48b5a7d6eef9c7f576c59e324cb0447e4dd25371db"
+    },
+    {
       "local": "exchange/courses/detail/881.html",
       "kind": "course",
       "storage": "repo",
@@ -8728,6 +9278,17 @@
       "sha256": "70103b01d33b138b8bbcf5e8e26f98b493b18adc5f10bf580e935b99c17ba405"
     },
     {
+      "local": "exchange/courses/detail/8904.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=8904",
+      "wayback_url": "https://web.archive.org/web/20030205152555id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=8904",
+      "capture_timestamp": "20030205152555",
+      "mimetype": "text/html",
+      "bytes": 4016,
+      "sha256": "9f9598cfb4ed4c691e785360e9e54e014034e9114259b2c993c18b156e2cc715"
+    },
+    {
       "local": "exchange/courses/detail/8905.html",
       "kind": "course",
       "storage": "repo",
@@ -8748,6 +9309,28 @@
       "mimetype": "text/html",
       "bytes": 4018,
       "sha256": "9dd498eec21935ecffb8f25ff71b753c356346c546cb69e33576fa732abb2193"
+    },
+    {
+      "local": "exchange/courses/detail/8943.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=8943",
+      "wayback_url": "https://web.archive.org/web/20030205154148id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=8943",
+      "capture_timestamp": "20030205154148",
+      "mimetype": "text/html",
+      "bytes": 3991,
+      "sha256": "8c4fa74f8407ad9d1c0d83237897d6fc888d6f35ae57091db8b2c8f65fced2b5"
+    },
+    {
+      "local": "exchange/courses/detail/8964.html",
+      "kind": "course",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=8964",
+      "wayback_url": "https://web.archive.org/web/20030205162359id_/http://simgolf.ea.com:80/exchange/courses/detail/index.php?sg_course_id=8964",
+      "capture_timestamp": "20030205162359",
+      "mimetype": "text/html",
+      "bytes": 3969,
+      "sha256": "9984256beef8d565d0fd3843340637e4fd193001dc13b74b55b507e8a66b41ce"
     },
     {
       "local": "exchange/courses/detail/8983.html",
@@ -9751,6 +10334,17 @@
       "sha256": "42e67fc586dba69be82f94d54d9c273584b7cd51901eca4397332e956a64623a"
     },
     {
+      "local": "exchange/stories/browse/avatar2752724.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/stories/results.php?search_avatar_id=2752724",
+      "wayback_url": "https://web.archive.org/web/20020608151825id_/http://simgolf.ea.com:80/exchange/stories/results.php?search_avatar_id=2752724",
+      "capture_timestamp": "20020608151825",
+      "mimetype": "text/html",
+      "bytes": 19388,
+      "sha256": "2af3d0d56e2d2b8715f44f8e08acccbec3c56ed73d72663e346bf2f445eee094"
+    },
+    {
       "local": "exchange/stories/browse/avatar275903.html",
       "kind": "listing",
       "storage": "repo",
@@ -9826,6 +10420,17 @@
       "mimetype": "text/html",
       "bytes": 19603,
       "sha256": "d5917e6469dc599f4b333966a4169dcc854967271ff3171e1f2275c2cc03cae3"
+    },
+    {
+      "local": "exchange/stories/browse/avatar4433382.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/stories/results.php?search_avatar_id=4433382",
+      "wayback_url": "https://web.archive.org/web/20020608212709id_/http://simgolf.ea.com:80/exchange/stories/results.php?search_avatar_id=4433382",
+      "capture_timestamp": "20020608212709",
+      "mimetype": "text/html",
+      "bytes": 19357,
+      "sha256": "2c125a576aae6598615a8280894e001a19f49a4e7739377f60f58a1cc144b4ae"
     },
     {
       "local": "exchange/stories/browse/avatar4598134.html",
@@ -10015,6 +10620,17 @@
       "sha256": "b8135a6602c5939641a256afa56d97d791b981f9b22bed45f533d317ed26e9c1"
     },
     {
+      "local": "exchange/stories/browse/avatar5857339.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/stories/results.php?search_avatar_id=5857339",
+      "wayback_url": "https://web.archive.org/web/20020328080935id_/http://simgolf.ea.com:80/exchange/stories/results.php?search_avatar_id=5857339",
+      "capture_timestamp": "20020328080935",
+      "mimetype": "text/html",
+      "bytes": 19276,
+      "sha256": "da34b4c5f11be0f9fc5c677b6a2b9f7ed396442e6f6a2f2505a3b54ef0b89f11"
+    },
+    {
       "local": "exchange/stories/browse/avatar5859413.html",
       "kind": "listing",
       "storage": "repo",
@@ -10147,6 +10763,17 @@
       "sha256": "49e02ccb5e9008d3b66fd7545cf11826a78d0d2718a4e43ba88696157f0449ff"
     },
     {
+      "local": "exchange/stories/browse/avatar6032149.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/stories/results.php?search_avatar_id=6032149",
+      "wayback_url": "https://web.archive.org/web/20020608150533id_/http://simgolf.ea.com:80/exchange/stories/results.php?search_avatar_id=6032149",
+      "capture_timestamp": "20020608150533",
+      "mimetype": "text/html",
+      "bytes": 20677,
+      "sha256": "a7683548a99de0ebe5508f87040a28f88b6206aa515c31afa635b23ef619ee3e"
+    },
+    {
       "local": "exchange/stories/browse/avatar6040840.html",
       "kind": "listing",
       "storage": "repo",
@@ -10178,6 +10805,17 @@
       "mimetype": "text/html",
       "bytes": 19243,
       "sha256": "ff725f9ba054b6aa206ad0b01eb06973df573fdb114433e82aa6fc1ca180a8fb"
+    },
+    {
+      "local": "exchange/stories/browse/avatar6095740.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/stories/results.php?search_avatar_id=6095740",
+      "wayback_url": "https://web.archive.org/web/20020608151531id_/http://simgolf.ea.com:80/exchange/stories/results.php?search_avatar_id=6095740",
+      "capture_timestamp": "20020608151531",
+      "mimetype": "text/html",
+      "bytes": 19359,
+      "sha256": "258b0237843290d069fd9c7a483b001c8b28b5d9fca612e68ef1d9a1bd6b19de"
     },
     {
       "local": "exchange/stories/browse/avatar6158838.html",
@@ -10354,6 +10992,17 @@
       "mimetype": "text/html",
       "bytes": 19383,
       "sha256": "d0e28232167b233b92bbce203518d33f5f379ed1ec656fc7b52274d6729d7754"
+    },
+    {
+      "local": "exchange/stories/browse/avatar6512234.html",
+      "kind": "listing",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/exchange/stories/results.php?search_avatar_id=6512234",
+      "wayback_url": "https://web.archive.org/web/20020608153412id_/http://simgolf.ea.com:80/exchange/stories/results.php?search_avatar_id=6512234",
+      "capture_timestamp": "20020608153412",
+      "mimetype": "text/html",
+      "bytes": 19372,
+      "sha256": "982b9b78da10d96de55fb3656f297025103c37645dae04fee37a51332bddb2d9"
     },
     {
       "local": "exchange/stories/browse/avatar6512957.html",
@@ -12171,6 +12820,17 @@
       "sha256": "4c24464d9460f58033d31012989c8cfa75b023860003055b18f938c7a547aceb"
     },
     {
+      "local": "images/shot5_sm.jpg",
+      "kind": "asset",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/images/shot5_sm.jpg",
+      "wayback_url": "https://web.archive.org/web/20011030151943id_/http://simgolf.ea.com:80/images/shot5_sm.jpg",
+      "capture_timestamp": "20011030151943",
+      "mimetype": "image/jpeg",
+      "bytes": 15639,
+      "sha256": "89c7911ec4cd6c72fa42b7faad5422ccc8cdaecaac00a594c1ea3ccd082da0cd"
+    },
+    {
       "local": "images/shot6.jpg",
       "kind": "asset",
       "storage": "repo",
@@ -12202,6 +12862,17 @@
       "mimetype": "image/jpeg",
       "bytes": 15841,
       "sha256": "13a3d743af8863e94666038a125121f45dd3adbe4f68e27a3e9059dc611179d4"
+    },
+    {
+      "local": "images/shot8_sm.jpg",
+      "kind": "asset",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/images/shot8_sm.jpg",
+      "wayback_url": "https://web.archive.org/web/20011030164759id_/http://simgolf.ea.com:80/images/shot8_sm.jpg",
+      "capture_timestamp": "20011030164759",
+      "mimetype": "image/jpeg",
+      "bytes": 14686,
+      "sha256": "95c9cbf5a08871145f5530818c4ea6c376e78e6e4935fe1f304906ad9289ee51"
     },
     {
       "local": "images/simcitylogo.jpg",
@@ -12543,6 +13214,17 @@
       "mimetype": "image/gif",
       "bytes": 61,
       "sha256": "1c477e094ffaaafbb8294d124b573030dee8a5efeea60f60a01fa5ab39020186"
+    },
+    {
+      "local": "images_common/simgolf/images/registerheader.gif",
+      "kind": "asset",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/images_common/simgolf/images/registerheader.gif",
+      "wayback_url": "https://web.archive.org/web/20020402145854id_/http://simgolf.ea.com:80/images_common/simgolf/images/registerheader.gif",
+      "capture_timestamp": "20020402145854",
+      "mimetype": "image/gif",
+      "bytes": 180,
+      "sha256": "0a2d9cad460380e738963ccebd2710a180cbdb750bb083003d5fa51f28d3ee13"
     },
     {
       "local": "images_common/simgolf/images/send.gif",
@@ -14162,6 +14844,17 @@
       "sha256": "d4c4e5364ce9b750707563fecac154d98d9675b8a4bda26359e8f21db0260d05"
     },
     {
+      "local": "shared/images/navbar/sitemapover.gif",
+      "kind": "asset",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/shared/images/navbar/sitemapover.gif",
+      "wayback_url": "https://web.archive.org/web/20020307223653id_/http://simgolf.ea.com:80/shared/images/navbar/sitemapover.gif",
+      "capture_timestamp": "20020307223653",
+      "mimetype": "image/gif",
+      "bytes": 920,
+      "sha256": "d4c4e5364ce9b750707563fecac154d98d9675b8a4bda26359e8f21db0260d05"
+    },
+    {
       "local": "shared/images/spacer.gif",
       "kind": "asset",
       "storage": "repo",
@@ -14237,6 +14930,17 @@
       "mimetype": "text/html",
       "bytes": 11533,
       "sha256": "854c5a052ee698977f5db8643699c1f5fb589f998a742f1aba1a35154eba9200"
+    },
+    {
+      "local": "teleport/simgolf/MaxisGolfTeleX.cab",
+      "kind": "file",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/teleport/simgolf/MaxisGolfTeleX.cab",
+      "wayback_url": "https://web.archive.org/web/20040704091050id_/http://simgolf.ea.com:80/teleport/simgolf/MaxisGolfTeleX.cab",
+      "capture_timestamp": "20040704091050",
+      "mimetype": "text/plain",
+      "bytes": 109872,
+      "sha256": "06e474385a7bf7a2446c6735547f52fc4e71a8889fa219773e1bd09b5d26d1b9"
     },
     {
       "local": "teleport/simgolf/dl_begin.php",
@@ -14316,6 +15020,17 @@
       "sha256": "09d46019c7a75b96187202c3c8412182f27c413a9c3661857923dc8e94e91b7b"
     },
     {
+      "local": "teleport/simgolf/stories/MaxisGolfTeleX.cab",
+      "kind": "file",
+      "storage": "repo",
+      "original_url": "http://simgolf.ea.com:80/teleport/simgolf/stories/MaxisGolfTeleX.cab",
+      "wayback_url": "https://web.archive.org/web/20040907123342id_/http://simgolf.ea.com:80/teleport/simgolf/stories/MaxisGolfTeleX.cab",
+      "capture_timestamp": "20040907123342",
+      "mimetype": "text/plain",
+      "bytes": 109872,
+      "sha256": "06e474385a7bf7a2446c6735547f52fc4e71a8889fa219773e1bd09b5d26d1b9"
+    },
+    {
       "local": "teleport/simgolf/stories/create.php",
       "kind": "page",
       "storage": "repo",
@@ -14382,10 +15097,10 @@
       "sha256": "163afd98306124039c1f40135f701d601115b472680777f8e0c9a7f83564e64b"
     }
   ],
-  "generated_utc": "2026-06-16T16:22:18Z",
+  "generated_utc": "2026-12-05T09:05:53Z",
   "counts": {
-    "total_in_manifest": 1307,
-    "repo": 1306,
+    "total_in_manifest": 1372,
+    "repo": 1371,
     "r2_pending": 1
   }
 }

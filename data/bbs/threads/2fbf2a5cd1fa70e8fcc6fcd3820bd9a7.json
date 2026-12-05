@@ -7,9 +7,9 @@
   "post_count": 9,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 2,
+  "capture_count": 3,
   "first_capture": "20060516053456",
-  "last_capture": "20070302054332",
+  "last_capture": "20070708072943",
   "captures": [
     {
       "startRow": "1",
@@ -20,6 +20,11 @@
       "startRow": "1",
       "capture_timestamp": "20070302054332",
       "wayback_url": "https://web.archive.org/web/20070302054332id_/http://simgolf.ea.com:80/bbs/messages.php?threadID=2fbf2a5cd1fa70e8fcc6fcd3820bd9a7&directoryID=63&startRow=1&openItemID=item.63"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070708072943",
+      "wayback_url": "https://web.archive.org/web/20070708072943id_/http://simgolf.ea.com/bbs/messages.php?threadID=2fbf2a5cd1fa70e8fcc6fcd3820bd9a7&directoryID=63&startRow=1&openItemID=item.63"
     }
   ],
   "posts": [
@@ -32,10 +37,11 @@
       "body_html": "Yes",
       "body_text": "Yes",
       "first_seen_capture": "20060516053456",
-      "last_seen_capture": "20070302054332",
+      "last_seen_capture": "20070708072943",
       "seen_in_captures": [
         "20060516053456",
-        "20070302054332"
+        "20070302054332",
+        "20070708072943"
       ],
       "edited": false,
       "versions": [],
@@ -52,10 +58,11 @@
       "body_html": "It looks like SimGolf and the community is dying, i maybe one of the last people standing by this great game.\n\n<P>\nTHE END IS HERE!",
       "body_text": "It looks like SimGolf and the community is dying, i maybe one of the last people standing by this great game. THE END IS HERE!",
       "first_seen_capture": "20060516053456",
-      "last_seen_capture": "20070302054332",
+      "last_seen_capture": "20070708072943",
       "seen_in_captures": [
         "20060516053456",
-        "20070302054332"
+        "20070302054332",
+        "20070708072943"
       ],
       "edited": false,
       "versions": [],
@@ -72,10 +79,11 @@
       "body_html": "You're not, believe me. I am, and others, like rybolton, dickpierce, gregez etc...are still dedicated to this BBS-I just wouldn't quit just yet.<BR>\ncopter <IMG SRC=\"images/icon_emot_happy.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\">",
       "body_text": "You're not, believe me. I am, and others, like rybolton, dickpierce, gregez etc...are still dedicated to this BBS-I just wouldn't quit just yet. copter",
       "first_seen_capture": "20060516053456",
-      "last_seen_capture": "20070302054332",
+      "last_seen_capture": "20070708072943",
       "seen_in_captures": [
         "20060516053456",
-        "20070302054332"
+        "20070302054332",
+        "20070708072943"
       ],
       "edited": false,
       "versions": [],
@@ -92,10 +100,11 @@
       "body_html": "I'm probably only still around because I haven't taken this link out of my SimCity 4 group.",
       "body_text": "I'm probably only still around because I haven't taken this link out of my SimCity 4 group.",
       "first_seen_capture": "20060516053456",
-      "last_seen_capture": "20070302054332",
+      "last_seen_capture": "20070708072943",
       "seen_in_captures": [
         "20060516053456",
-        "20070302054332"
+        "20070302054332",
+        "20070708072943"
       ],
       "edited": false,
       "versions": [],
@@ -112,10 +121,11 @@
       "body_html": "Is good to know that the dedication of people still exists.",
       "body_text": "Is good to know that the dedication of people still exists.",
       "first_seen_capture": "20060516053456",
-      "last_seen_capture": "20070302054332",
+      "last_seen_capture": "20070708072943",
       "seen_in_captures": [
         "20060516053456",
-        "20070302054332"
+        "20070302054332",
+        "20070708072943"
       ],
       "edited": false,
       "versions": [],
@@ -132,10 +142,11 @@
       "body_html": "\"Gasp!\"  \"Wheeze!\"  Doesn't look good...  Everything is going black...Hey!  Is that Sid Meier at the end of the tunnel?...",
       "body_text": "\"Gasp!\" \"Wheeze!\" Doesn't look good... Everything is going black...Hey! Is that Sid Meier at the end of the tunnel?...",
       "first_seen_capture": "20060516053456",
-      "last_seen_capture": "20070302054332",
+      "last_seen_capture": "20070708072943",
       "seen_in_captures": [
         "20060516053456",
-        "20070302054332"
+        "20070302054332",
+        "20070708072943"
       ],
       "edited": false,
       "versions": [],
@@ -152,10 +163,11 @@
       "body_html": "hehe....but things look a little worse now...why? When your on The Sims website, there are a row of game icons along the bottom. Clicking on one of them takes you to that website. SimGolf link has now been taken away, replaced by the Sims Bustin' Out.....it does make me wonder...IS this the end?<BR>\ncopter <IMG SRC=\"images/icon_emot_happy.gif\" WIDTH=\"16\" HEIGHT=\"16\" BORDER=\"0\" ALIGN=\"TOP\"> (but lets at least stay here and see what happens, and good work both of you for actually staying in a 'caving in on us BBS' hehe)",
       "body_text": "hehe....but things look a little worse now...why? When your on The Sims website, there are a row of game icons along the bottom. Clicking on one of them takes you to that website. SimGolf link has now been taken away, replaced by the Sims Bustin' Out.....it does make me wonder...IS this the end? copter (but lets at least stay here and see what happens, and good work both of you for actually staying in a 'caving in on us BBS' hehe)",
       "first_seen_capture": "20060516053456",
-      "last_seen_capture": "20070302054332",
+      "last_seen_capture": "20070708072943",
       "seen_in_captures": [
         "20060516053456",
-        "20070302054332"
+        "20070302054332",
+        "20070708072943"
       ],
       "edited": false,
       "versions": [],
@@ -172,10 +184,11 @@
       "body_html": "Well, I just bought this game for $9.99 at circuit city.  I wanted to buy it a long while ago, but I must say its a great game.  Its a steal for the price.  And yes with sims 2 coming out and stuff it does look like the beginning and end for me lol.  Thanks sid for a great game.",
       "body_text": "Well, I just bought this game for $9.99 at circuit city. I wanted to buy it a long while ago, but I must say its a great game. Its a steal for the price. And yes with sims 2 coming out and stuff it does look like the beginning and end for me lol. Thanks sid for a great game.",
       "first_seen_capture": "20060516053456",
-      "last_seen_capture": "20070302054332",
+      "last_seen_capture": "20070708072943",
       "seen_in_captures": [
         "20060516053456",
-        "20070302054332"
+        "20070302054332",
+        "20070708072943"
       ],
       "edited": false,
       "versions": [],
@@ -192,10 +205,11 @@
       "body_html": "i come on this bbs every night but no one seems to say anything new!",
       "body_text": "i come on this bbs every night but no one seems to say anything new!",
       "first_seen_capture": "20060516053456",
-      "last_seen_capture": "20070302054332",
+      "last_seen_capture": "20070708072943",
       "seen_in_captures": [
         "20060516053456",
-        "20070302054332"
+        "20070302054332",
+        "20070708072943"
       ],
       "edited": false,
       "versions": [],

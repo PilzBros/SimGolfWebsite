@@ -7,14 +7,19 @@
   "post_count": 3,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 1,
+  "capture_count": 2,
   "first_capture": "20060516053741",
-  "last_capture": "20060516053741",
+  "last_capture": "20070817203043",
   "captures": [
     {
       "startRow": "1",
       "capture_timestamp": "20060516053741",
       "wayback_url": "https://web.archive.org/web/20060516053741id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=a996ff7657b44633afb6b75455452145&directoryID=64&startRow=1&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817203043",
+      "wayback_url": "https://web.archive.org/web/20070817203043id_/http://simgolf.ea.com/bbs/messages.php?threadID=a996ff7657b44633afb6b75455452145&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -27,9 +32,10 @@
       "body_html": "this means the simgolf association gave it a perfect score",
       "body_text": "this means the simgolf association gave it a perfect score",
       "first_seen_capture": "20060516053741",
-      "last_seen_capture": "20060516053741",
+      "last_seen_capture": "20070817203043",
       "seen_in_captures": [
-        "20060516053741"
+        "20060516053741",
+        "20070817203043"
       ],
       "edited": false,
       "versions": [],
@@ -46,9 +52,10 @@
       "body_html": "Thanks, but I finally figured it out for myself. Just had to blow a little dust off the old brain.",
       "body_text": "Thanks, but I finally figured it out for myself. Just had to blow a little dust off the old brain.",
       "first_seen_capture": "20060516053741",
-      "last_seen_capture": "20060516053741",
+      "last_seen_capture": "20070817203043",
       "seen_in_captures": [
-        "20060516053741"
+        "20060516053741",
+        "20070817203043"
       ],
       "edited": false,
       "versions": [],
@@ -65,9 +72,10 @@
       "body_html": "My latest course \"Neon Hights\" recieved a 100 star rating. I recieved a skill upgrade for this, and I am at a complete loss for what this rating means. Anyone that can explain this, please let me know.",
       "body_text": "My latest course \"Neon Hights\" recieved a 100 star rating. I recieved a skill upgrade for this, and I am at a complete loss for what this rating means. Anyone that can explain this, please let me know.",
       "first_seen_capture": "20060516053741",
-      "last_seen_capture": "20060516053741",
+      "last_seen_capture": "20070817203043",
       "seen_in_captures": [
-        "20060516053741"
+        "20060516053741",
+        "20070817203043"
       ],
       "edited": false,
       "versions": [],

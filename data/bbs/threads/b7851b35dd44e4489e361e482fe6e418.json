@@ -7,9 +7,9 @@
   "post_count": 3,
   "deleted_count": 0,
   "edited_count": 0,
-  "capture_count": 2,
+  "capture_count": 3,
   "first_capture": "20060516053556",
-  "last_capture": "20060516055314",
+  "last_capture": "20070817202945",
   "captures": [
     {
       "startRow": "1",
@@ -20,6 +20,11 @@
       "startRow": "26",
       "capture_timestamp": "20060516055314",
       "wayback_url": "https://web.archive.org/web/20060516055314id_/http://www.simgolf.ea.com/bbs/messages.php?threadID=b7851b35dd44e4489e361e482fe6e418&directoryID=64&startRow=26&openItemID=item.64"
+    },
+    {
+      "startRow": "1",
+      "capture_timestamp": "20070817202945",
+      "wayback_url": "https://web.archive.org/web/20070817202945id_/http://simgolf.ea.com/bbs/messages.php?threadID=b7851b35dd44e4489e361e482fe6e418&directoryID=64&startRow=1&openItemID=item.64"
     }
   ],
   "posts": [
@@ -32,10 +37,11 @@
       "body_html": "It is one tree i have seen but i dont know how to get....it is that tree tath have hanging leves/flowers (you can see one @ the 12 green on the augusta course).How do i get those ?",
       "body_text": "It is one tree i have seen but i dont know how to get....it is that tree tath have hanging leves/flowers (you can see one @ the 12 green on the augusta course).How do i get those ?",
       "first_seen_capture": "20060516053556",
-      "last_seen_capture": "20060516055314",
+      "last_seen_capture": "20070817202945",
       "seen_in_captures": [
         "20060516053556",
-        "20060516055314"
+        "20060516055314",
+        "20070817202945"
       ],
       "edited": false,
       "versions": [],
@@ -52,10 +58,11 @@
       "body_html": "Add different benches to some of your scenic trees and those trees will appear.",
       "body_text": "Add different benches to some of your scenic trees and those trees will appear.",
       "first_seen_capture": "20060516053556",
-      "last_seen_capture": "20060516055314",
+      "last_seen_capture": "20070817202945",
       "seen_in_captures": [
         "20060516053556",
-        "20060516055314"
+        "20060516055314",
+        "20070817202945"
       ],
       "edited": false,
       "versions": [],
@@ -72,10 +79,11 @@
       "body_html": "OK thanks...but if i want 2 do a forrest will i have 2 add benches 2 all trees...if so then it will be a path allover the forrest?",
       "body_text": "OK thanks...but if i want 2 do a forrest will i have 2 add benches 2 all trees...if so then it will be a path allover the forrest?",
       "first_seen_capture": "20060516053556",
-      "last_seen_capture": "20060516055314",
+      "last_seen_capture": "20070817202945",
       "seen_in_captures": [
         "20060516053556",
-        "20060516055314"
+        "20060516055314",
+        "20070817202945"
       ],
       "edited": false,
       "versions": [],
