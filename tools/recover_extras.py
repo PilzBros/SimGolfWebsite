@@ -12,6 +12,12 @@ exchange_recover.py:
              final), saved verbatim at /bbs/profile/<N>.html, plus parsed fields
              in data/bbs/profiles.json for the thread template, plus a
              client-side shim at /bbs/profile.php so old profile URLs resolve.
+  chatbbs    The Chat/BBS section landing page (/chatbbs/), the target of the
+             "Chat/BBS" navbar button on every Exchange, profile and history page.
+             recover_forum.py already stores every capture of it under
+             tools/forum_raw/chat/; this publishes the one closest to 2002-06
+             (the 2002 "launching point" page with Chat and BBS entries) at
+             /chatbbs/index.html and /chatbbs/index.php. No network needed.
   search     The BBS "Search the BBS" form (/bbs/search.php). Every captured
              query variant is the same empty form, so ONE representative is
              kept at its original path (same policy as the Exchange search form).
@@ -42,7 +48,7 @@ the file on disk is not re-fetched.
 
 Usage:
   python3 tools/recover_extras.py                       # everything
-  python3 tools/recover_extras.py --only profiles       # profiles|search|prelaunch|history
+  python3 tools/recover_extras.py --only profiles       # profiles|chatbbs|search|prelaunch|history
   python3 tools/recover_extras.py --workers 4
 """
 import argparse
@@ -314,6 +320,35 @@ def do_search(man, workers):
 
 
 # --------------------------------------------------------------------------- #
+# Chat/BBS landing page
+# --------------------------------------------------------------------------- #
+def do_chatbbs(man, workers):
+    fm = json.load(open(os.path.join(REPO, "forum_manifest.json")))["captures"]
+    best = None
+    for rec in fm.values():
+        if rec.get("kind") != "chat":
+            continue
+        path = os.path.join(HERE, "forum_raw", rec["local"])
+        if not os.path.exists(path):
+            continue
+        data = open(path, "rb").read()
+        if is_login_wall(data) or b"Chat/BBS" not in data:
+            continue
+        key = ad.ts_distance(rec["capture_timestamp"])
+        if best is None or key < best[0]:
+            best = (key, rec, data)
+    if not best:
+        print("chatbbs: no usable landing capture")
+        return {"chatbbs": None}
+    _, rec, data = best
+    for rel in ("chatbbs/index.html", "chatbbs/index.php"):
+        save(man, rel, "chatbbs-landing", rec["original_url"], rec["wayback_url"],
+             rec["capture_timestamp"], data)
+    print("chatbbs: published capture %s" % rec["capture_timestamp"])
+    return {"chatbbs": rec["capture_timestamp"]}
+
+
+# --------------------------------------------------------------------------- #
 # 2001 pre-launch site
 # --------------------------------------------------------------------------- #
 HOME_LINK = re.compile(rb'(?i)(href\s*=\s*["\']?)(?:index\.html|\.\./)(\?PHPSESSID=[0-9a-f]+)?(?=["\' >])')
@@ -539,6 +574,10 @@ def write_missing(stats):
         if stats["profiles_failed"]:
             lines.append("  - No usable capture (login wall / fetch failure) for member ids: %s"
                          % ", ".join("`%s`" % u for u in stats["profiles_failed"]))
+    if stats.get("chatbbs"):
+        lines.append("- **Chat/BBS landing page:** `/chatbbs/` restored from the %s capture "
+                     "(the 2002 page). The chat room it links to (`/chat/index.php`) was "
+                     "behind EA's login and was never archived." % stats["chatbbs"])
     if "search_captures" in stats:
         lines.append("- **BBS search form:** %d captures of `/bbs/search.php`, all the same "
                      "empty search form (differing only in the pre-selected category); one "
@@ -575,12 +614,12 @@ def write_missing(stats):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--only", choices=["profiles", "search", "prelaunch", "history"])
+    ap.add_argument("--only", choices=["profiles", "chatbbs", "search", "prelaunch", "history"])
     ap.add_argument("--workers", type=int, default=4)
     args = ap.parse_args()
     man = load_manifest()
     stats = man.get("stats", {})
-    steps = [("profiles", do_profiles), ("search", do_search),
+    steps = [("profiles", do_profiles), ("chatbbs", do_chatbbs), ("search", do_search),
              ("prelaunch", do_prelaunch), ("history", do_history)]
     for name, fn in steps:
         if args.only and args.only != name:

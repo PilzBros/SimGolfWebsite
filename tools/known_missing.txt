@@ -14,11 +14,12 @@
 # as written; the GIF is lost.
 /bbs/images/icon_emot_tongue.gif
 
-# --- Chat board (/chatbbs) landing never recovered ---------------------------
-# Wayback only captured /chatbbs landing/login chrome (images), never a usable
-# index or any chat thread content (PIL-65). The nav/sitemap links to /chatbbs/
-# are kept so the original structure is visible, but there is no page behind them.
-/chatbbs/
+# --- Chat/BBS landing: the chat room and one header image (PIL-1483) ---------
+# /chatbbs/ itself is restored (recover_extras.py --only chatbbs). Its "Chat"
+# entry links to the SimGolf chat room, which was behind EA's login and was
+# never archived. The chat header GIF was never archived (one 2012 404 only).
+/chat/index.php
+/chatbbs/images/chatheader.gif
 
 # --- Demo served by redirect, not as a deployed file -------------------------
 # SimGolfDemo.exe (41 MB) is committed under media/dloads/, but Cloudflare Pages
