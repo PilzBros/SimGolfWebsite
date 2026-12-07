@@ -178,3 +178,7 @@ teleport/simgolf/stories/dl_begin.php -> images/onepixel.gif
 # The live news_old.php had the same broken relative link as its history copies
 # (/news/news/fansites.php is 404 in every capture).
 news/news_old.php -> news/fansites.php
+# Since the page shows its latest (2008) capture, it also carries that capture's
+# broken relative "dloads/" and "help/patch2.php" links (see the history copies above).
+news/news_old.php -> dloads/
+news/news_old.php -> help/patch2.php

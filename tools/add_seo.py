@@ -43,7 +43,8 @@ SITE_NAME = "SimGolf Archive"
 # Appended to every <title> so search results name the game, not just the page
 # ("SimGolf Home Page" alone is unfindable). The original title is kept in full.
 TITLE_SUFFIX = " | Sid Meier's SimGolf Archive"
-BANNER_RE = re.compile(r"<!-- archive-banner:start -->.*?<!-- archive-banner:end -->", re.DOTALL)
+# Our own injected blocks (disclaimer banner, PAGE HISTORY picker) are not page text.
+BANNER_RE = re.compile(r"<!-- (archive-banner|version-picker):start -->.*?<!-- \1:end -->", re.DOTALL)
 NOINDEX_RE = re.compile(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', re.IGNORECASE)
 # The game itself, so search engines can tie every page to it.
 GAME = {
@@ -58,7 +59,7 @@ GAME = {
 START = "<!-- seo:start -->"
 END = "<!-- seo:end -->"
 # Match an existing injected block (across newlines) so re-runs replace it.
-BLOCK_RE = re.compile(re.escape(START) + r".*?" + re.escape(END), re.DOTALL)
+BLOCK_RE = re.compile(re.escape(START) + r".*?" + re.escape(END) + r"\n?", re.DOTALL)
 TITLE_RE = re.compile(r"<title[^>]*>(.*?)</title>", re.IGNORECASE | re.DOTALL)
 HEAD_CLOSE_RE = re.compile(r"</head>", re.IGNORECASE)
 META_DESC_RE = re.compile(

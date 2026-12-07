@@ -28,12 +28,15 @@ exchange_recover.py:
              (simgolf.ea.com/features.html) still resolve; the 2001 home page
              goes to /index-2001.html because /index.html is the Hugo home page,
              and the 2001 pages' links to it are rewritten accordingly.
-  history    Distinct historical versions of every static page. The mirror keeps
-             one capture per URL (closest to 2002-06); this fetches every
-             distinct capture (by CDX digest), compares the VISIBLE TEXT (ads,
-             scripts, session ids, whitespace stripped), and keeps one capture
-             per genuinely different text version under
-             /history/<page>/<timestamp>.html, with an index at /history/.
+  history    Every distinct capture (by CDX digest) of every static page, saved
+             under /history/<page>/<timestamp>.html with an index at /history/
+             and the timeline in data/versions.json. Login walls, error stubs
+             and EA's 2011 maintenance page are skipped; aliases of one page
+             (/, /index.php, /index.html; dir/ and dir/index.php) share one
+             timeline. At build time tools/add_versions.py publishes the LATEST
+             version as the page itself and adds the PAGE HISTORY picker.
+             Each version is flagged when its VISIBLE TEXT (ads, scripts,
+             session ids, whitespace stripped) differs from the one before.
 
 Every saved file is fetched raw (`id_`), cruft-stripped, validated, and recorded
 with origin URL + Wayback URL + timestamp + sha256 in extras_manifest.json.
@@ -427,36 +430,55 @@ def digests_for(path):
     return rows
 
 
+# Captures that are not site content: EA's 2011 multilingual "site is down for
+# maintenance" shell, captured at / after the site closed.
+NOT_CONTENT_TITLES = (b"trouble page",)
+VERSIONS_JSON = os.path.join(REPO, "data", "versions.json")
+
+
+def history_group(path, pages):
+    """The URL whose timeline a capture belongs to. The home page lived at /,
+    /index.php (2002 retail site) and /index.html (2001 pre-launch site); a
+    directory and its index.php are the same page."""
+    if path in ("/index.php", "/index.html"):
+        return "/"
+    if path.endswith("/index.php") and path[:-len("index.php")] in pages:
+        return path[:-len("index.php")]
+    return path
+
+
 def do_history(man, workers):
+    """Every distinct capture (by CDX digest) of every static page, so the site
+    can show the LATEST real capture as the page and offer all older ones in the
+    PAGE HISTORY picker (tools/add_versions.py). Writes data/versions.json."""
     pages = history_pages()
     print("history: %d candidate pages" % len(pages))
-    per_page = {}
-    for i, path in enumerate(pages):
+    caps_by_path, all_ts = {}, {}
+    for path in pages:
         try:
             rows = digests_for(path)
         except Exception as e:
-            print("  CDX digests failed for %s: %s" % (path, e))
-            continue
+            sys.exit("history: CDX digests failed for %s: %s (re-run; nothing written)" % (path, e))
         first = {}
         for o, ts, st, mime, dg in sorted(rows, key=lambda r: r[1]):
             first.setdefault(dg, (ts, o))
-        all_ts = sorted(r[1] for r in rows)
-        per_page[path] = (sorted(first.values()), all_ts)
+        caps_by_path[path] = sorted(first.values())
+        all_ts[path] = sorted(r[1] for r in rows)
         time.sleep(1)
-    jobs = [(p, ts, o) for p, (caps, _) in per_page.items() for ts, o in caps]
-    print("history: %d distinct-digest captures to compare" % len(jobs))
+    jobs = [(p, ts, o) for p, caps in caps_by_path.items() for ts, o in caps]
+    print("history: %d distinct-digest captures to check" % len(jobs))
 
     cache_dir = os.path.join(HERE, ".history_cache")
     os.makedirs(cache_dir, exist_ok=True)
-    texts = {}
+    got = {}
 
     def one(job):
         path, ts, original = job
         key = hashlib.sha1(("%s %s" % (ts, original)).encode()).hexdigest()
         cpath = os.path.join(cache_dir, key)
+        wb = "https://web.archive.org/web/%sid_/%s" % (ts, original)
         if os.path.exists(cpath):
             data = open(cpath, "rb").read()
-            wb = "https://web.archive.org/web/%sid_/%s" % (ts, original)
         else:
             try:
                 wb, data = grab(ts, original)
@@ -467,44 +489,76 @@ def do_history(man, workers):
                 f.write(data)
         if is_login_wall(data) or not ad.valid("page", path, data)[0]:
             return
+        title = re.search(rb"(?is)<title>(.*?)</title>", data)
+        if title and any(t in title.group(1).lower() for t in NOT_CONTENT_TITLES):
+            return
         txt = visible_text(data)
         if len(txt) < 200:   # redirect stubs / error shells, not a page version
             return
         with lock:
-            texts[(path, ts)] = (original, wb, data, hashlib.sha1(txt.encode()).hexdigest())
+            got[(path, ts)] = (original, wb, data, hashlib.sha1(txt.encode()).hexdigest())
 
     run_parallel(one, jobs, workers)
 
-    index = []
-    for path, (caps, all_ts) in sorted(per_page.items()):
-        versions, seen = [], {}
-        for ts, original in caps:
-            got = texts.get((path, ts))
-            if not got:
-                continue
-            original, wb, data, th = got
-            if th in seen:
-                continue
-            seen[th] = ts
-            versions.append((ts, original, wb, data))
+    pageset = set(pages)
+    groups = {}
+    for (path, ts), (original, wb, data, th) in got.items():
+        groups.setdefault(history_group(path, pageset), []).append((ts, path, original, wb, data, th))
+
+    index, keep = [], set()
+    for key in sorted(groups):
+        versions, seen_bytes = [], set()
+        for ts, path, original, wb, data, th in sorted(groups[key], key=lambda r: r[0]):
+            digest = hashlib.sha1(data).hexdigest()
+            if digest in seen_bytes or (versions and versions[-1]["ts"] == ts):
+                continue   # same bytes under another alias URL
+            seen_bytes.add(digest)
+            versions.append({"ts": ts, "path": path, "original": original, "wayback": wb,
+                             "text": th, "data": data})
         if len(versions) < 2:
-            continue   # one text version only: the mirror already has it
-        slug = history_slug(path)
+            continue   # one version only: the page itself, no picker
+        slug = history_slug(key)
+        members = sorted({p for p in pageset if history_group(p, pageset) == key} | {key})
         entries = []
-        for n, (ts, original, wb, data) in enumerate(versions):
-            # a version is "current" until the next distinct version appears
-            until = versions[n + 1][0] if n + 1 < len(versions) else all_ts[-1]
-            rel = "history/%s/%s.html" % (slug, ts)
-            if not have(man, rel, ts):
-                save(man, rel, "history", original, wb, ts, inject_base(data, base_dir(path)),
-                     page=path)
-            entries.append({"ts": ts, "until": until, "rel": rel, "wayback": wb})
-        index.append({"path": path, "slug": slug, "versions": entries,
-                      "captures": len(all_ts), "distinct_digests": len(caps)})
+        for n, v in enumerate(versions):
+            rel = "history/%s/%s.html" % (slug, v["ts"])
+            keep.add(rel)
+            data = inject_base(v["data"], base_dir(v["path"]))
+            if v["path"] in PRELAUNCH and v["path"] != "/index.html":
+                data = rewrite_prelaunch(data)
+            rec = man["files"].get(rel)
+            if not (rec and rec.get("sha256") == ad.sha256(data)
+                    and os.path.exists(os.path.join(STATIC, rel))):
+                save(man, rel, "history", v["original"], v["wayback"], v["ts"], data, page=key)
+            entries.append({"ts": v["ts"], "rel": rel, "url": v["path"], "wayback": v["wayback"],
+                            "text_changed": n == 0 or versions[n - 1]["text"] != v["text"]})
+        index.append({"page": key, "slug": slug, "urls": members,
+                      "captures": sum(len(all_ts[p]) for p in members if p in all_ts),
+                      "versions": entries})
+
+    # Drop history files from an older layout (e.g. the pre-merge /history/index_php/).
+    for rel in [r for r, rec in man["files"].items() if rec["kind"] == "history" and r not in keep]:
+        path = os.path.join(STATIC, rel)
+        if os.path.exists(path):
+            os.remove(path)
+            try:
+                os.rmdir(os.path.dirname(path))
+            except OSError:
+                pass
+        del man["files"][rel]
+
+    with open(VERSIONS_JSON, "w") as f:
+        json.dump({"generator": "tools/recover_extras.py --only history (PIL-1483)",
+                   "note": "Per page: every distinct real capture, oldest first. The last "
+                           "one is what the page shows; tools/add_versions.py builds the "
+                           "PAGE HISTORY picker from this file.",
+                   "pages": index}, f, indent=1)
+        f.write("\n")
     write_history_index(index)
     n = sum(len(p["versions"]) for p in index)
-    print("history: %d pages with >1 text version, %d versions saved" % (len(index), n))
+    print("history: %d pages with >1 version, %d versions saved" % (len(index), n))
     return {"history_pages": len(index), "history_versions": n,
+            "history_text_versions": sum(sum(v["text_changed"] for v in p["versions"]) for p in index),
             "history_candidates": len(pages), "history_compared": len(jobs)}
 
 
@@ -515,22 +569,19 @@ def fmt(ts):
 def write_history_index(index):
     rows = []
     for p in index:
-        if p["path"] in PRELAUNCH:
-            live = "/" + PRELAUNCH[p["path"]].replace("index.html", "")
-        elif p["path"] == "/index.php":
-            live = "/"   # the 2002 home page is the Hugo home
-        else:
-            live = p["path"]
-        rows.append('<h2><code>%s</code></h2>\n<p class="meta">%d captures in the Wayback '
-                    'Machine, %d distinct versions of the text. Current archive copy: '
-                    '<a href="%s">%s</a></p>\n<ol>' % (html.escape(p["path"]), p["captures"],
-                                                       len(p["versions"]), html.escape(live),
-                                                       html.escape(live)))
-        for v in p["versions"]:
-            rows.append('<li><a href="/%s">%s</a> <span class="meta">(captured %s; text '
-                        'unchanged through at least %s) &middot; <a href="%s">Wayback</a>'
-                        '</span></li>' % (v["rel"], fmt(v["ts"]), fmt(v["ts"]),
-                                          fmt(v["until"]), html.escape(v["wayback"])))
+        live = p["page"]
+        rows.append('<h2><a href="%s">%s</a></h2>\n<p class="meta">%d captures in the Wayback '
+                    'Machine, %d distinct versions (%d with different text).</p>\n<ol reversed>'
+                    % (html.escape(live), html.escape(live), p["captures"], len(p["versions"]),
+                       sum(v["text_changed"] for v in p["versions"])))
+        last = p["versions"][-1]
+        for v in reversed(p["versions"]):
+            href = live if v is last else "/" + v["rel"]
+            note = "latest, shown on the page" if v is last else (
+                "text changed" if v["text_changed"] else "same text, layout or ads differ")
+            rows.append('<li><a href="%s">%s</a> <span class="meta">(%s) &middot; '
+                        '<a href="%s">Wayback</a></span></li>'
+                        % (html.escape(href), fmt(v["ts"]), note, html.escape(v["wayback"])))
         rows.append("</ol>")
     page = """<!DOCTYPE html>
 <html lang="en">
@@ -542,17 +593,18 @@ body { font-family: Arial, Helvetica, sans-serif; font-size: 13px; max-width: 82
        margin: 24px auto; padding: 0 16px; color: #222; background: #fff; }
 h1 { font-size: 20px; } h2 { font-size: 15px; margin: 22px 0 4px; }
 .meta { color: #666; font-size: 12px; } li { margin: 2px 0; }
+a { color: #1E5201; }
 </style>
 </head>
 <body>
 <h1>simgolf.ea.com &mdash; page history</h1>
-<p>The archive shows each page as it stood closest to mid-2002. The Wayback Machine
-also holds other versions of many pages, from the 2001 pre-launch site through
-EA's later updates. Below is every version whose <em>visible text</em> differs
-(rotating ads, session ids and layout-only changes are ignored), each saved as the
-raw capture with its date. Generated by <code>tools/recover_extras.py</code>
-(PIL-1483). The <a href="/index-2001.html">2001 pre-launch home page</a> is preserved
-separately.</p>
+<p>Each page of the archive shows its <em>latest</em> real capture. The Wayback
+Machine holds older versions of many pages, from the 2001 pre-launch site
+through EA's later updates. Every distinct capture is listed below and can also
+be reached from the <b>PAGE HISTORY</b> bar at the top of the page itself.
+&ldquo;Same text&rdquo; means only the layout, ads or session codes changed.
+Generated by <code>tools/recover_extras.py</code> (PIL-1483). The
+<a href="/index-2001.html">2001 pre-launch home page</a> is also kept on its own.</p>
 %s
 </body>
 </html>
@@ -594,9 +646,12 @@ def write_missing(stats):
                      "2001 pages render with gaps in their frame.")
     if "history_pages" in stats:
         lines.append("- **Page history:** %d static pages checked, %d distinct captures "
-                     "compared; %d pages had more than one text version, %d versions saved "
-                     "under `/history/`." % (stats["history_candidates"], stats["history_compared"],
-                                             stats["history_pages"], stats["history_versions"]))
+                     "compared; %d pages have more than one real version, %d versions saved "
+                     "under `/history/` (%d with different text). Each page shows its latest "
+                     "real capture; EA's 2011 \"site is down for maintenance\" page is not "
+                     "counted as a version." % (stats["history_candidates"], stats["history_compared"],
+                                                stats["history_pages"], stats["history_versions"],
+                                                stats.get("history_text_versions", 0)))
     lines += ["- **Login walls:** captures that are EA's login/registration form (2002-era "
               "`/bbs/`, `/chat/`, `/edit_avatar/`, `/login/`) are never saved as content.", "",
               EXTRAS_END]

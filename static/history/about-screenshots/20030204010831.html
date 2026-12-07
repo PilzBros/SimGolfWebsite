@@ -1,0 +1,321 @@
+
+		<html>
+		<head><base href="/about/screenshots/">
+			<title>SimGolf: About Sim Golf: Screenshots</title> 
+			<link rel="stylesheet" type="text/css" href="/mainstyle.css">
+			<script language="javascript" type="text/javascript">
+			// Global variable(s)
+			var gbPreloadFlag = false;
+			
+			// Change navbar images.  (rollovers)
+			function changeNavbarImages(xsImageName, xsSuffix) {
+				var vsCurSection = "about";
+				
+				if(xsImageName != vsCurSection && gbPreloadFlag) {
+					document.images[xsImageName].src = "/shared/images/navbar/" + xsImageName + xsSuffix + ".gif";
+				}
+			}
+			
+			// Preload navbar images for rollovers.  This is included in this file because rollovers are used primarily only on
+			// navigation buttons, which every pages has.
+			function preloadImages() {
+				var vaFilenames = new Array( "home", "about", "exchange", "chatbbs", "downloads", "register", "help", "sitemap", "eacom", "eastore");
+				var vsPrefix = "/shared/images/navbar/";
+				var vsSuffix = "over.gif";
+				if (document.images) {
+					for (var i=0; i < vaFilenames.length; i++) {
+						var voTheImage = new Image();
+						voTheImage.src = vsPrefix + vaFilenames[i] + vsSuffix;
+					}
+				}
+				gbPreloadFlag = true;	// Set global variable
+			}
+			function main() {
+				preloadImages();
+							}
+			</script>
+								</head>
+		
+		<body background="images/viewerbg.gif" marginheight="2" topmargin="2" marginwidth="4" leftmargin="4" style="margin:2; padding:2" onload="main();" >
+		
+		
+<!-- Begin (top) Toolbar Section [toolbar.php]-->
+<table border="0" cellspacing="0" cellpadding="0">
+	<tr>
+		<td>
+			<a href="/"><img src="/shared/images/navbar/simgolflogo.gif" border="0" width="188" height="68" alt=""></a></td>
+		<td>
+			<a href="/registration/start.php" ONMOUSEOVER="changeNavbarImages('register','over');" ONMOUSEOUT="changeNavbarImages('register','');" ONMOUSEUP="changeNavbarImages('register','');"><img src="/shared/images/navbar/register.gif" border="0" name="register" alt="Register" width="140" height="68"></a></td>
+		<td>
+			<a href="/help/" ONMOUSEOVER="changeNavbarImages('help','over');" ONMOUSEOUT="changeNavbarImages('help','');"><img src="/shared/images/navbar/help.gif" border="0" name="help" alt="Help" width="84" height="68"></a></td>
+		<td>
+			<a href="/sitemap/" ONMOUSEOVER="changeNavbarImages('sitemap','over');" ONMOUSEOUT="changeNavbarImages('sitemap','');"><img src="/shared/images/navbar/sitemap.gif" border="0" name="sitemap" alt="Site Map" width="106" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com" target="_blank" ONMOUSEOVER="changeNavbarImages('eacom','over');" ONMOUSEOUT="changeNavbarImages('eacom','');" ONMOUSEUP="changeNavbarImages('eacom','');"><img src="/shared/images/navbar/eacom.gif" border="0" name="eacom" alt="EA.com" width="96" height="68"></a></td>
+		<td>
+			<a href="http://www.ea.com/storeEntry.jsp?sSku=14349&sDestinationURL=DETAIL&sEntryPoint=EXPSITE" target="_blank" ONMOUSEOVER="changeNavbarImages('eastore','over');" ONMOUSEOUT="changeNavbarImages('eastore','');" ONMOUSEUP="changeNavbarImages('eastore','');"><img src="/shared/images/navbar/eastore.gif" border="0" name="eastore" alt="EA Store" width="136" height="68"></a></td>
+	</tr>
+</table>
+<!-- End (top) Toolbar Section -->
+		
+		<table width="764" border="0" cellspacing="0" cellpadding="0">
+		<tr>
+			<td width="163"><img src="/shared/images/spacer.gif" alt="" width="163" height="1"></td>
+			<td width="600"><img src="/shared/images/spacer.gif" alt="" width="600" height="1"></td>
+			<td width="1"><img src="/shared/images/spacer.gif" alt="" width="1" height="1"></td>
+		</tr>
+		<tr>
+			<td valign="top" rowspan="2">
+		
+		<!-- Begin Navbar Section [navbar.php] -->
+
+			<!-- HOME BUTTON -->
+			<a href="/" ONMOUSEOVER="changeNavbarImages('home','over');"  onmouseout="changeNavbarImages('home','');"><img src="/shared/images/navbar/home.gif" border="0" name="home" alt="Home" width="145" height="66"></a><br>
+
+			<!-- ABOUT BUTTON -->
+			<a href="/about/" ONMOUSEOVER="changeNavbarImages('about','over');" onmouseout="changeNavbarImages('about','');"><img src="/shared/images/navbar/aboutdown.gif" border="0" name="about" alt="About" width="145" height="60"></a><br>
+
+			<!-- exchange BUTTON -->
+			<a href="/exchange/" ONMOUSEOVER="changeNavbarImages('exchange','over');"  onmouseout="changeNavbarImages('exchange','');"><img src="/shared/images/navbar/exchange.gif" border="0" name="exchange" alt="Exchange" width="145" height="55"></a><br>
+
+			<!-- chatbbs BUTTON -->
+			<a href="/chatbbs/" ONMOUSEOVER="changeNavbarImages('chatbbs','over');"  onmouseout="changeNavbarImages('chatbbs','');"><img src="/shared/images/navbar/chatbbs.gif" border="0" name="chatbbs" alt="Chat/BBS" width="145" height="52"></a><br>
+
+			<!-- downloads BUTTON -->
+			<a href="/dloads/" ONMOUSEOVER="changeNavbarImages('downloads','over');"  onmouseout="changeNavbarImages('downloads','');"><img src="/shared/images/navbar/downloads.gif" border="0" name="downloads" alt="Downloads" width="145" height="75"></a><br>
+
+			<!-- firaxis logo -->
+			<a href="http://www.firaxis.com" target="_blank"><img src="/shared/images/navbar/firaxislogo.gif" border="0" alt="Firaxis" width="145" height="64"></a><br>
+
+			<!-- maxis logo -->
+			<a href="http://www.maxis.com" target="_blank"><img src="/shared/images/navbar/maxislogo.gif" border="0" alt="Maxis" width="145" height="64"></a><br>
+
+		<!-- End Navbar Section -->
+
+			</td>
+			<td valign="top" align="center">
+				<!-- Begin Banner Section -->
+				<table border="0" cellspacing="0" cellpadding="0">
+				<tr>
+					<td>
+						<script language="JavaScript1.1" src="/images_common/bannerad_1of2.js"></script>
+					</td>
+					<td><img src="/shared/images/banner/rightbanner.gif" alt="" width="6" height="60" border="0"></td>
+				</tr>
+				<tr>
+					<td valign="top" colspan=2><img src="/shared/images/banner/bottombanner.gif" alt="" width="474" height="6" border="0"></td>
+				</tr>
+				</table>
+				<!-- End Banner Section -->
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="76"></td>
+		</tr>
+		<tr>
+			<td valign="top" align="left">
+		
+<script language="JavaScript"><!--
+/////////////////// CHANGE THIS TO THE TOTAL OF IMAGES AND THUMBNAILs and the # of # field	
+var gkMaxPics = 21;
+///////////////////
+
+var giCurPic = 1;
+
+// init the page images
+initPageImages();
+
+function scrollPic(xsDirection) {
+	switch(xsDirection) {
+		case "next":
+			giCurPic = 1 + (giCurPic % gkMaxPics);
+			break;
+		case "prev":
+			giCurPic = 1 + ((giCurPic + (gkMaxPics - 2)) % gkMaxPics);
+			break;
+	}
+	
+	showScreen(giCurPic);
+}
+
+function showScreen(xiWhich) {
+	giCurPic = xiWhich; // this is in case the function is called from the thumbnail click
+	document.ScreenNum.CurPicNum.value = xiWhich;
+	document["screenpic"].src = "images/screens/screen" + eval(xiWhich) + ".jpg";
+}
+
+function getNumPics() {
+	return gkMaxPics;
+}
+
+function initPageImages() {
+	if(document.images) {
+    	    prevoff      = new Image();
+ 	      	prevoff.src  = "images/viewer/prevoff.gif";
+        	prevroll     = new Image();
+        	prevroll.src = "images/viewer/prevroll.gif";
+
+        	nextoff     = new Image();
+        	nextoff.src = "images/viewer/nextoff.gif";
+     	    nextroll    = new Image();
+        	nextroll.src = "images/viewer/nextroll.gif";
+	}
+}
+
+function roll(imgName) {
+   if (document.images)   
+   		document.images[imgName].src = eval(imgName + "roll.src");
+}
+
+function off(imgName) {
+	if (document.images)
+			document.images[imgName].src = eval(imgName + "off.src");
+}             
+
+function on(imgName) {
+	if (document.images)
+			document.images[imgName].src = eval(imgName + "on.src");
+}             
+
+// -->
+</script>
+
+<p>
+<!-- Viewer Table -->
+<table border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td colspan="5"><img height="12" width="424" src="images/viewer/top.gif" alt=""></td>
+	</tr>
+	<tr>
+		<td><img height="300" width="12" src="images/viewer/left.gif" alt=""></td>
+		<td width="400"><img height="300" width="400" src="images/screens/screen1.jpg" name="screenpic" alt=""></td>
+		<td><img height="300" width="12" src="images/viewer/right.gif" alt=""></td>
+		<td><img src="../../shared/images/spacer.gif" width="20" height="10" alt=""></td></td>
+		<td width="150" valign="top"><img src="images/screenshotsheader.gif" alt="Screenshots">
+			<font face="Arial,Helvetica,sans-serif" size="2"><p>Take a look at the wonderful world of Sid Meier's SimGolf.</p>
+			<p><i>Use the arrows on the viewer to see different screenshots or
+			click on a thumbnail below to jump directly to that image.</i></font>
+		</td>
+	</tr>
+	<tr>
+		<td colspan="5"><nobr><img src="images/viewer/bottom1.gif" alt=""><a href="#" onmouseover='roll("prev");' onmouseout='off("prev");' onclick='scrollPic("prev");return false;'><img src="images/viewer/prevoff.gif" name="prev" border="0" alt="Previous"></a><a href="#" onmouseover='roll("next");' onmouseout='off("next");' onclick='scrollPic("next");return false'><img src="images/viewer/nextoff.gif" name="next" border="0" alt="Next"></a><img src="images/viewer/bottom2.gif"></nobr></td>
+	</tr>
+	<tr>
+		<td align="center" colspan="3">
+			<form name="ScreenNum">
+			<input type="text" name="CurPicNum" size="4" value="1"> of <font face="courier">
+			<script lanugage="Javascript"><!--
+			document.write(getNumPics());
+			// -->
+			</script>
+			</font>
+			</form>
+		</td>
+		<td></td>
+		<td></td>					
+	</tr>
+</table>
+<br>
+<!-- THUMBNAIL TABLE -->
+<table border="0" cellpadding="0" cellspacing="0">
+	<tr>
+		<td><table bordercolor="#175A34" border="1" cellpadding="8" cellspacing="2">
+				<tr bgcolor="#FFFFEE">
+					<td align="center"><a href="javascript:showScreen(1);"><img src="images/thumbs/screen1.jpg" height="38" width="50" border="0" alt="Screen 1"><br>
+						1</a></td>
+					<td align="center"><a href="javascript:showScreen(2);"><img src="images/thumbs/screen2.jpg" height="38" width="50" border="0" alt="Screen 2"><br>
+						2</a></td>
+					<td align="center"><a href="javascript:showScreen(3);"><img src="images/thumbs/screen3.jpg" height="38" width="50" border="0" alt="Screen 3"><br>
+						3</a></td>
+					<td align="center"><a href="javascript:showScreen(4);"><img src="images/thumbs/screen4.jpg" height="38" width="50" border="0" alt="Screen 4"><br>
+						4</a></td>
+					<td align="center"><a href="javascript:showScreen(5);"><img src="images/thumbs/screen5.jpg" height="38" width="50" border="0" alt="Screen 5"><br>
+						5</a></td>
+					<td align="center"><a href="javascript:showScreen(6);"><img src="images/thumbs/screen6.jpg" height="38" width="50" border="0" alt="Screen 6"><br>
+						6</a></td>
+				</tr>
+				<tr bgcolor="#FFFFEE">
+					<td align="center"><a href="javascript:showScreen(7);"><img src="images/thumbs/screen7.jpg" height="38" width="50" border="0" alt="Screen 7"><br>
+						7</a></td>
+					<td align="center"><a href="javascript:showScreen(8);"><img src="images/thumbs/screen8.jpg" height="38" width="50" border="0" alt="Screen 8"><br>
+						8</a></td>
+					<td align="center"><a href="javascript:showScreen(9);"><img src="images/thumbs/screen9.jpg" height="38" width="50" border="0" alt="Screen 9"><br>
+						9</a></td>
+					<td align="center"><a href="javascript:showScreen(10);"><img src="images/thumbs/screen10.jpg" height="38" width="50" border="0" alt="Screen 10"><br>
+						10</a></td>
+					<td align="center"><a href="javascript:showScreen(11);"><img src="images/thumbs/screen11.jpg" height="38" width="50" border="0" alt="Screen 11"><br>
+						11</a></td>
+					<td align="center"><a href="javascript:showScreen(12);"><img src="images/thumbs/screen12.jpg" height="38" width="50" border="0" alt="Screen 12"><br>
+						12</a></td>
+				</tr>
+				<tr bgcolor="#FFFFEE">
+					<td align="center"><a href="javascript:showScreen(13);"><img src="images/thumbs/screen13.jpg" height="38" width="50" border="0" alt="Screen 13"><br>
+						13</a></td>
+					<td align="center"><a href="javascript:showScreen(14);"><img src="images/thumbs/screen14.jpg" height="38" width="50" border="0" alt="Screen 14"><br>
+						14</a></td>
+					<td align="center"><a href="javascript:showScreen(15);"><img src="images/thumbs/screen15.jpg" height="38" width="50" border="0" alt="Screen 15"><br>
+						15</a></td>
+					<td align="center"><a href="javascript:showScreen(16);"><img src="images/thumbs/screen16.jpg" height="38" width="50" border="0" alt="Screen 16"><br>
+						16</a></td>
+					<td align="center"><a href="javascript:showScreen(17);"><img src="images/thumbs/screen17.jpg" height="38" width="50" border="0" alt="Screen 17"><br>
+						17</a></td>
+					<td align="center"><a href="javascript:showScreen(18);"><img src="images/thumbs/screen18.jpg" height="38" width="50" border="0" alt="Screen 18"><br>
+						18</a></td>
+				</tr>
+				<tr bgcolor="#FFFFEE">
+					<td align="center"><a href="javascript:showScreen(19);"><img src="images/thumbs/screen19.jpg" height="38" width="50" border="0" alt="Screen 19"><br>
+						19</a></td>
+					<td align="center"><a href="javascript:showScreen(20);"><img src="images/thumbs/screen20.jpg" height="38" width="50" border="0" alt="Screen 20"><br>
+						20</a></td>
+					<td align="center"><a href="javascript:showScreen(21);"><img src="images/thumbs/screen21.jpg" height="38" width="50" border="0" alt="Screen 21"><br>
+						21</a></td>
+					<td>&nbsp;</td>
+					<td>&nbsp;</td>
+					<td>&nbsp;</td>
+				</tr>
+
+			</table></td>
+		<td><img height="20" width="25" src="../../shared/images/spacer.gif" alt=""></td>
+		<td width="150" valign="top">
+				<font face="Arial,Helvetica,sans-serif" size="2"><i>Click on a thumbnail to jump directly to that image.</i></font>
+		</td>
+	</tr>
+</table>
+
+			</td>
+			<td><img src="/shared/images/spacer.gif" alt="" width="1" height="400"></td> <!-- Needed for Mac Netscape <=4.7 to align the content to the top. -->
+		</tr>
+		</table>
+		
+		<p>
+		<table cellspacing="0" cellpadding="0" border="0" width="763">
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center">
+				<a href="http://www.simcity.com" target="_blank"><img src="/shared/images/footer/simcitylogo.gif" alt="SimCity" hspace="5" vspace="0" border="0" width="97" height="33"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.thesims.com" target="_blank"><img src="/shared/images/footer/thesims.gif" alt="The Sims" hspace="5" vspace="0" border="0" width="85" height="43"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.simthemepark.com" target="_blank"><img src="/shared/images/footer/simthemepark.gif" alt="Sim Theme Park" hspace="5" vspace="0" border="0" width="85" height="29"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://simcoaster.ea.com" target="_blank"><img src="/shared/images/footer/simcoaster.jpg" alt="Sim Coaster" hspace="5" vspace="0" border="0" width="93" height="30"></a>
+			</td>
+		</tr>
+		<tr>
+			<td width="183"></td>
+			<td width="580" align="center" valign="middle">
+				<a href="http://www.esrb.com" target="_blank"><img src="/shared/images/footer/esrbe.gif" hspace="5" vspace="0" border="0" width="48" height="68" alt="Everyone"></a>
+				&nbsp;&nbsp;&nbsp;<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><img src="/shared/images/footer/priv.jpg" alt="Privacy Policy" hspace="5" vspace="0" border="0" width="116" height="43"></a>
+			</td>
+		</tr>
+		<tr>
+			<td></td>
+			<td align="center">			
+			<!-- Begin Copyright [copyright.php] -->
+			<a href="http://www.ea.com/global/legal/legalnotice.jsp" target="_blank"><span class="FinePrint">&copy 2002 Electronic Arts Inc. All rights reserved</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/tos.jsp" target="_blank"><span class="FinePrint">Terms of Service</span></a> &nbsp; 
+			<a href="http://www.ea.com/global/legal/privacy.jsp" target="_blank"><span class="FinePrint">Privacy Policy</span></a>			
+			<!-- End Copyright -->
+</td>
+		</tr>
+		</table>
+		
+		<script language="JavaScript1.1" src="/images_common/bannerad_2of2.js"></script>
+		</body>
+		</html>
+		
