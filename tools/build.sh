@@ -17,7 +17,7 @@
 # Cloudflare Pages: set the build command to `bash tools/build.sh`, output dir
 # `public`, env `HUGO_VERSION=0.131.0` and `SITE_URL=https://golf.pilzbros.com`.
 # Do NOT deploy a plain `hugo` build: the disclaimer banner, the PAGE HISTORY picker
-# and the latest-capture pages (PIL-1483) are added by this script, so a bare `hugo`
+# and the latest-capture pages are added by this script, so a bare `hugo`
 # build would publish pages without them (and with the wrong page versions).
 #
 # NOTE: tools/gen_redirects.py is intentionally NOT run here. It regenerates the

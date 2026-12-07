@@ -5,16 +5,16 @@
 #
 # Add nothing here to "make the check pass" — only entries that are real, verified,
 # and documented losses. A line may be scoped to source pages with
-# `SOURCE_PREFIX -> URL_SUBSTRING` (PIL-1483).
+# `SOURCE_PREFIX -> URL_SUBSTRING`.
 
 # --- Forum emoticons never captured by the Wayback Machine -------------------
 # Posts used this EA emoticon, but it is absent from all 21,711 domain captures in
-# the full (paged) CDX index. icon_emot_wink.gif, listed here before PIL-1483, was
+# the full (paged) CDX index. icon_emot_wink.gif, listed here before the coverage audit, was
 # found in the full index and is now recovered. The <img> reference is preserved
 # as written; the GIF is lost.
 /bbs/images/icon_emot_tongue.gif
 
-# --- Chat/BBS landing: the chat room and one header image (PIL-1483) ---------
+# --- Chat/BBS landing: the chat room and one header image ---------
 # /chatbbs/ itself is restored (recover_extras.py --only chatbbs). Its "Chat"
 # entry links to the SimGolf chat room, which was behind EA's login and was
 # never archived. The chat header GIF was never archived (one 2012 404 only).
@@ -24,11 +24,11 @@
 # --- Demo served by redirect, not as a deployed file -------------------------
 # SimGolfDemo.exe (41 MB) is committed under media/dloads/, but Cloudflare Pages
 # rejects files over 25 MiB, so it is not in public/. On Cloudflare, static/_redirects
-# sends /dloads/SimGolfDemo.exe to the Wayback Machine copy (PIL-1483). The link
+# sends /dloads/SimGolfDemo.exe to the Wayback Machine copy. The link
 # check cannot see redirects, so the link is listed here.
 SimGolfDemo.exe
 
-# --- Exchange course screenshots never captured (PIL-66/PIL-70) --------------
+# --- Exchange course screenshots never captured --------------
 # Course detail pages name a listing thumbnail and a full screenshot under the
 # gated /sg_exchange media tree. The Internet Archive stored these unevenly:
 # thumbnails survived far more often than full images, and most were never
@@ -120,7 +120,7 @@ images/global/blue.gif
 
 # exchange-generated:end >>>
 
-# --- 2001 pre-launch site: never archived (PIL-1483) -------------------------
+# --- 2001 pre-launch site: never archived -------------------------
 # The 2001 pages (restored at /features.html, /sid.html, /demo.html, /news.html,
 # /index-2001.html, /screenshots/, /chatlogs/ ... and their /history/ versions)
 # link to pages and images the Wayback Machine never stored: each is absent from
@@ -155,7 +155,7 @@ downloads/Fansite%20Kit.zip
 downloads/SimGolf_FiraxisThemePack.zip
 downloads/Sid%20Meier%27s%20SimGolf%20DEMO.exe
 
-# --- Old page versions with links that were already broken (PIL-1483) -------
+# --- Old page versions with links that were already broken -------
 # Early /news/news_old.php captures linked "dloads/", "help/patch2.php" and
 # "news/fansites.php" relative to /news/, which 404ed on the live site too
 # (/news/dloads/ and /news/help/patch2.php are 404 in every capture).
@@ -164,7 +164,7 @@ history/news-news_old_php/ -> help/patch2.php
 history/news-news_old_php/ -> news/fansites.php
 
 # --- Archived .php pages: gaps found once .php pages were link-checked ------
-# (PIL-1483) linkcheck.py used to scan only *.html, so links inside the archived
+# linkcheck.py used to scan only *.html, so links inside the archived
 # .php pages were never checked. Every gap below was verified against the CDX.
 # Account pages behind EA's login (only the login form was ever archived):
 registration/ -> /edit_avatar/manage.php

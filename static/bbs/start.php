@@ -11,7 +11,7 @@
   var did = oid.indexOf('item.') === 0 ? oid.slice(5) : oid;
   var dest = did ? '/bbs/' + encodeURIComponent(did) + '/' : '/bbs/';
   // Profile pages link start.php?openItemID=item.<dir>#<threadID>: the thread
-  // the member posted in. Go straight to that thread. (PIL-1483)
+  // the member posted in. Go straight to that thread.
   var tid = (location.hash || '').slice(1);
   if (did && /^[0-9a-f]{32}$/i.test(tid)) dest += tid.toLowerCase() + '/';
   location.replace(dest);

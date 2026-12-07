@@ -36,7 +36,7 @@ import re
 import sys
 
 # The production origin used for canonical/OG URLs and the sitemap: the Cloudflare
-# Pages custom domain (PIL-1483). Override with --base-url / SITE_URL. It is
+# Pages custom domain. Override with --base-url / SITE_URL. It is
 # deliberately NOT the dead original (simgolf.ea.com).
 DEFAULT_BASE_URL = "https://golf.pilzbros.com"
 SITE_NAME = "SimGolf Archive"
@@ -218,7 +218,7 @@ def visible_text(head_stripped_html):
 
 def process(path, rel_path, base_url, check):
     # surrogateescape round-trips the bytes exactly: most captures are Latin-1,
-    # and errors="replace" (PIL-68) silently turned every é/©/’ into U+FFFD.
+    # and errors="replace" silently turned every é/©/’ into U+FFFD.
     with open(path, "r", encoding="utf-8", errors="surrogateescape") as fh:
         original = fh.read()
 

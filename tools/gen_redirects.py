@@ -7,7 +7,7 @@ The 2002 site addressed its forum and Exchange with query strings:
     /bbs/start.php?openItemID=item.<dir>
     /exchange/courses/detail/index.php?sg_course_id=<n>
 
-PIL-67 flattened those to clean static paths (``/bbs/<dir>/<hex>/`` etc.), but
+build_bbs.py flattened those to clean static paths (``/bbs/<dir>/<hex>/`` etc.), but
 people cite the *old* URLs. We want an inbound old link to land on the right
 archived page.
 
@@ -35,7 +35,7 @@ This tool generates three committed files under ``static/`` (Hugo copies them in
 
 The Exchange shims (``detail/index.php`` → ``detail/N.html``, ``results.php`` →
 ``browse/<slug>.html``) depend on the slug rules owned by the Exchange recovery
-(PIL-66) and are generated in the post-PIL-66 finalize pass, not here.
+and are generated in the post-recovery finalize pass, not here.
 
 Stdlib only. Idempotent — every file is fully regenerated each run.
 
@@ -78,13 +78,13 @@ REDIRECTS = """\
 # Cloudflare Pages rejects files over 25 MiB, so it is not deployed. Send the
 # download to the raw Wayback Machine capture (`id_` = the original bytes, the
 # same capture the repo copy and its manifest sha256 come from). 302, not 301:
-# the target may change if the file is self-hosted later. (PIL-1483)
+# the target may change if the file is self-hosted later.
 /dloads/SimGolfDemo.exe https://web.archive.org/web/20060303045933id_/http://simgolf.ea.com/dloads/SimGolfDemo.exe 302
 
 # /index.php was the 2002 home page (46 archived captures). Our home page is
 # served at /, so old links to /index.php (and the inert ?login=true login link)
 # go there. Safe as a path-level rule: every variant of /index.php means "home".
-# The static/index.php shim does the same on hosts without _redirects. (PIL-1483)
+# The static/index.php shim does the same on hosts without _redirects.
 /index.php / 301
 """
 
@@ -145,7 +145,7 @@ START_SHIM = shim(
   var did = oid.indexOf('item.') === 0 ? oid.slice(5) : oid;
   var dest = did ? '/bbs/' + encodeURIComponent(did) + '/' : '/bbs/';
   // Profile pages link start.php?openItemID=item.<dir>#<threadID>: the thread
-  // the member posted in. Go straight to that thread. (PIL-1483)
+  // the member posted in. Go straight to that thread.
   var tid = (location.hash || '').slice(1);
   if (did && /^[0-9a-f]{32}$/i.test(tid)) dest += tid.toLowerCase() + '/';
   location.replace(dest);""",
@@ -155,7 +155,7 @@ START_SHIM = shim(
 
 # The downloads page links files through EA's dynamic handler,
 # /downloads/getfile_pri.php?filename=<name>. The actual files are self-hosted at
-# /dloads/<name> (PIL-64). Map the handler URL to the committed file so the
+# /dloads/<name>. Map the handler URL to the committed file so the
 # download links keep working. (The 41 MB SimGolfDemo.exe is in media/, not
 # deployed; _redirects sends /dloads/SimGolfDemo.exe to the Wayback copy.)
 # basename() guards against any path tricks in the query value.

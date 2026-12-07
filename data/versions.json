@@ -1,5 +1,5 @@
 {
- "generator": "tools/recover_extras.py --only history (PIL-1483)",
+ "generator": "tools/recover_extras.py --only history",
  "note": "Per page: every distinct real capture, oldest first. The last one is what the page shows; tools/add_versions.py builds the PAGE HISTORY picker from this file.",
  "pages": [
   {

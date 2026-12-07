@@ -8,10 +8,10 @@ __pycache__/
 .hugo_build.lock
 
 
-# PIL-66 finalize runtime artifacts (transient)
+# finalize.sh runtime artifacts (transient)
 tools/.finalize.lock/
 tools/.finalize.done
 tools/finalize.log
 
-# PIL-1483 recover_extras.py history fetch cache (transient)
+# recover_extras.py history fetch cache (transient)
 tools/.history_cache/

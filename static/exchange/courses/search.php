@@ -5,7 +5,7 @@
 <title>Exchange search — SimGolf Archive</title>
 <meta name="robots" content="noindex">
 <script>
-// PIL-70: the live search.php was the same static form for every query; the
+// The live search.php was the same static form for every query; the
 // archive keeps one canonical copy at search.html.
 location.replace("search.html");
 </script>

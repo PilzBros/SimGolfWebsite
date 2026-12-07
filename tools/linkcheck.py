@@ -95,7 +95,7 @@ def is_inert(url):
 
 def is_known(patterns, src_rel, url):
     """A pattern is a URL substring, or `SOURCE_PREFIX -> URL_SUBSTRING` to scope
-    it to source pages under one prefix (PIL-1483), so a narrow, verified gap in
+    it to source pages under one prefix, so a narrow, verified gap in
     one place can't hide a real break of the same URL elsewhere."""
     for pat in patterns:
         if " -> " in pat:
@@ -181,7 +181,7 @@ def main():
     pages = []
     for dirpath, _dirs, files in os.walk(root):
         for name in files:
-            # PIL-1483: the archived .php pages (help/*.php, exchange/index.php,
+            # The archived .php pages (help/*.php, exchange/index.php,
             # chatbbs/index.php, ...) are HTML too; they were never checked.
             if not name.lower().endswith((".html", ".htm", ".php")):
                 continue
@@ -230,7 +230,7 @@ def main():
                 external[host] = external.get(host, 0) + 1
                 external_urls.add(url if url.startswith("http") else "https:" + url)
                 continue
-            # PIL-1483: pages saved away from their original directory (BBS
+            # Pages saved away from their original directory (BBS
             # profiles, /history/ versions) carry <base href>, exactly as a
             # browser resolves them — so resolve relative refs against it.
             src = rel

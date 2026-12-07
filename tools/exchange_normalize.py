@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-exchange_normalize.py — repair the flattened Exchange's internal links (PIL-70).
+exchange_normalize.py — repair the flattened Exchange's internal links.
 
-WHY: PIL-66 flattened the dynamic Exchange (`results.php?...` query views, course
+WHY: exchange_recover.py flattened the dynamic Exchange (`results.php?...` query views, course
 detail pages) into static files one directory deeper than the originals
 (`/exchange/courses/browse/<slug>.html` where the live site served
 `/exchange/courses/results.php?...`). Moving the pages down a level silently broke
@@ -16,11 +16,11 @@ two classes of *relative* reference the recovery copied verbatim:
   2. `results.php` / `search.php` listing links. The flattened browse targets exist
      (`browse/cash-desc.html`, …) but nothing maps the original query URL to them.
 
-HOW (mirrors the PIL-68 download shim `static/downloads/getfile_pri.php`):
+HOW (mirrors the download shim `static/downloads/getfile_pri.php`):
 
   - SHIM. Write a static `results.php` / `search.php` at each section root
     (`static/exchange/{courses,stories}/`). `results.php` is a JS shim that reads
-    the query string, reproduces PIL-66's *exact* slug rule (see query_slug in
+    the query string, reproduces exchange_recover.py's *exact* slug rule (see query_slug in
     exchange_recover.py), and redirects to `browse/<slug>.html` — falling back to
     `browse/default.html` for query variants with no captured page (searchType=
     RANDOM/MYUPLOADS, uncaptured genre combos). The slug allowlist is baked in from
@@ -32,7 +32,7 @@ HOW (mirrors the PIL-68 download shim `static/downloads/getfile_pri.php`):
     image refs are rewritten to the absolute path where the GIF actually lives
     (section `images/` first, then the shared `exchange/images/`). Refs that already
     resolve from their current location are left untouched — detail links
-    (`../detail/<id>.html`) were already rewritten correctly by PIL-66.
+    (`../detail/<id>.html`) were already rewritten correctly by exchange_recover.py.
   - RECORD. Anything still unresolved after rewriting (course detail pages a listing
     references but Wayback never captured; the `images/global/blue.gif` chrome GIF
     that was never archived) is a genuine, documented loss — written into a
@@ -88,7 +88,7 @@ MISSING_START = "<!-- exchange-links:start -->"
 MISSING_END = "<!-- exchange-links:end -->"
 
 
-# --- PIL-66 slug rule, reproduced for the shim's allowlist + as JS ------------
+# --- exchange_recover.py slug rule, reproduced for the shim's allowlist + as JS ------------
 def query_slug(query):
     """Identical to exchange_recover.query_slug: the listing-view -> filename rule."""
     q = dict(urllib.parse.parse_qsl(query, keep_blank_values=False))
@@ -119,7 +119,7 @@ RESULTS_SHIM = """<!DOCTYPE html>
 <title>Loading Exchange listing… — SimGolf Archive</title>
 <meta name="robots" content="noindex">
 <script>
-// PIL-70: this static results.php reproduces PIL-66's query_slug rule and
+// This static results.php reproduces exchange_recover.py's query_slug rule and
 // redirects the original dynamic listing URL to its flattened browse page.
 (function () {
   var ALLOW = __ALLOW__;
@@ -154,7 +154,7 @@ SEARCH_SHIM = """<!DOCTYPE html>
 <title>Exchange search — SimGolf Archive</title>
 <meta name="robots" content="noindex">
 <script>
-// PIL-70: the live search.php was the same static form for every query; the
+// The live search.php was the same static form for every query; the
 // archive keeps one canonical copy at search.html.
 location.replace("search.html");
 </script>
@@ -287,7 +287,7 @@ def repair_ref(page_rel, url, unresolved):
 
 
 def normalize_pages(dry_run):
-    # Both the Exchange and the Teleport download flow were flattened by PIL-66's
+    # Both the Exchange and the Teleport download flow were flattened by exchange_recover.py's
     # exchange_recover.py and carry the same depth-shifted relative refs.
     roots = [os.path.join(STATIC, d) for d in (EXCHANGE, "teleport")
              if os.path.isdir(os.path.join(STATIC, d))]
@@ -302,7 +302,7 @@ def normalize_pages(dry_run):
             fs = os.path.join(dirpath, name)
             page_rel = os.path.relpath(fs, STATIC).replace(os.sep, "/")
             # surrogateescape: round-trip the capture's Latin-1 bytes exactly
-            # (errors="replace" turned them into U+FFFD — PIL-1483).
+            # (errors="replace" turned them into U+FFFD).
             with open(fs, "r", encoding="utf-8", errors="surrogateescape") as fh:
                 html = fh.read()
             parser = RefParser()
@@ -414,8 +414,8 @@ def update_known_missing(km_path, unresolved, dry_run):
             existing = fh.read()
     if KM_START in existing:
         head = existing.split(KM_START, 1)[0].rstrip("\n")
-        # keep hand-written sections that follow the generated block (PIL-1483:
-        # this used to drop everything after it)
+        # keep hand-written sections that follow the generated block
+        # (this used to drop everything after it)
         tail = existing.split(KM_END, 1)[1].lstrip("\n") if KM_END in existing else ""
         body = head + "\n\n" + block + ("\n" + tail if tail else "")
     else:
@@ -428,15 +428,15 @@ def update_known_missing(km_path, unresolved, dry_run):
 
 def update_missing_md(md_path, n_detail, n_other, dry_run):
     block = [MISSING_START,
-             "### Exchange internal links: flattening repaired (PIL-70)",
+             "### Exchange internal links: flattening repaired",
              "",
              "_Generated by tools/exchange_normalize.py._",
              "",
-             "PIL-66 flattened the dynamic Exchange one directory deeper than the live "
+             "exchange_recover.py flattened the dynamic Exchange one directory deeper than the live "
              "site served it. The relative chrome-image refs and the `results.php`/"
              "`search.php` listing links were repaired in place (image refs rewritten "
              "to their real path; `results.php`/`search.php` shims that reproduce the "
-             "PIL-66 slug rule). What remains genuinely lost, and is recorded in "
+             "exchange_recover.py slug rule). What remains genuinely lost, and is recorded in "
              "`tools/known_missing.txt`:",
              "",
              "- **%d course detail pages** are referenced by a listing's first page but "
@@ -473,7 +473,7 @@ def update_missing_md(md_path, n_detail, n_other, dry_run):
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Repair flattened Exchange links (PIL-70).")
+    ap = argparse.ArgumentParser(description="Repair flattened Exchange links.")
     ap.add_argument("--dry-run", action="store_true",
                     help="report what would change without writing")
     args = ap.parse_args()

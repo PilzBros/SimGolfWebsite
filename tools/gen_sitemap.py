@@ -61,7 +61,7 @@ def main():
                 continue
             if rel_posix in EXCLUDE_EXACT or rel_posix.endswith("/404.html"):
                 continue
-            # PIL-1483: old page versions under /history/ are noindex (they duplicate
+            # Old page versions under /history/ are noindex (they duplicate
             # the live pages); only their index page belongs in the sitemap.
             if rel_posix.startswith("history/") and rel_posix != "history/index.html":
                 continue

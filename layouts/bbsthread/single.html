@@ -84,7 +84,7 @@
 										{{/* Emoticon <img>s in post bodies are relative to the original /bbs/messages.php
        (images/icon_emot_*.gif); threads now live at /bbs/<dir>/<id>/, so rewrite
        those to absolute /bbs/images/ where the GIFs are self-hosted, or they 404.
-       PIL-68 link-check fix. icon_emot_wink/tongue were never captured — see MISSING.md. */}}
+       Link-check fix. icon_emot_wink/tongue were never captured — see MISSING.md. */}}
 											{{ $p.body_html | replaceRE `(?i)(src=")images/` `${1}/bbs/images/` | safeHTML }}
 										</FONT></div>
 {{ if $p.likely_deleted }}

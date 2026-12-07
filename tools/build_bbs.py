@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """
-build_bbs.py (PIL-67) — wire the recovered forum data into the Hugo BBS templates.
+build_bbs.py — wire the recovered forum data into the Hugo BBS templates.
 
-WHY: PIL-65 recovered the SimGolf BBS into flat per-thread JSON (data/bbs), with
+WHY: recover_forum.py recovered the SimGolf BBS into flat per-thread JSON (data/bbs), with
 posts in reply order but WITHOUT the visual reply-tree depth the original
 messages.php rendered. Hugo also needs one content page per category and per
 thread to emit the flattened static URLs that replace the dynamic .php?query ones

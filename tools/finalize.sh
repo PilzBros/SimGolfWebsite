@@ -1,5 +1,5 @@
 #!/bin/bash
-# PIL-66 finalize: wait for the detached crawl daemon to finish, run one
+# Exchange finalize: wait for the detached crawl daemon to finish, run one
 # idempotent retry/regenerate pass with the CURRENT tool code (so the new
 # screenshot-gap + listing-pagination notes land in MISSING.md), and make the
 # final LOCAL commit. No push — "Local only" per the issue.
@@ -32,7 +32,7 @@ trap 'rmdir "$LOCK" 2>/dev/null' EXIT
   # Final local commit (only if there is something to commit).
   git add -A
   if ! git diff --cached --quiet; then
-    git commit -q -m "PIL-66: complete Exchange/Teleport recovery (final crawl pass)
+    git commit -q -m "Complete Exchange/Teleport recovery (final crawl pass)
 
 Final idempotent pass over the Wayback crawl: all reachable course detail
 pages, browse listings, story listings, Teleport structural pages, and

@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """
-build_pages.py (PIL-67) — turn the recovered static landing pages into Hugo
+build_pages.py — turn the recovered static landing pages into Hugo
 content that renders through the faithful 2002 layout.
 
-WHY: PIL-64 mirrored the period pages verbatim under static/. To make them render
+WHY: archive_download.py mirrored the period pages verbatim under static/. To make them render
 "via the faithful layout" (shared chrome, working rollovers, one source of truth
 for the skin) rather than as standalone copies, we lift each page's CONTENT CELL
 out of its capture and hand it to Hugo as a content file; baseof.html then wraps
@@ -67,8 +67,8 @@ def extract_content(html):
 
 def decode_capture(data):
     """Captures are Windows-1252 (EA's ™ is byte 0x99, © is 0xA9). Decoding them
-    as UTF-8 with errors="replace" (PIL-67) turned those into U+FFFD in the Hugo
-    content; decode as cp1252 unless the bytes are genuinely UTF-8 (PIL-1483)."""
+    as UTF-8 with errors="replace" turned those into U+FFFD in the Hugo
+    content; decode as cp1252 unless the bytes are genuinely UTF-8."""
     try:
         return data.decode("utf-8")
     except UnicodeDecodeError:
