@@ -20,10 +20,11 @@
 # are kept so the original structure is visible, but there is no page behind them.
 /chatbbs/
 
-# --- Demo too large for Cloudflare Pages -------------------------------------
+# --- Demo served by redirect, not as a deployed file -------------------------
 # SimGolfDemo.exe (41 MB) is committed under media/dloads/, but Cloudflare Pages
-# rejects files over 25 MiB, so it is not in the deploy. The /dloads/ link stays.
-# It works once a _redirects rule points it at an external copy (PIL-1483).
+# rejects files over 25 MiB, so it is not in public/. On Cloudflare, static/_redirects
+# sends /dloads/SimGolfDemo.exe to the Wayback Machine copy (PIL-1483). The link
+# check cannot see redirects, so the link is listed here.
 SimGolfDemo.exe
 
 # --- Inert dynamic endpoints (live DB features, no static target) ------------

@@ -112,7 +112,7 @@ These files in `static/` control Cloudflare Pages:
 - The tools remove the AOL advertisement code from the pages.
 - The tools check each file type before they save the file. A login page or error page cannot replace content.
 - The manifests record the source of each file.
-- Files larger than 25 MiB go into `media/`, not `static/`. Cloudflare Pages does not deploy files larger than 25 MiB. The 41 MB demo is at `media/dloads/SimGolfDemo.exe`.
+- Files larger than 25 MiB go into `media/`, not `static/`. Cloudflare Pages does not deploy files larger than 25 MiB. The 41 MB demo is at `media/dloads/SimGolfDemo.exe`. On the site, `_redirects` sends the demo link to the Wayback Machine copy.
 
 ## Update the archive
 

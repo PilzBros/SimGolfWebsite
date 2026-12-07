@@ -21,6 +21,10 @@
 #   /downloads/getfile_pri.php -> filename=<name>        -> /dloads/<name>
 #
 # Path-level redirects that ARE safe to express here go below this line.
-# (None yet: the recovered internal links were already rewritten to flat paths in
-#  PIL-67, and the only legacy URLs that need mapping are the query-based ones
-#  above.)
+
+# The 41 MB demo installer is committed at media/dloads/SimGolfDemo.exe, but
+# Cloudflare Pages rejects files over 25 MiB, so it is not deployed. Send the
+# download to the raw Wayback Machine capture (`id_` = the original bytes, the
+# same capture the repo copy and its manifest sha256 come from). 302, not 301:
+# the target may change if the file is self-hosted later. (PIL-1483)
+/dloads/SimGolfDemo.exe https://web.archive.org/web/20060303045933id_/http://simgolf.ea.com/dloads/SimGolfDemo.exe 302

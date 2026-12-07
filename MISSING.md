@@ -500,8 +500,8 @@ The assets are in place.
 The home page links to `dloads/SimGolfDemo.exe` ("Download Sid Meier's SimGolf Demo —
 39.2Mb"). The 41 MB installer is recovered and committed at `media/dloads/SimGolfDemo.exe`
 (SHA-256 in `manifest.json`, PIL-1483). Cloudflare Pages does not serve files over 25 MiB,
-so the deployed link 404s until a `_redirects` rule points it at an external copy. All
-other home/downloads links resolve.
+so `static/_redirects` sends the deployed link to the same capture on the Wayback Machine.
+All other home/downloads links resolve.
 
 <!-- templates-missing:end -->
 
