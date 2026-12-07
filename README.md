@@ -1,6 +1,6 @@
 # SimGolf Archive
 
-This repository is an unofficial copy of **simgolf.ea.com**. That was the website for *Sid Meier's SimGolf* (Maxis/EA, 2002). We rebuilt it from Internet Archive (Wayback Machine) captures.
+This repository is an unofficial copy of **simgolf.ea.com**, the website for *Sid Meier's SimGolf* (Maxis/EA, 2002). It was rebuilt from Internet Archive (Wayback Machine) captures.
 
 The site is a static Hugo site. Cloudflare Pages hosts it at **[golf.pilzbros.com](https://golf.pilzbros.com)**.
 
@@ -50,33 +50,6 @@ SITE_URL=https://example.com bash tools/build.sh
 
 To see the templates during work, use `hugo server`. This preview does not show the banner or the SEO tags.
 
-## Deploy to Cloudflare Pages
-
-1. In Cloudflare, go to **Workers & Pages > Create > Pages > Connect to Git**.
-2. Select the repository `austinpilz/SimGolfWebsite`.
-3. Enter these settings:
-
-   | Setting | Value |
-   | --- | --- |
-   | Production branch | `master` |
-   | Framework preset | `None` |
-   | Build command | `bash tools/build.sh` |
-   | Build output directory | `public` |
-   | Root directory | (empty) |
-   | Environment variable | `HUGO_VERSION` = `0.131.0` |
-   | Environment variable | `SITE_URL` = `https://golf.pilzbros.com` |
-
-4. Set the two environment variables for **Production** and **Preview**.
-5. Save and deploy.
-6. Open **Custom domains**. Add `golf.pilzbros.com`.
-7. After the first deploy, submit `https://golf.pilzbros.com/sitemap.xml` to Google Search Console and Bing Webmaster Tools.
-
-These files in `static/` control Cloudflare Pages:
-
-- `_headers` sends `.php` pages as HTML.
-- `_redirects` and the `.php` shim pages send old URLs to the new paths.
-- `404.html` is the original Maxis "Page Not Found" page. Without it, Cloudflare sends the home page for each unknown URL.
-
 ## Repository layout
 
 | Path | Contents |
@@ -104,53 +77,3 @@ These files in `static/` control Cloudflare Pages:
 | `build_pages.py` | Makes the static Hugo pages from the raw captures. |
 | `gen_redirects.py` | Makes `_redirects`, `_headers` and the forum and download shim pages. |
 | `gen_sitemap.py`, `add_seo.py`, `add_banner.py`, `linkcheck.py` | Build steps (see [Build](#build)). |
-
-## Recovery rules
-
-- The tools download the original bytes with the Wayback `id_` URL. This URL does not add the Wayback toolbar.
-- For each URL, the tools use the HTTP 200 capture nearest to 2002-06-01. The forum tool keeps all captures.
-- The tools remove the AOL advertisement code from the pages.
-- The tools check each file type before they save the file. A login page or error page cannot replace content.
-- The manifests record the source of each file.
-- Files larger than 25 MiB go into `media/`, not `static/`. Cloudflare Pages does not deploy files larger than 25 MiB. The 41 MB demo is at `media/dloads/SimGolfDemo.exe`. On the site, `_redirects` sends the demo link to the Wayback Machine copy.
-
-## Update the archive
-
-Do these steps to get new captures from the Wayback Machine:
-
-1. Refresh the CDX cache:
-
-   ```bash
-   cd tools && python3 -c "import archive_download as ad; ad.refresh_cdx()" && cd ..
-   ```
-
-2. Download only the missing files:
-
-   ```bash
-   python3 tools/archive_download.py --missing-only
-   python3 tools/exchange_recover.py --missing-only
-   python3 tools/recover_forum.py
-   python3 tools/recover_extras.py
-   ```
-
-3. Make the forum pages again:
-
-   ```bash
-   python3 tools/build_bbs.py
-   ```
-
-4. Repair the Exchange links:
-
-   ```bash
-   hugo && python3 tools/exchange_normalize.py
-   ```
-
-5. Build and check the site:
-
-   ```bash
-   bash tools/build.sh
-   ```
-
-6. Commit the changes.
-
-> **NOTE:** The Wayback Machine often limits the request rate. The tools retry automatically. If a run stops, start it again. The tools do not download a file two times.
