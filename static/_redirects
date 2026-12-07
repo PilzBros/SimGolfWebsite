@@ -28,3 +28,9 @@
 # same capture the repo copy and its manifest sha256 come from). 302, not 301:
 # the target may change if the file is self-hosted later. (PIL-1483)
 /dloads/SimGolfDemo.exe https://web.archive.org/web/20060303045933id_/http://simgolf.ea.com/dloads/SimGolfDemo.exe 302
+
+# /index.php was the 2002 home page (46 archived captures). Our home page is
+# served at /, so old links to /index.php (and the inert ?login=true login link)
+# go there. Safe as a path-level rule: every variant of /index.php means "home".
+# The static/index.php shim does the same on hosts without _redirects. (PIL-1483)
+/index.php / 301

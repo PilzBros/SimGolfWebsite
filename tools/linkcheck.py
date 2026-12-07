@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """linkcheck.py — prove nothing in the built archive is broken.
 
-Walks every ``*.html`` page under ``public/`` and checks three things the archive
+Walks every ``*.html`` / ``*.php`` page under ``public/`` and checks three things the archive
 controls and must get right:
 
   1. Internal links resolve — every ``href``/``src``/``action`` that points inside
@@ -59,11 +59,17 @@ class PageParser(HTMLParser):
         self.refs = []          # (link string)
         self.anchors = set()    # id= and name= values present on this page
         self.base = None        # <base href> — relative refs resolve against it
+        self.redirect_shim = False  # noindex robots meta + location.replace script
+        self._noindex = self._replace = False
 
     def handle_starttag(self, tag, attrs):
         d = dict(attrs)
         if tag == "base" and d.get("href") and self.base is None:
             self.base = d["href"].strip()
+        if tag == "meta" and (d.get("name") or "").lower() == "robots" \
+                and "noindex" in (d.get("content") or "").lower():
+            self._noindex = True
+            self.redirect_shim = self._noindex and self._replace
         attr = LINK_ATTRS.get(tag)
         if attr and d.get(attr):
             self.refs.append(d[attr].strip())
@@ -72,6 +78,11 @@ class PageParser(HTMLParser):
             self.anchors.add(d["id"])
         if tag in ("a", "area") and d.get("name"):
             self.anchors.add(d["name"])
+
+    def handle_data(self, data):
+        if "location.replace(" in data:
+            self._replace = True
+            self.redirect_shim = self._noindex and self._replace
 
 
 def is_external(url):
@@ -166,10 +177,13 @@ def main():
     anchors = {}    # rel -> set of anchor names
     page_refs = {}  # rel -> list of link strings
     page_base = {}  # rel -> <base href> (absolute-path bases only)
+    shim_pages = set()  # our client-side redirect shims (noindex + location.replace)
     pages = []
     for dirpath, _dirs, files in os.walk(root):
         for name in files:
-            if not name.lower().endswith(".html"):
+            # PIL-1483: the archived .php pages (help/*.php, exchange/index.php,
+            # chatbbs/index.php, ...) are HTML too; they were never checked.
+            if not name.lower().endswith((".html", ".htm", ".php")):
                 continue
             fs = os.path.join(dirpath, name)
             rel = os.path.relpath(fs, root).replace(os.sep, "/")
@@ -185,6 +199,8 @@ def main():
                 continue
             anchors[rel] = p.anchors
             page_refs[rel] = p.refs
+            if p.redirect_shim:
+                shim_pages.add(rel)
             if p.base and p.base.startswith("/"):
                 page_base[rel] = p.base
 
@@ -231,7 +247,10 @@ def main():
             n_internal_ok += 1
             # Check fragment if present and the target is an HTML page.
             frag = url.split("#", 1)[1] if "#" in url else ""
-            if frag and target_rel and target_rel.endswith(".html"):
+            # A redirect shim forwards the browser (fragment included) before any
+            # anchor applies, so its anchors cannot be checked statically.
+            if frag and target_rel and target_rel.endswith((".html", ".htm", ".php")) \
+                    and target_rel not in shim_pages:
                 if frag in anchors.get(target_rel, set()):
                     n_anchor_ok += 1
                 else:

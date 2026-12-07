@@ -529,10 +529,12 @@ usable landing existed was wrong). Its BBS entry works. Its chat entry links to
 `/chat/index.php`, the live chat room, which sat behind EA's login and was never archived. Its
 `chatheader.gif` was never archived either (only a 2012 404). No chat transcripts exist.
 
-### Inert login endpoint
+### Login link and `/index.php`
 
-The home page's `index.php?login=true` is the 2002 login action — a server-side feature
-with no static target. Preserved as historical, not a recoverable page.
+`/index.php` was the 2002 home page, and `index.php?login=true` was the home page's login
+action, a server-side feature with no static target. PIL-1483 sends every `/index.php` URL
+to the home page (`/`): `static/_redirects` does it on Cloudflare, and the `static/index.php`
+shim does it on any other host. Both come from `tools/gen_redirects.py`.
 
 <!-- linkcheck-missing:end -->
 

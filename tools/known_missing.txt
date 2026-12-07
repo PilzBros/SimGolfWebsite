@@ -28,11 +28,6 @@
 # check cannot see redirects, so the link is listed here.
 SimGolfDemo.exe
 
-# --- Inert dynamic endpoints (live DB features, no static target) ------------
-# The 2002 login action. Login/registration were server-side features with nothing
-# behind them in a static archive; the link is preserved as historical.
-/index.php?login=
-
 # --- Exchange course screenshots never captured (PIL-66/PIL-70) --------------
 # Course detail pages name a listing thumbnail and a full screenshot under the
 # gated /sg_exchange media tree. The Internet Archive stored these unevenly:
@@ -167,3 +162,19 @@ downloads/Sid%20Meier%27s%20SimGolf%20DEMO.exe
 history/news-news_old_php/ -> dloads/
 history/news-news_old_php/ -> help/patch2.php
 history/news-news_old_php/ -> news/fansites.php
+
+# --- Archived .php pages: gaps found once .php pages were link-checked ------
+# (PIL-1483) linkcheck.py used to scan only *.html, so links inside the archived
+# .php pages were never checked. Every gap below was verified against the CDX.
+# Account pages behind EA's login (only the login form was ever archived):
+registration/ -> /edit_avatar/manage.php
+registration/ -> login/lostpwd.php
+# Registration footer images: never captured.
+registration/ -> images_common/simgolf/images/footerh.gif
+registration/ -> images_common/simgolf/images/footerv.gif
+# Teleport stories page: EA itself answered these with a redirect to its 404 page.
+teleport/simgolf/stories/dl_begin.php -> stylesheet.css
+teleport/simgolf/stories/dl_begin.php -> images/onepixel.gif
+# The live news_old.php had the same broken relative link as its history copies
+# (/news/news/fansites.php is 404 in every capture).
+news/news_old.php -> news/fansites.php

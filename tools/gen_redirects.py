@@ -80,6 +80,12 @@ REDIRECTS = """\
 # same capture the repo copy and its manifest sha256 come from). 302, not 301:
 # the target may change if the file is self-hosted later. (PIL-1483)
 /dloads/SimGolfDemo.exe https://web.archive.org/web/20060303045933id_/http://simgolf.ea.com/dloads/SimGolfDemo.exe 302
+
+# /index.php was the 2002 home page (46 archived captures). Our home page is
+# served at /, so old links to /index.php (and the inert ?login=true login link)
+# go there. Safe as a path-level rule: every variant of /index.php means "home".
+# The static/index.php shim does the same on hosts without _redirects. (PIL-1483)
+/index.php / 301
 """
 
 HEADERS = """\
@@ -138,6 +144,10 @@ START_SHIM = shim(
   var oid = q.get('openItemID') || '';
   var did = oid.indexOf('item.') === 0 ? oid.slice(5) : oid;
   var dest = did ? '/bbs/' + encodeURIComponent(did) + '/' : '/bbs/';
+  // Profile pages link start.php?openItemID=item.<dir>#<threadID>: the thread
+  // the member posted in. Go straight to that thread. (PIL-1483)
+  var tid = (location.hash || '').slice(1);
+  if (did && /^[0-9a-f]{32}$/i.test(tid)) dest += tid.toLowerCase() + '/';
   location.replace(dest);""",
     "/bbs/",
     "the SimGolf BBS",
@@ -146,9 +156,9 @@ START_SHIM = shim(
 # The downloads page links files through EA's dynamic handler,
 # /downloads/getfile_pri.php?filename=<name>. The actual files are self-hosted at
 # /dloads/<name> (PIL-64). Map the handler URL to the committed file so the
-# download links keep working. (The 41 MB SimGolfDemo.exe is R2-pending and not
-# committed — see MISSING.md; its link will still point at /dloads/ for when it
-# lands.) basename() guards against any path tricks in the query value.
+# download links keep working. (The 41 MB SimGolfDemo.exe is in media/, not
+# deployed; _redirects sends /dloads/SimGolfDemo.exe to the Wayback copy.)
+# basename() guards against any path tricks in the query value.
 GETFILE_SHIM = shim(
     "Starting your download — SimGolf Archive",
     """  var q = new URLSearchParams(location.search);
@@ -166,6 +176,12 @@ def write(path, content):
     print(f"  wrote {os.path.relpath(path, os.path.join(HERE, '..'))}")
 
 
+INDEX_SHIM = shim(
+    "SimGolf home page — SimGolf Archive",
+    """  location.replace('/');""",
+    "/", "the SimGolf home page")
+
+
 def main():
     argparse.ArgumentParser(description="Generate Cloudflare _redirects/_headers "
                             "and the BBS redirect shims.").parse_args()
@@ -175,6 +191,7 @@ def main():
     write(os.path.join(STATIC, "bbs", "messages.php"), MESSAGES_SHIM)
     write(os.path.join(STATIC, "bbs", "start.php"), START_SHIM)
     write(os.path.join(STATIC, "downloads", "getfile_pri.php"), GETFILE_SHIM)
+    write(os.path.join(STATIC, "index.php"), INDEX_SHIM)
 
 
 if __name__ == "__main__":
