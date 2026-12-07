@@ -84,6 +84,7 @@ These files in `static/` control Cloudflare Pages:
 | `static/` | Recovered pages, images and files, at their original paths |
 | `content/`, `layouts/` | Hugo pages and the 2002 page templates |
 | `data/` | Structured forum, profile and Exchange data |
+| `media/` | Files larger than 25 MiB (the demo). These files are not deployed. |
 | `tools/` | Recovery and build scripts |
 | `tools/cdx/` | Cached Wayback capture index (CDX) |
 | `tools/forum_raw/`, `tools/page_raw/` | Raw captures used to make the forum and static pages |
@@ -111,7 +112,7 @@ These files in `static/` control Cloudflare Pages:
 - The tools remove the AOL advertisement code from the pages.
 - The tools check each file type before they save the file. A login page or error page cannot replace content.
 - The manifests record the source of each file.
-- Files larger than 8 MB are not in the repository. The 41 MB demo (`SimGolfDemo.exe`) is not uploaded yet.
+- Files larger than 25 MiB go into `media/`, not `static/`. Cloudflare Pages does not deploy files larger than 25 MiB. The 41 MB demo is at `media/dloads/SimGolfDemo.exe`.
 
 ## Update the archive
 

@@ -498,9 +498,10 @@ The assets are in place.
 ### Home-page demo link
 
 The home page links to `dloads/SimGolfDemo.exe` ("Download Sid Meier's SimGolf Demo —
-39.2Mb"). That 41 MB binary is the `r2-pending` asset from PIL-64 (over the 8 MB commit
-threshold; destined for R2), so the link 404s in a pure-repo build until the file is
-served from storage. All other home/downloads links resolve.
+39.2Mb"). The 41 MB installer is recovered and committed at `media/dloads/SimGolfDemo.exe`
+(SHA-256 in `manifest.json`, PIL-1483). Cloudflare Pages does not serve files over 25 MiB,
+so the deployed link 404s until a `_redirects` rule points it at an external copy. All
+other home/downloads links resolve.
 
 <!-- templates-missing:end -->
 

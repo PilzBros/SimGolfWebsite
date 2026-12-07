@@ -20,10 +20,10 @@
 # are kept so the original structure is visible, but there is no page behind them.
 /chatbbs/
 
-# --- R2-pending large media --------------------------------------------------
-# The 41 MB demo exceeds the repo commit threshold; provenance is in manifest.json
-# and it is destined for the files. R2 subdomain (PIL-64). The /dloads/ link is
-# kept so it resolves the moment the binary is uploaded.
+# --- Demo too large for Cloudflare Pages -------------------------------------
+# SimGolfDemo.exe (41 MB) is committed under media/dloads/, but Cloudflare Pages
+# rejects files over 25 MiB, so it is not in the deploy. The /dloads/ link stays.
+# It works once a _redirects rule points it at an external copy (PIL-1483).
 SimGolfDemo.exe
 
 # --- Inert dynamic endpoints (live DB features, no static target) ------------

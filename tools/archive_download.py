@@ -23,10 +23,10 @@ SCOPE (PIL-64):
     /sitemap, /registration, /errors  (HTML only, by path prefix)
   - Shared assets: every unique GIF / JPEG / CSS / JS capture site-wide
     (these are the layout assets; course data lives behind .php, not as images)
-  - Download content: .zip / .exe / .cse / .pro files. Anything <= COMMIT_MAX
-    is saved into the repo; anything larger is recorded as `r2-pending` in the
-    manifest (provenance only, not committed) for later upload to a files.
-    R2 subdomain.
+  - Download content: .zip / .exe / .cse / .pro files, all committed. Files up
+    to PAGES_MAX (25 MiB, the Cloudflare Pages per-file limit) go in static/.
+    Larger files (the 41 MB SimGolfDemo.exe) go in media/: committed, but not
+    deployed by Pages, so they need another host for the live link.
 
 Stdlib only. Idempotent: a file already on disk with a matching capture
 timestamp in the manifest is left alone, so re-runs only fetch what's missing.
@@ -53,12 +53,15 @@ STATIC = os.path.join(REPO, "static")            # Hugo serves this verbatim
 CDX_PATH = os.path.join(HERE, "cdx", "simgolf_domain_cdx.json")
 MANIFEST = os.path.join(REPO, "manifest.json")
 MISSING = os.path.join(REPO, "MISSING.md")
-R2_STAGING = os.path.join(REPO, "_r2_staging")   # gitignored; large media bound for R2
+MEDIA = os.path.join(REPO, "media")              # committed, but NOT deployed (see PAGES_MAX)
 
 DOMAIN = "simgolf.ea.com"
 TARGET_TS = "20020601000000"                      # SimGolf shipped Jan 2002
 UA = "Mozilla/5.0 (compatible; SimGolf-Archive/1.0; historical preservation)"
-COMMIT_MAX = 8 * 1024 * 1024                      # >8MB -> R2, don't commit
+# Cloudflare Pages rejects any single file over 25 MiB, so a file that large
+# cannot live in static/ (Hugo would copy it into the deploy). Such files are
+# still downloaded and committed, under media/, and served from elsewhere.
+PAGES_MAX = 25 * 1024 * 1024
 
 PAGE_PREFIXES = ("/home", "/about", "/help", "/news", "/dloads",
                  "/downloads", "/sitemap", "/registration", "/errors")
@@ -397,25 +400,26 @@ def main():
         manifest["counts"] = {
             "total_in_manifest": len(manifest["assets"]),
             "repo": sum(1 for a in manifest["assets"] if a.get("storage") == "repo"),
-            "r2_pending": sum(1 for a in manifest["assets"] if a.get("storage") == "r2-pending"),
+            "repo_media": sum(1 for a in manifest["assets"] if a.get("storage") == "repo-media"),
         }
         tmp = MANIFEST + ".tmp"
         with open(tmp, "w") as f:
             json.dump(manifest, f, indent=2)
         os.replace(tmp, MANIFEST)  # atomic; a kill mid-write can't corrupt the manifest
 
-    got = skip = fail = deferred = 0
+    got = skip = fail = 0
     failures = []
     for i, (kind, path, ts, original, mime, ln) in enumerate(work, 1):
         rel = local_rel(path)
         size_hint = int(ln) if str(ln).isdigit() else 0
-        to_r2 = kind == "file" and size_hint > COMMIT_MAX
-        dest_root = R2_STAGING if to_r2 else STATIC
+        to_media = kind == "file" and size_hint > PAGES_MAX
+        dest_root = MEDIA if to_media else STATIC
+        storage = "repo-media" if to_media else "repo"
         dest = os.path.join(dest_root, rel)
 
         prev = by_local.get(rel)
         same_capture = prev and (prev.get("capture_timestamp") == ts or args.missing_only)
-        if same_capture and not to_r2 \
+        if same_capture and prev.get("sha256") \
                 and os.path.exists(dest) and os.path.getsize(dest) > 0:
             skip += 1
             continue
@@ -430,7 +434,7 @@ def main():
 
         # Adopt a file an interrupted run already wrote but didn't record: if it
         # is on disk and passes validation, record provenance and skip the fetch.
-        if not to_r2 and os.path.exists(dest) and os.path.getsize(dest) > 0:
+        if os.path.exists(dest) and os.path.getsize(dest) > 0:
             disk = open(dest, "rb").read()
             if b"SimGolf Archive</title>" in disk[:600]:
                 # one of OUR generated redirect shims (gen_redirects.py), not a
@@ -440,7 +444,7 @@ def main():
             ok, _ = valid(kind, path, disk)
             if ok:
                 by_local[rel] = {
-                    "local": rel, "kind": kind, "storage": "repo",
+                    "local": rel, "kind": kind, "storage": storage,
                     "original_url": original,
                     "wayback_url": "https://web.archive.org/web/%sid_/%s" % (ts, original),
                     "capture_timestamp": ts, "mimetype": mime,
@@ -448,21 +452,6 @@ def main():
                 }
                 skip += 1
                 continue
-
-        if to_r2:
-            # Provenance only — too large to commit. Recorded for files. R2 upload.
-            by_local[rel] = {
-                "local": rel, "kind": kind, "storage": "r2-pending",
-                "original_url": original,
-                "wayback_url": "https://web.archive.org/web/%sid_/%s" % (ts, original),
-                "capture_timestamp": ts, "mimetype": mime,
-                "bytes": size_hint, "sha256": None,
-                "note": "exceeds %d-byte commit limit; upload to files.%s R2 subdomain"
-                        % (COMMIT_MAX, DOMAIN),
-            }
-            deferred += 1
-            print("  [%3d/%3d] R2-DEFER %s (%d bytes)" % (i, len(work), rel, size_hint))
-            continue
 
         try:
             wb, data = fetch(ts, original)
@@ -475,7 +464,7 @@ def main():
             with open(dest, "wb") as f:
                 f.write(data)
             by_local[rel] = {
-                "local": rel, "kind": kind, "storage": "repo",
+                "local": rel, "kind": kind, "storage": storage,
                 "original_url": original, "wayback_url": wb,
                 "capture_timestamp": ts, "mimetype": mime,
                 "bytes": len(data), "sha256": sha256(data),
@@ -494,8 +483,7 @@ def main():
 
     write_missing_block(failures)
 
-    print("\nDone. downloaded=%d skipped=%d deferred-to-R2=%d failed=%d"
-          % (got, skip, deferred, fail))
+    print("\nDone. downloaded=%d skipped=%d failed=%d" % (got, skip, fail))
     print("Manifest: %s" % MANIFEST)
     if failures:
         print("Failures logged: %s" % MISSING)

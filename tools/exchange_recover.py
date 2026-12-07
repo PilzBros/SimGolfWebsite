@@ -499,7 +499,7 @@ def _flush(manifest, by_local):
     manifest["counts"] = {
         "total_in_manifest": len(manifest["assets"]),
         "repo": sum(1 for a in manifest["assets"] if a.get("storage") == "repo"),
-        "r2_pending": sum(1 for a in manifest["assets"] if a.get("storage") == "r2-pending"),
+        "repo_media": sum(1 for a in manifest["assets"] if a.get("storage") == "repo-media"),
     }
     tmp = MANIFEST + ".tmp"
     with open(tmp, "w") as f:
