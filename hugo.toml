@@ -1,8 +1,8 @@
 # SimGolf Archive — Hugo site config.
-# WHY local-only baseURL: this is a private reconstruction (PIL-64); it is not
-# deployed and must not be pushed. The recovered 2002 site is served verbatim
-# out of static/, so relative links resolve exactly as they did on simgolf.ea.com.
-baseURL = "http://localhost:1313/"
+# Deployed on Cloudflare Pages at golf.pilzbros.dev (PIL-1483); `hugo server`
+# still previews locally. The recovered 2002 site is served verbatim out of
+# static/, so relative links resolve exactly as they did on simgolf.ea.com.
+baseURL = "https://golf.pilzbros.dev/"
 languageCode = "en-us"
 title = "SimGolf Archive (simgolf.ea.com, 2002)"
 
@@ -12,4 +12,4 @@ title = "SimGolf Archive (simgolf.ea.com, 2002)"
 [params]
   source = "Wayback Machine (web.archive.org)"
   targetCapture = "2002-06-01"
-  note = "Private historical reconstruction. Not affiliated with EA or Maxis."
+  note = "Unofficial fan archive rebuilt from the Internet Archive. Not affiliated with EA, Maxis or Firaxis."

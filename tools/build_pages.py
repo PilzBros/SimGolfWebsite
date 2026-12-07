@@ -65,16 +65,24 @@ def extract_content(html):
     return html[cstart:cend].strip("\n")
 
 
+def decode_capture(data):
+    """Captures are Windows-1252 (EA's ™ is byte 0x99, © is 0xA9). Decoding them
+    as UTF-8 with errors="replace" (PIL-67) turned those into U+FFFD in the Hugo
+    content; decode as cp1252 unless the bytes are genuinely UTF-8 (PIL-1483)."""
+    try:
+        return data.decode("utf-8")
+    except UnicodeDecodeError:
+        return data.decode("cp1252", errors="replace")
+
+
 def read_source(landing, raw_name):
     """Read a capture from static/ (preferred) or the page_raw archive."""
     sp = os.path.join(STATIC, landing)
     rp = os.path.join(PAGE_RAW, raw_name)
     if os.path.exists(sp):
-        with open(sp, encoding="utf-8", errors="replace") as fh:
-            return fh.read(), sp
+        return decode_capture(open(sp, "rb").read()), sp
     if os.path.exists(rp):
-        with open(rp, encoding="utf-8", errors="replace") as fh:
-            return fh.read(), None
+        return decode_capture(open(rp, "rb").read()), None
     raise FileNotFoundError("no source for %s (looked in static/ and page_raw/)" % landing)
 
 

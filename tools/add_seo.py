@@ -35,12 +35,25 @@ import os
 import re
 import sys
 
-# The production origin used for canonical/OG URLs and the sitemap. This repo is
-# not deployed (PIL-63 guardrail), so this is a placeholder: ``*.pages.dev`` is the
-# default hostname Cloudflare Pages assigns. Override with --base-url once Austin
-# picks a custom domain. It is deliberately NOT the dead original (simgolf.ea.com).
-DEFAULT_BASE_URL = "https://simgolf-archive.pages.dev"
+# The production origin used for canonical/OG URLs and the sitemap: the Cloudflare
+# Pages custom domain (PIL-1483). Override with --base-url / SITE_URL. It is
+# deliberately NOT the dead original (simgolf.ea.com).
+DEFAULT_BASE_URL = "https://golf.pilzbros.dev"
 SITE_NAME = "SimGolf Archive"
+# Appended to every <title> so search results name the game, not just the page
+# ("SimGolf Home Page" alone is unfindable). The original title is kept in full.
+TITLE_SUFFIX = " | Sid Meier's SimGolf Archive"
+BANNER_RE = re.compile(r"<!-- archive-banner:start -->.*?<!-- archive-banner:end -->", re.DOTALL)
+NOINDEX_RE = re.compile(r'<meta[^>]+name=["\']robots["\'][^>]+noindex', re.IGNORECASE)
+# The game itself, so search engines can tie every page to it.
+GAME = {
+    "@type": "VideoGame",
+    "name": "Sid Meier's SimGolf",
+    "gamePlatform": "PC",
+    "datePublished": "2002-01",
+    "author": {"@type": "Organization", "name": "Firaxis Games"},
+    "publisher": {"@type": "Organization", "name": "Electronic Arts"},
+}
 
 START = "<!-- seo:start -->"
 END = "<!-- seo:end -->"
@@ -106,6 +119,24 @@ def describe(rel_path, title, body_text):
         "sitemap": "Site map of the archived Sid Meier's SimGolf website "
         "(simgolf.ea.com).",
     }.get(section)
+    if rel.startswith("bbs/profile/"):
+        return ("Archived forum member profile from the Sid Meier's SimGolf BBS "
+                "(simgolf.ea.com), recovered from the Internet Archive.")
+    if rel.startswith("history/"):
+        return ("An earlier version of a page from simgolf.ea.com, the Sid Meier's "
+                "SimGolf website, as captured by the Internet Archive."
+                if rel != "history/index.html" else
+                "Every archived version of the Sid Meier's SimGolf website "
+                "(simgolf.ea.com) pages, 2001–2008, from the Internet Archive.")
+    if rel.startswith("chatlogs/"):
+        return ("Transcript of Sid Meier's 2001 online chat about SimGolf, archived "
+                "from simgolf.ea.com via the Internet Archive.")
+    if section == "" and rel != "index.html" and rel.endswith(".html") or \
+            rel.startswith(("prodinfo/", "screenshots/")):
+        return (f"The 2001 pre-launch website for Sid Meier's SimGolf (Firaxis/EA), "
+                f"archived from simgolf.ea.com. Page: {t}." if t else
+                "The 2001 pre-launch website for Sid Meier's SimGolf, archived from "
+                "simgolf.ea.com via the Internet Archive.")
     if rel in ("index.html", "/"):
         return (
             "A reconstruction of simgolf.ea.com, the website for Sid Meier's "
@@ -125,7 +156,7 @@ def describe(rel_path, title, body_text):
     )
 
 
-def build_block(url, title, description, base_url):
+def build_block(url, title, description, base_url, robots="index, follow"):
     """The marker-guarded SEO block to inject before </head>."""
     t = html.escape(title.strip() or SITE_NAME, quote=True)
     d = html.escape(description.strip(), quote=True)
@@ -147,6 +178,7 @@ def build_block(url, title, description, base_url):
         },
         # Honest provenance: this is an archival reproduction, not the live site.
         "isBasedOn": "https://web.archive.org/web/*/simgolf.ea.com",
+        "about": GAME,
         "creditText": "Reconstructed from the Internet Archive (web.archive.org). "
         "Not affiliated with Electronic Arts or Maxis.",
     }
@@ -156,7 +188,7 @@ def build_block(url, title, description, base_url):
             START,
             f'<meta name="description" content="{d}">',
             f'<link rel="canonical" href="{u}">',
-            '<meta name="robots" content="index, follow">',
+            f'<meta name="robots" content="{robots}">',
             f'<meta property="og:type" content="website">',
             f'<meta property="og:site_name" content="{html.escape(SITE_NAME)}">',
             f'<meta property="og:title" content="{t}">',
@@ -177,25 +209,38 @@ def visible_text(head_stripped_html):
     """Rough plain text of a page body, for fallback descriptions."""
     # Drop scripts/styles, then tags.
     no_script = re.sub(
-        r"<(script|style)[^>]*>.*?</\1>", " ", head_stripped_html,
+        r"<(script|style)[^>]*>.*?</\1>", " ", BANNER_RE.sub(" ", head_stripped_html),
         flags=re.IGNORECASE | re.DOTALL,
     )
     return html.unescape(TAG_RE.sub(" ", no_script))
 
 
 def process(path, rel_path, base_url, check):
-    with open(path, "r", encoding="utf-8", errors="replace") as fh:
+    # surrogateescape round-trips the bytes exactly: most captures are Latin-1,
+    # and errors="replace" (PIL-68) silently turned every é/©/’ into U+FFFD.
+    with open(path, "r", encoding="utf-8", errors="surrogateescape") as fh:
         original = fh.read()
 
     if not HEAD_CLOSE_RE.search(original):
         return "skipped-no-head"
+    if NOINDEX_RE.search(BLOCK_RE.sub("", original)):
+        return "skipped-noindex"   # our redirect shims: never index, never touch
 
     title_m = TITLE_RE.search(original)
-    title = html.unescape(title_m.group(1)).strip() if title_m else SITE_NAME
+    raw_title = title_m.group(1).strip() if title_m else ""
+    if raw_title.endswith(TITLE_SUFFIX):
+        raw_title = raw_title[: -len(TITLE_SUFFIX)].rstrip()
+    title = html.unescape(raw_title).strip() or SITE_NAME
 
     url = page_url(base_url, rel_path)
     description = describe(rel_path, title, visible_text(original))
-    block = build_block(url, title, description, base_url)
+    rel = rel_path.replace(os.sep, "/")
+    # Old page versions duplicate the live pages; keep them out of the index (but
+    # let crawlers follow their links). Same for error pages.
+    noindex = (rel.startswith("history/") and rel != "history/index.html") or \
+        rel.endswith("404.html")
+    block = build_block(url, title + TITLE_SUFFIX, description, base_url,
+                        robots="noindex, follow" if noindex else "index, follow")
 
     # Remove any prior injected block AND a native <meta name=description> the
     # 2002 page may already carry, so we don't end up with two descriptions.
@@ -206,12 +251,18 @@ def process(path, rel_path, base_url, check):
     head = META_DESC_RE.sub("", head)
     work = head + tail
 
-    new = HEAD_CLOSE_RE.sub(block + "\n</head>", work, count=1)
+    new = HEAD_CLOSE_RE.sub(lambda _m: block + "\n</head>", work, count=1)
+    # Suffix the visible <title> (idempotent: an existing suffix was stripped above).
+    full = html.escape(title, quote=False) + TITLE_SUFFIX if title != SITE_NAME else SITE_NAME
+    if TITLE_RE.search(new):
+        new = TITLE_RE.sub(lambda _m: "<title>" + full + "</title>", new, count=1)
+    else:
+        new = HEAD_CLOSE_RE.sub(lambda _m: "<title>" + full + "</title>\n</head>", new, count=1)
 
     if new == original:
         return "unchanged"
     if not check:
-        with open(path, "w", encoding="utf-8") as fh:
+        with open(path, "w", encoding="utf-8", errors="surrogateescape") as fh:
             fh.write(new)
     return "updated"
 
@@ -229,7 +280,7 @@ def main():
     counts = {}
     for root, _dirs, files in os.walk(args.public):
         for name in files:
-            if not name.lower().endswith(".html"):
+            if not name.lower().endswith((".html", ".htm", ".php")):
                 continue
             path = os.path.join(root, name)
             rel = os.path.relpath(path, args.public)

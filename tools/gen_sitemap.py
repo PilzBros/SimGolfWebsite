@@ -20,13 +20,15 @@ Usage:
 
 import argparse
 import os
+import re
 import sys
 import xml.sax.saxutils as sx
 
-DEFAULT_BASE_URL = "https://simgolf-archive.pages.dev"
+DEFAULT_BASE_URL = "https://golf.pilzbros.dev"
 
 # Paths (relative to public/) that should never appear in the sitemap.
 EXCLUDE_EXACT = {"404.html", "errors/404.html"}
+NOINDEX_RE = re.compile(rb'<meta[^>]+name=["\']robots["\'][^>]+noindex', re.IGNORECASE)
 
 
 def page_url(base_url, rel_path):
@@ -55,10 +57,18 @@ def main():
         for name in files:
             rel = os.path.relpath(os.path.join(root, name), args.public)
             rel_posix = rel.replace(os.sep, "/")
-            if not name.lower().endswith(".html"):
+            if not name.lower().endswith((".html", ".htm", ".php")):
                 continue
             if rel_posix in EXCLUDE_EXACT or rel_posix.endswith("/404.html"):
                 continue
+            # PIL-1483: old page versions under /history/ are noindex (they duplicate
+            # the live pages); only their index page belongs in the sitemap.
+            if rel_posix.startswith("history/") and rel_posix != "history/index.html":
+                continue
+            # Our client-side redirect shims carry <meta name="robots" content="noindex">.
+            with open(os.path.join(root, name), "rb") as fh:
+                if NOINDEX_RE.search(fh.read(2048)):
+                    continue
             urls.append(page_url(base, rel))
 
     urls = sorted(set(urls))

@@ -301,7 +301,9 @@ def normalize_pages(dry_run):
                 continue
             fs = os.path.join(dirpath, name)
             page_rel = os.path.relpath(fs, STATIC).replace(os.sep, "/")
-            with open(fs, "r", encoding="utf-8", errors="replace") as fh:
+            # surrogateescape: round-trip the capture's Latin-1 bytes exactly
+            # (errors="replace" turned them into U+FFFD — PIL-1483).
+            with open(fs, "r", encoding="utf-8", errors="surrogateescape") as fh:
                 html = fh.read()
             parser = RefParser()
             parser.feed(html)
@@ -331,7 +333,7 @@ def normalize_pages(dry_run):
             if new_html == html:
                 continue
             if not dry_run:
-                with open(fs, "w", encoding="utf-8") as fh:
+                with open(fs, "w", encoding="utf-8", errors="surrogateescape") as fh:
                     fh.write(new_html)
             files_changed += 1
     return files_changed, refs_rewritten, unresolved
@@ -412,7 +414,10 @@ def update_known_missing(km_path, unresolved, dry_run):
             existing = fh.read()
     if KM_START in existing:
         head = existing.split(KM_START, 1)[0].rstrip("\n")
-        body = head + "\n\n" + block
+        # keep hand-written sections that follow the generated block (PIL-1483:
+        # this used to drop everything after it)
+        tail = existing.split(KM_END, 1)[1].lstrip("\n") if KM_END in existing else ""
+        body = head + "\n\n" + block + ("\n" + tail if tail else "")
     else:
         body = existing.rstrip("\n") + "\n\n" + block
     if not dry_run:
