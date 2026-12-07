@@ -2,7 +2,7 @@
 
 This repository is an unofficial copy of **simgolf.ea.com**. That was the website for *Sid Meier's SimGolf* (Maxis/EA, 2002). We rebuilt it from Internet Archive (Wayback Machine) captures.
 
-The site is a static Hugo site. Cloudflare Pages hosts it at **[golf.pilzbros.dev](https://golf.pilzbros.dev)**.
+The site is a static Hugo site. Cloudflare Pages hosts it at **[golf.pilzbros.com](https://golf.pilzbros.com)**.
 
 > **Not an EA website.** Electronic Arts, Maxis and Firaxis Games do not host, operate or endorse this site. All pages show a disclaimer banner.
 
@@ -42,7 +42,7 @@ The output goes into `public/`. The script does these steps:
 
 > **WARNING:** Do not deploy the output of `hugo` alone. That output does not have the disclaimer banner.
 
-The default site URL is `https://golf.pilzbros.dev`. To use a different URL, set `SITE_URL`:
+The default site URL is `https://golf.pilzbros.com`. To use a different URL, set `SITE_URL`:
 
 ```bash
 SITE_URL=https://example.com bash tools/build.sh
@@ -64,12 +64,12 @@ To see the templates during work, use `hugo server`. This preview does not show 
    | Build output directory | `public` |
    | Root directory | (empty) |
    | Environment variable | `HUGO_VERSION` = `0.131.0` |
-   | Environment variable | `SITE_URL` = `https://golf.pilzbros.dev` |
+   | Environment variable | `SITE_URL` = `https://golf.pilzbros.com` |
 
 4. Set the two environment variables for **Production** and **Preview**.
 5. Save and deploy.
-6. Open **Custom domains**. Add `golf.pilzbros.dev`.
-7. After the first deploy, submit `https://golf.pilzbros.dev/sitemap.xml` to Google Search Console and Bing Webmaster Tools.
+6. Open **Custom domains**. Add `golf.pilzbros.com`.
+7. After the first deploy, submit `https://golf.pilzbros.com/sitemap.xml` to Google Search Console and Bing Webmaster Tools.
 
 These files in `static/` control Cloudflare Pages:
 

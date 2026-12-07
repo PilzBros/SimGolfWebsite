@@ -14,7 +14,7 @@
 #   SITE_URL=https://your.domain bash tools/build.sh
 #
 # Cloudflare Pages: set the build command to `bash tools/build.sh`, output dir
-# `public`, env `HUGO_VERSION=0.131.0` and `SITE_URL=https://golf.pilzbros.dev`.
+# `public`, env `HUGO_VERSION=0.131.0` and `SITE_URL=https://golf.pilzbros.com`.
 # Do NOT deploy a plain `hugo` build: the disclaimer banner (PIL-1483) is added by
 # this script, so a bare `hugo` build would publish pages without it.
 #
@@ -25,7 +25,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-SITE_URL="${SITE_URL:-https://golf.pilzbros.dev}"
+SITE_URL="${SITE_URL:-https://golf.pilzbros.com}"
 echo "==> Building with SITE_URL=$SITE_URL"
 
 hugo --gc --cleanDestinationDir

@@ -38,7 +38,7 @@ import sys
 # The production origin used for canonical/OG URLs and the sitemap: the Cloudflare
 # Pages custom domain (PIL-1483). Override with --base-url / SITE_URL. It is
 # deliberately NOT the dead original (simgolf.ea.com).
-DEFAULT_BASE_URL = "https://golf.pilzbros.dev"
+DEFAULT_BASE_URL = "https://golf.pilzbros.com"
 SITE_NAME = "SimGolf Archive"
 # Appended to every <title> so search results name the game, not just the page
 # ("SimGolf Home Page" alone is unfindable). The original title is kept in full.

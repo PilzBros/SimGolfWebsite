@@ -1,8 +1,8 @@
 # SimGolf Archive — Hugo site config.
-# Deployed on Cloudflare Pages at golf.pilzbros.dev (PIL-1483); `hugo server`
+# Deployed on Cloudflare Pages at golf.pilzbros.com (PIL-1483); `hugo server`
 # still previews locally. The recovered 2002 site is served verbatim out of
 # static/, so relative links resolve exactly as they did on simgolf.ea.com.
-baseURL = "https://golf.pilzbros.dev/"
+baseURL = "https://golf.pilzbros.com/"
 languageCode = "en-us"
 title = "SimGolf Archive (simgolf.ea.com, 2002)"
 

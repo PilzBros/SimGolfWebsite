@@ -24,7 +24,7 @@ import re
 import sys
 import xml.sax.saxutils as sx
 
-DEFAULT_BASE_URL = "https://golf.pilzbros.dev"
+DEFAULT_BASE_URL = "https://golf.pilzbros.com"
 
 # Paths (relative to public/) that should never appear in the sitemap.
 EXCLUDE_EXACT = {"404.html", "errors/404.html"}
