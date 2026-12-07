@@ -1,0 +1,179 @@
+<html>
+<head><title>simgolfer.co.uk - Course Ratings Form</title>
+<meta name="simgolfer.co.uk"	content="welcome to the unoffical site for sid meier's simgolf">
+<STYLE TYPE="text/css">
+a:link { color: #ffff00; text-decoration: none }
+a:active { color: #ffff00; text-decoration: none }
+a:visited { color: #ffff00; text-decoration: none }
+a:hover { color: #ffff00; text-decoration: underline }
+</STYLE> 
+
+
+
+
+
+
+<script type="text/javascript">
+function validate()
+{
+x=document.myForm
+at=x.myEmail.value.indexOf("@")
+code=x.myCode.value
+firstname=x.myName.value
+submitOK="True"
+if (at==-1) 
+ {
+ alert("Not a valid e-mail")
+ submitOK="False"
+ }
+if (code<1 || code>10)
+ {
+ alert("Your code must be between 1 and 10")
+ submitOK="False"
+ }
+if (firstname.length>30)
+ {
+ alert("Your name must be less than 30 letters")
+ submitOK="False"
+ }
+if (submitOK=="False")
+ {
+ return false
+ }
+}
+</script>
+
+</head>
+
+
+ 
+
+
+
+<body onload="changeScreenSize(600,600)" background="https://web.archive.org/web/20030708131849im_/http://www.simgolfer.co.uk:80/ratings/s-z/background2.gif">
+<img src="https://web.archive.org/web/20030708131849im_/http://www.simgolfer.co.uk:80/ratings/s-z/ratingsformlogo.gif"><br>
+<!-- <form name="myForm" action="ratingsformsubmit.html" onsubmit="return validate()"> -->
+<FORM METHOD="post" ACTION="mailto:greenkeeper@simgolfer.co.uk?Subject=Scottland Greens CC by Rybolton - Course Rating" enctype="text/plain">
+
+
+<table border=0 cellpadding=4 width=550>
+<tr>
+<td width=550 nowrap colspan=5 align=center><font size="4" font color="ffff00">
+
+
+<!-- COURSE NAME -->
+
+<b>Scottland Greens CC</b>
+<font size="2" font color="ffffcc">
+by Rybolton
+
+</td>
+</tr>
+</table>
+
+
+
+<table bordercolor="#33FF99" border=1 cellpadding=2 width=550>
+<tr>
+<td nowrap align=right bordercolor="#006633" width=400><font size="3" font color="#FFFF00"> 
+Enter your name: </td>
+<td nowrap align=center bordercolor="#006633" width=150><input type="text" name="myName"></td>
+</tr>
+</table>
+
+
+<table bordercolor="#33FF99" border=1 cellpadding=2 width=550>
+<tr>
+<td nowrap align=right bordercolor="#006633" width=400><font size="3" font color="#FFFF00">
+Enter your e-mail: </td>
+<td nowrap align=center bordercolor="#006633" width=150><input type="text" name="myEmail"> </td>
+</tr>
+</table>
+
+<table bordercolor="#33FF99" border=1 cellpadding=2 width=550>
+<tr>
+<td nowrap align=right bordercolor="#006633" width=400><font size="3" font color="#FFFF00">
+Playability: <font color="#ffffcc"> Is the Course fun for all? Can the short hitters play the course and enjoy it? At the same time, is it a Challenge for the Power Hitters? (value from 1 to 10) </td>
+<td nowrap align=center bordercolor="#006633" width=150><input type="text" name="myCode"></td>
+</tr>
+</table>
+
+
+<table bordercolor="#33FF99" border=1 cellpadding=2 width=550>
+<tr>
+<td nowrap align=right bordercolor="#006633" width=400><font size="3" font color="#FFFF00">
+Variety: <font color="#ffffcc"> Do the holes cater for all types of golfer? Short Hitters, Power Hitters, Golfers who Fade, Golfer who Draw, Holes that need backspin? (value from 1 to 10) </td>
+
+<td nowrap align=center bordercolor="#006633" width=150><input type="text" name="myCode"></td>
+</tr>
+</table>
+
+
+<table bordercolor="#33FF99" border=1 cellpadding=2 width=550>
+<tr>
+<td nowrap align=right bordercolor="#006633" width=400><font size="3" font color="#FFFF00">
+Facilities: <font color="#ffffcc"> Does the Course have enough facilities, and are they positioned well. Are there enough benches? Have the improvements been placed anywhere? (value from 1 to 10) </td>
+<td nowrap align=center bordercolor="#006633" width=150><input type="text" name="myCode"></td>
+</tr>
+</table>
+
+
+<table bordercolor="#33FF99" border=1 cellpadding=2 width=550>
+<tr>
+<td nowrap align=right bordercolor="#006633" width=400><font size="3" font color="#FFFF00">
+Longevity: <font color="#ffffcc"> Does the Course make you want to play it again and again and again? (value from 1 to 10)</td>
+<td nowrap align=center bordercolor="#006633" width=150><input type="text" name="myCode"></td>
+</tr>
+</table>
+
+
+
+
+<table bordercolor="#33FF99" border=1 cellpadding=2 width=550>
+<tr>
+<td nowrap align=right bordercolor="#006633" width=400><font size="3" font color="#FFFF00">
+Overall: <font color="#ffffcc"> Taking into account everything about this Course.. How would you rate it? (value from 1 to 10)</td>
+<td nowrap align=center bordercolor="#006633" width=150><input type="text" name="myCode"></td>
+</tr>
+</table>
+
+<br>
+
+<table bordercolor="#33FF99" border=1 cellpadding=2 width=550>
+<tr>
+<td nowrap align=center width=550><font size="3" font color="#FFFF00"> 
+<input type="submit" value="Submit Ratings"></td>
+</tr>
+	
+</table> 
+</form>
+
+
+
+<!-- FOOTER -->
+
+<table cellspacing=1 cellpadding=0 align=left bordercolor="#ffff00" border=0>
+<tr align=left>
+
+
+<td nowrap align=center width=550><font size="1"><font color="#FFFFcc">You CANNOT vote for the same course twice. Designers CANNOT vote for their own course.</td>
+</tr>
+<tr>
+</tr>
+<tr>
+<td nowrap align=center width=550><font size="1"><font color="#FFFFcc">Special Thanks go out to <b>Aaron Coffey</b>, <b>CerlinBlue</b>, <b>Jason Smith</b> & <b>John Sullivan</b><br> for their contributions to this form. Their ideas & suggestions helped enormously.</td>
+</tr>
+
+</table><br clear="left"><br>
+
+<center>
+<table cellspacing=1 cellpadding=0 align=left bordercolor="#33ff99" border=1>
+<tr align=center>
+
+<td nowrap width=500><font size="1"><font color="#FFFFcc">Trademarks are the property of Electronic Arts Inc. and its licensors.<br>Game content and materials copyright Electronic 
+Arts Inc. and its licensors.All rights reserved.<br>
+Web Page Design & Layout. Copyright &copy; 2002, simgolfer.co.uk - revised: April 2002
+</td></tr></table>
+
+</body>
+</html>

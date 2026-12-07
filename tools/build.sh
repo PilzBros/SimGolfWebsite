@@ -33,6 +33,7 @@ echo "==> Building with SITE_URL=$SITE_URL"
 hugo --gc --cleanDestinationDir
 python3 tools/normalize_charset.py
 python3 tools/add_versions.py
+python3 tools/add_fansite_links.py
 python3 tools/gen_sitemap.py --base-url "$SITE_URL"
 python3 tools/add_seo.py     --base-url "$SITE_URL"
 python3 tools/add_banner.py

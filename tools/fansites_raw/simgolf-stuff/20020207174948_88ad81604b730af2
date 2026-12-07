@@ -1,0 +1,81 @@
+
+
+<html>
+<head>
+	<title>simgolf.stuff | downloads</title>
+	<link rel="stylesheet" href="scripts/simgolf.css">
+</head>
+
+<body bgcolor="#666666">
+
+<table class="bigtable" width="750" cellpadding="0" cellspacing="0" align="center" valign="middle"><tr><td>
+
+<table border="0" cellpadding="0" cellspacing="0" width="750" bgcolor="#FFFFFF">
+
+	<tr>
+		<td><img name="site_r1_c1" src="images/site_r1_c1.gif" width="150" height="25" border="0"></td>
+	   <td><img name="site_r1_c2" src="images/site_r1_c2.gif" width="266" height="25" border="0"></td>
+	   <td><img name="site_r1_c4" src="images/site_r1_c4.gif" width="334" height="25" border="0"></td>
+	</tr>
+	<tr>
+		<td><img name="site_r2_c1" src="images/site_r2_c1.gif" width="150" height="52" border="0"></td>
+		<td><img name="site_r2_c2" src="images/site_r2_c2.gif" width="266" height="52" border="0"></td>
+		<td><img name="site_r2_c4" src="images/site_r2_c4.gif" width="334" height="52" border="0"></td>
+	</tr>
+	<tr>
+		<td rowspan="2" bgcolor="#009933" valign="top"><img name="site_r3_c1" src="images/site_r3_c1.gif" width="150" height="113" border="0"></td>
+		<td valign="top" bgcolor="#FFFFFF"><img name="site_r3_c2" src="images/site_r3_c2.gif" width="121" height="75" border="0"></td>
+		<td class="header"></td>
+	</tr>
+	<tr>
+		<td bgcolor="#FFFFFF" colspan="2" rowspan="2" valign="top">
+			<table width="100%" cellpadding="0" cellspacing="0" border="0">
+				<tr>
+					<td valign="top" class="bodytext"><a href="downloads.asp?cat=2" class="subnav">18 Hole Courses</a><a href="downloads.asp?cat=4" class="subnav">9 Hole Courses</a><a href="downloads.asp?cat=3" class="subnav">Golfers</a><a href="downloads.asp?cat=1" class="subnavdown">Patches / Mods</a></td>
+				</tr>
+				
+				<tr>
+					<td class="smallbody">Files Found: 1</td>
+				</tr>
+				
+				<tr>
+					<td class="bodyheader"><br>1. SimGolf Patch v1.01 <span class='smalltext'>from <a href='mailto:android@code.co.za'>android</a></span>
+					</td>
+				</tr>
+				<tr>
+					<td class="smallbody">Description: The patch contains a version of the SimGolf executable which enables SimGolf Web-Exchange support for championship courses, and resolves an issue with occasional crashes for tournaments.<br>Download: <a href="files/29/simgolf_patch_v101.exe" target="_blank">simgolf_patch_v101.exe</a>&nbsp;<span class="smalltext">(2 MB)</span></td>
+				</tr>
+				
+				<tr>
+					<td class="smallbody"><br><br>If you would like to upload a file of your own then please <a href="register.asp" class="bodylink">register</a> and then you will have access to the upload facility.</td>
+				</tr>
+			</table><br><br><br><br><br><br>
+		</td>
+	</tr>
+<tr>
+	<td bgcolor="#009933" class="menutable" valign="top">
+		<a href="index.asp" class="menuitem">home</a><br>
+		<a href="downloads.asp" class="menuitemdown">downloads</a><br>
+		<a href="links.asp" class="menuitem">links</a><br>
+		<a href="members.asp" class="menuitem">members</a><br>
+		<a href="register.asp" class="menuitem">register</a><br>
+		<a href="contact.asp" class="menuitem">contact me</a><br>
+		<br><br>
+	</td>
+</tr>
+
+	<tr>
+		<td colspan="3"><img name="site_r6_c1" src="images/site_r6_c1.gif" width="750" height="8" border="0"></td>
+	</tr>
+	<tr><!-- row 7 -->
+		<td><img name="site_r7_c1" src="images/site_r7_c1.gif" width="150" height="36" border="0"></td>
+		<td><img name="site_r7_c2" src="images/site_r7_c2.gif" width="266" height="36" border="0"></td>
+		<td><img name="site_r7_c4" src="images/site_r7_c4.gif" width="334" height="36" border="0"></td>
+	</tr>
+</table>
+
+</td></tr></table>
+
+</body>
+</html>
+

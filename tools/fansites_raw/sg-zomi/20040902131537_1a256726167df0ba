@@ -1,0 +1,160 @@
+<script language="javascript" src="http://banner.0catch.com/cgi-bin/popup_mainsite.js"></script>
+<script language="JavaScript" src="http://webpdp.gator.com/4/placement/431/"></script>
+<html>
+<nobanner>
+<head>
+<meta http-equiv="Content-Type" content="text/html; charset=windows-1252">
+<meta name="GENERATOR" content="Microsoft FrontPage 4.0">
+<meta name="ProgId" content="FrontPage.Editor.Document">
+<title>New Page 1</title>
+<base target="main">
+<STYLE>
+
+   /*  This is for Netscape 4.0+ broswsers so that the border will display.  If you want to modify the background color this is where you would do it for NS4.0+.  To modify the color for IE and NS6 do so in the style tag in the div below
+   */
+
+   .ttip {border:1px solid black;font-size:12px;layer-background-color:lightyellow;background-color:lightyellow}
+  </STYLE>
+
+<script>
+//Set the tool tip message you want for each link here.
+     var tip=new Array
+           tip[0]='Go to Home Page<br>of Sg Simgolfer.'
+           tip[1]='Courses available<br>here! Your course<br>can be uploaded <br>here too!'
+           tip[2]='Themes and Stories<br>for download!!'
+           tip[3]='Characters and<br>Heads can be<br>found here!'
+           tip[4]='Patches and 3rd<br>Party programes<br>can be found here!'
+           tip[5]='Contact Webmaster<br>and Co-webmaster.'
+           tip[6]='Links to other<br>great sites. You<br>can also submit<br>your links here.'
+           tip[7]='Play some online<br>golf games here!'
+           
+     function showtip(current,e,num)
+        {
+         if (document.layers) // Netscape 4.0+
+            {
+             theString="<DIV CLASS='ttip'>"+tip[num]+"</DIV>"
+             document.tooltip.document.write(theString)
+             document.tooltip.document.close()
+             document.tooltip.left=e.pageX+14
+             document.tooltip.top=e.pageY+2
+             document.tooltip.visibility="show"
+            }
+         else
+           {
+            if(document.getElementById) // Netscape 6.0+ and Internet Explorer 5.0+
+              {
+               elm=document.getElementById("tooltip")
+               elml=current
+               elm.innerHTML=tip[num]
+               elm.style.height=elml.style.height
+               elm.style.top=parseInt(elml.offsetTop+elml.offsetHeight)
+               elm.style.left=parseInt(elml.offsetLeft+elml.offsetWidth-110)
+               elm.style.visibility = "visible"
+              }
+           }
+        }
+function hidetip(){
+if (document.layers) // Netscape 4.0+
+   {
+    document.tooltip.visibility="hidden"
+   }
+else
+  {
+   if(document.getElementById) // Netscape 6.0+ and Internet Explorer 5.0+
+     {
+      elm.style.visibility="hidden"
+     }
+  } 
+}
+</script>
+</head>
+<body background="Background1.jpg">
+<div id="tooltip" style="position:absolute;visibility:hidden;border:1px solid black;font-size:12px;layer-background-color:lightyellow;background-color:lightyellow;padding:1px"></div>
+<script LANGUAGE="JavaScript"><!--
+var aySound = new Array();
+aySound[0] = "sound.wav";
+document.write('<BGSOUND ID="auIEContainer">')
+IE = (navigator.appVersion.indexOf("MSIE")!=-1 && document.all)? 1:0;
+NS = (navigator.appName=="Netscape" && navigator.plugins["LiveAudio"])? 1:0;
+ver4 = IE||NS? 1:0;
+onload=auPreload;
+function auPreload() {
+if (!ver4) return;
+if (NS) auEmb = new Layer(0,window);
+else {
+Str = "<DIV ID='auEmb' STYLE='position:absolute;'></DIV>";
+document.body.insertAdjacentHTML("BeforeEnd",Str);
+}
+var Str = '';
+for (i=0;i<aySound.length;i++)
+Str += "<EMBED SRC='"+aySound[i]+"' AUTOSTART='FALSE' HIDDEN='TRUE'>"
+if (IE) auEmb.innerHTML = Str;
+else {
+auEmb.document.open();
+auEmb.document.write(Str);
+auEmb.document.close();
+}
+auCon = IE? document.all.auIEContainer:auEmb;
+auCon.control = auCtrl;
+}
+function auCtrl(whSound,play) {
+if (IE) this.src = play? aySound[whSound]:'';
+else eval("this.document.embeds[whSound]." + (play? "play()":"stop()"))
+}
+function playSound(whSound) { if (window.auCon) auCon.control(whSound,true); }
+function stopSound(whSound) { if (window.auCon) auCon.control(whSound,false); }
+//-->
+</script>
+<script language="JavaScript1.2">
+function makevisible(cur,which){
+strength=(which==0)? 1 : 0.2
+if (cur.style.MozOpacity)
+cur.style.MozOpacity=strength
+else if (cur.filters)
+cur.filters.alpha.opacity=strength*100
+}
+</script>
+<p>
+<font face="Comic Sans MS" size="2"><b><span style="z-index: -2"><a target="main" href="index.htm">
+<img border="0" src="menu1.gif" style="filter:alpha(opacity=20);-moz-opacity:0.2" onMouseover="makevisible(this,0), playSound(0), showtip(this,event,'0')" onMouseout="makevisible(this,1), stopSound(0), hidetip()" width="108" height="22"></a><br>
+<a href="courses.htm">
+<img border="0" src="menu2.gif" style="filter:alpha(opacity=20);-moz-opacity:0.2" onMouseover="makevisible(this,0), playSound(0), showtip(this,event,'1')" onMouseout="makevisible(this,1), stopSound(0), hidetip()" width="108" height="22"></a><br>
+<a href="heads.htm">
+<img border="0" src="menu3.gif" style="filter:alpha(opacity=20);-moz-opacity:0.2" onMouseover="makevisible(this,0), playSound(0), showtip(this,event,'2')" onMouseout="makevisible(this,1), stopSound(0), hidetip()" width="108" height="22"></a><br>
+<a href="characters.htm">
+<img border="0" src="menu4.gif" style="filter:alpha(opacity=20);-moz-opacity:0.2" onMouseover="makevisible(this,0), playSound(0), showtip(this,event,'3')" onMouseout="makevisible(this,1), stopSound(0), hidetip()" width="108" height="22"></a><br>
+<a href="others.htm">
+<img border="0" src="menu5.gif" style="filter:alpha(opacity=20);-moz-opacity:0.2" onMouseover="makevisible(this,0), playSound(0), showtip(this,event,'4')" onMouseout="makevisible(this,1), stopSound(0), hidetip()" width="108" height="22"></a><br>
+<a href="contact.htm">
+<img border="0" src="menu6.gif" style="filter:alpha(opacity=20);-moz-opacity:0.2" onMouseover="makevisible(this,0), playSound(0), showtip(this,event,'5')" onMouseout="makevisible(this,1), stopSound(0), hidetip()" width="108" height="22"></a><br>
+<a href="links.htm">
+<img border="0" src="menu7.gif" style="filter:alpha(opacity=20);-moz-opacity:0.2" onMouseover="makevisible(this,0), playSound(0), showtip(this,event,'6')" onMouseout="makevisible(this,1), stopSound(0), hidetip()" width="108" height="22"></a><br>
+<a href="games.htm" target="main">
+<img border="0" src="menu8.gif" style="filter:alpha(opacity=20);-moz-opacity:0.2" onMouseover="makevisible(this,0), playSound(0), showtip(this,event,'7')" onMouseout="makevisible(this,1), stopSound(0), hidetip()" width="108" height="22"></a></span></b></font>
+<p>
+<SCRIPT TYPE="text/javascript" LANGUAGE="javascript">
+s="na";c="na";j="na";f=""+escape(document.referrer)
+</SCRIPT>
+<SCRIPT TYPE="text/javascript" LANGUAGE="javascript1.2">
+s=screen.width;v=navigator.appName
+if (v != "Netscape") {c=screen.colorDepth}
+else {c=screen.pixelDepth}
+j=navigator.javaEnabled()
+</SCRIPT>
+<SCRIPT TYPE="text/javascript" LANGUAGE="javascript">
+function pr(n) {document.write(n,"\n");}
+NS2Ch=0
+if (navigator.appName == "Netscape" &&
+navigator.appVersion.charAt(0) == "2") {NS2Ch=1}
+if (NS2Ch == 0) {
+r="&size="+s+"&colors="+c+"&referer="+f+"&java="+j+""
+pr("<A HREF=\"http://www.thecounter.com/login.php\" TARGET=\"_top\"><IMG"+
+" BORDER=0 SRC=\"http://c3.thecounter.com/id=2543882"+r+"\"><\/A>")}
+</SCRIPT>
+<NOSCRIPT><A HREF="http://www.TheCounter.com" TARGET="_top"><IMG
+SRC="http://c3.thecounter.com/id=2543882" ALT="TC" BORDER=0 width="88" height="31"></A>
+</NOSCRIPT>
+</p>
+</body>
+
+</html>

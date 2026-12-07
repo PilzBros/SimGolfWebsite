@@ -1,0 +1,72 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"> <html><head><title>Bugs? - www.ezboard.com</title> <script language=javascript src=http://www1.ezboard.com/spch.js?customerid=1147458082></script><script language="javascript" src="http://www.ezboard.com/scripts/ezformatting.js"></script><script language="JavaScript">g_html = false;function showEl(name,s){if (document.getElementById)	{	var el = document.getElementById(name);         el.style.display = (s)?"":"none";	}}function setMode (mode){var show = true;switch (mode) { case 0: g_html=false; show=false;break; case 1: g_html=false; break; case 2: g_html=true; break; }showEl ("insertcodes", show);showEl ("textformatting", show);}</script><script language="javascript">var eList = new Array ( "http://www.ezboard.com/images/emoticons/eyes.gif",":rolleyes","http://www.ezboard.com/images/emoticons/happy.gif",":D","http://www.ezboard.com/images/emoticons/eek.gif",":eek","http://www.ezboard.com/images/emoticons/mad.gif",">:","http://www.ezboard.com/images/emoticons/glasses.gif","8)","http://www.ezboard.com/images/emoticons/devil.gif",":evil","http://www.ezboard.com/images/emoticons/smile.gif",":)","http://www.ezboard.com/images/emoticons/sick.gif",":x","http://www.ezboard.com/images/emoticons/tongue.gif",":p","http://www.ezboard.com/images/emoticons/smokin.gif",":smokin","http://www.ezboard.com/images/emoticons/tired.gif","|I","http://www.ezboard.com/images/emoticons/frown.gif",":(","http://www.ezboard.com/images/emoticons/nerd.gif","8o","http://www.ezboard.com/images/emoticons/tongue.gif",":b","http://www.ezboard.com/images/emoticons/laugh.gif",":lol","http://www.ezboard.com/images/emoticons/embarassed.gif",":o","http://www.ezboard.com/images/emoticons/wink.gif",";)","http://www.ezboard.com/images/emoticons/indifferent.gif",":|","http://www.ezboard.com/images/emoticons/grin.gif"," >D","http://www.ezboard.com/images/emoticons/alien.gif","0]","http://www.ezboard.com/images/emoticons/roll.gif",":rollin","http://www.ezboard.com/images/emoticons/ohwell.gif",":\\","http://www.ezboard.com/images/emoticons/pimp.gif",":hat" );</script><style type="text/css">#textformatting { margin: 3px 0 3px 0;}.insertbutton {font-size: 11px; width: 70px;}.formatbutton {font-size: 11px; width: 25px;}.fontselect {font-size: 11px;}#setfont { margin-left:15px; padding: 3px; background-color: #FFFFF0; border: 1px solid #9BE66F; }.fontbutton {font-size: 11px;}#emoticonbox {padding:4px; width:90%;}</style> <style type="text/css">
+<!-- 
+body { font-size: 10px; font-family: verdana, helvetica, sans-serif; }
+
+td { font-size: 65%; font-family: verdana, helvetica, sans-serif;}
+
+h4 { font-size: 16px; font-weight: bold; font-family: arial, helvetica, sans-serif;}
+
+.m { font-size: 80%; font-family: verdana, helvetica, sans-serif; }
+
+.headings { font-size: 80%; font-weight: bold; font-family: arial, helvetica, sans-serif;}
+
+.title { font-size: 13px; font-weight: bold; font-family: arial, helvetica, sans-serif; }
+
+.usertitle { font-weight: bold;  }
+
+.inputbox { border-top:#333333 solid thin; border-bottom:#333333 solid thin; border-right:#333333 solid thin; border-left:#333333 solid thin; font-family: verdana, helvetica, sans-serif; ; font-size: 12px; background-color: #FFFEE6; border: #9BE66F; border-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px }	
+
+.inputbutton { font-size: 100%; font-family: verdana, helvetica, sans-serif; ; color: #FFFFFF; background-color: #00842A; border: 1px #9BE66F solid}
+
+a:hover {  color: #F7941D}
+
+-->	
+</style></head><body text=#005A1E bgcolor=#FFFFFF link=#007C28 vlink=#53B565 alink=#00FF00  leftmargin="0" topmargin="0" marginwidth="0" marginheight="0"><center> <table width="95%" border="0" cellpadding="0" cellspacing="0">
+  <tr> 
+    <td background="http://www.datpham.com/sg/bg-header.gif"><img src="http://www.datpham.com/sg/header.gif"></td>
+    <td background="http://www.datpham.com/sg/bg-header.gif"> 
+      <!--
+<b>Download: </b>
+<a href="http://simgolf.ea.com/help/patch2.php"><b>Latest SimGolf Patch</b></a>
+-->
+      <table width="185" height="19" border="1" cellpadding="0" cellspacing="0" bordercolor="#0C9541">
+        <tr> 
+          <td bgcolor="FFFEE6"><div align="center"> 
+              <p><font color="#CC0000" size="2" face="Verdana, Arial, Helvetica, sans-serif"><b><font size="1">Join 
+                us in the new<br>
+                <font size="2"><a href="http://www.simcity-4.net" target="_new">Simtropolis: SimCity 4 Community</a></font><br>
+                We need more friendly faces :)</font></b></font><font size="1" face="Verdana, Arial, Helvetica, sans-serif"><br>
+                -Dirk Dashing</font></p>
+            </div></td>
+        </tr>
+      </table> </td>
+    <td><div align="left"><img src="http://www.datpham.com/sg/header-end.gif" width="20" height="150"></div>
+    </td>
+  </tr>
+  <tr> 
+    <td colspan="3">
+      <div align="center">
+
+<a href="http://simgolf.ea.com"> Official Site </A>|
+<a href="http://www.simgolfer.co.uk"> SimGolfer UK </A>|
+<a href="http://www.simgolftour.vze.com"> SimGolf Tour </A>|
+<a href="http://www.i-challengeu.com/simgolf/index.shtml"> I-Challenge-U </A>|
+<a href="http://www.surplusmachinery.com/simgolf/"> Truffula Trees </A>|
+<a href="http://www.simgolfer.co.uk/downloadfiles.html#guide"> SimGolf Guide </A>
+</div>
+    </td>
+  </tr>
+</table> <table width=95%><tr><td class=headings valign="bottom"><a href="http://www.ezboard.com/ezcommunity/" target="_blank" ><img src="http://www.ezboard.com/image/csc_goldcommunity.gif"  border="0" align="absmiddle" alt="Gold Community"  /></a> <a href=http://pub31.ezboard.com/bsimgolf>SimGolf</a><br>&nbsp;&nbsp;&nbsp;&nbsp;> <a href=http://pub31.ezboard.com/fsimgolffrm3>Bug Report</a><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;> Bugs?</td><td align=right valign="bottom"><a href=http://pub31.ezboard.com/fsimgolffrm3.showAddTopicScreenFromWeb><img src=http://www.datpham.com/sg/newtopic.gif border=0 alt="New Topic"></a>  &nbsp;&nbsp;<a self href=http://pub31.ezboard.com/fsimgolffrm3.showAddReplyScreenFromWeb?topicID=52.topic><img src=http://www.datpham.com/sg/addreply.gif border=0 alt="Add Reply"></a>  </td></tr><tr><td align=left></td><td align=right> <br> <a href="http://pub31.ezboard.com/fsimgolffrm3.showPrevMessage?topicID=52.topic"> << Prev Topic</a>&nbsp;| <a href="http://pub31.ezboard.com/fsimgolffrm3.showNextMessage?topicID=52.topic"> Next Topic >> </a> </td></tr></table> <table border=0 cellpadding=0 cellspacing=0 width=95%><tr><td bgcolor=#9BE66F><table border=0 width=100% cellpadding=5 cellspacing=1><tr><td valign=top background=http://www.myezboard.com/projects/ezboard/ezboard_userimages/simgolf/images/tile.gif class=headings><font color=#FFFFFF>Author</font></td><td valign=top background=http://www.myezboard.com/projects/ezboard/ezboard_userimages/simgolf/images/tile.gif class=headings><font color=#FFFFFF>Comment</font></td></tr><tr bgcolor=#FFFFF0><td nowrap width=20% valign=top align=left><span class=title> <A HREF=http://pub31.ezboard.com/ukanderson321.showPublicProfile?language=EN>kanderson321</A></span><br> <span class=usertitle>New SimGolfer<br></span><br>  Posts: 1<br> <font color=#007B29>(2/17/02 8:53 pm)</font><br>   <a href=http://pub31.ezboard.com/fsimgolffrm3.showAddReplyScreenFromWeb?topicID=52.topic>Reply</a>   </td><td valign=top align=left class=m><span class=title>   Bugs?</span><hr size=1> I've found a couple, some of which are carry-overs from the Demo version:<br>
+<br>
+1)  Occasionally, even though the shot-types are active, the game will not let me choose the type of shot I want.  The buttons are active, but when I click on them, I get the &quot;boing&quot; that indicates it's an invalid selection.   This affects Fade, Draw, and High Backspin shots.<br>
+<br>
+2)  If you get up over $3.5 million in cash (I've done it on the easy level), the year-end balances start reporting in negative numbers (i.e. $-3,500,000).  If you earn money, the balance goes down (i.e. $-2,700,000).  The balance on the main screen is correct.<br>
+<br>
+3)  When I hit a ball to the pin, and the message appears, &quot;You have hit the ball... into the hole...&quot; I still have to go and knock the ball into the hole.  It's especially frustrating, because it counts as an extra stroke.<br>
+<br>
+4)  Occasionally, (and this is a repeat from the demo), when I look at the Professional Accomplishments screen, there is garbled text at the top center of the screen (in green font).  <br>
+<br>
+Otherwise, excellent game.<br>
+<br>
+K <p></p><i></i></td></tr></table> </td></tr></table> <table border=0 width=95%><tr><td align=left valign="top"> </td><td align=right valign="top"><a href="http://pub31.ezboard.com/fsimgolffrm3.showPrevMessage?topicID=52.topic"> << Prev Topic</a>&nbsp;| <a href="http://pub31.ezboard.com/fsimgolffrm3.showNextMessage?topicID=52.topic"> Next Topic >> </a><br><br><a self href=http://pub31.ezboard.com/fsimgolffrm3.showAddReplyScreenFromWeb?topicID=52.topic><img src=http://www.datpham.com/sg/addreply.gif border=0 alt="Add Reply"></a> </td></tr></table><br><table width=95% border=0><td valign="top"> <a href=http://pub31.ezboard.com/fsimgolffrm3.emailToFriend?topicID=52.topic><img src=http://www.ezboard.com/image/email.gif border=0 alt="Email This To a Friend"> Email This To a Friend</a><br> <a href=http://pub31.ezboard.com/fsimgolffrm3.threadControl?topicID=52.topic><img src=http://www.ezboard.com/themes/professional/deleteThread.gif border=0 alt="Topic Control Image"> Topic Commands</a><br> <a href=http://pub31.ezboard.com/fsimgolffrm3.subscribeUnregisteredToTopic?topicID=52.topic><img src=http://www.ezboard.com/themes/ultimate/subscribe.gif width=20 height=20 border=0 alt="Click to receive email notification of replies"> Click to receive email notification of replies</a> <br>  <a href=http://pub31.ezboard.com/fsimgolffrm3.unsubscribeUnregisteredToTopic?topicID=52.topic><img src=http://www.ezboard.com/themes/ultimate/unsubscribe.gif width=20 height=20 border=0 alt="Click to stop receiving email notification of replies"> Click to stop receiving email notification of replies</a> <br> </td><td align="right" valign="top"></td></tr><tr align="right"><td colspan=2><form action=http://pub31.ezboard.com/BBSForum.jumpShowForum method=post><table border="0" cellspacing="0" cellpadding="1"><tr><td><b>jump to:</b><select name=forumName><option value="simgolffrm1">General Discussion<option value="simgolffrm2">Strategy Tips & Course Design<option value="simgolffrm4">Reviews, Opinions & Polls<option value="simgolffrm3">Bug Report<option value="simgolffrm6">Other Problems or Issues<option value="simgolffrm5">Off-topic Discussion<option value="simgolffrm7">Advertise Fansites<option value="simgolffrm10">For Mods</select></td><td><input type=submit value="Go" class=inputbutton></td></tr></table></form></td></tr></table><br><font color=#007B29>- </font><a href=http://pub31.ezboard.com/bsimgolf>SimGolf</a><font color=#007B29> - </font><a href=http://pub31.ezboard.com/fsimgolffrm3>Bug Report</a> <font color=#007B29> - </font><br><br>  <br><br>Powered By <a href=http://www.ezboard.com/>ezboard®</a> Ver. 7.245d<br>Copyright ©1999-2003 ezboard, Inc.</center></body></html>
+

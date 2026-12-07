@@ -1,0 +1,515 @@
+<html>
+	
+<head><title>simgolfer.co.uk - THE SimGolf UNofficial UK fansite - Courses</title>
+<STYLE TYPE="text/css">
+a:link { color: #ffff00; text-decoration: none }
+a:active { color: #ffff00; text-decoration: none }
+a:visited { color: #ffff00; text-decoration: none }
+a:hover { color: #ffff00; text-decoration: underline }
+</STYLE> 
+<font face="comic sans MS, Arial">
+</head>
+
+
+<a name="top">
+<body background="background2.gif">
+<a href="index.html"><img src="halloffamelogo.gif" border=0></a>
+
+
+
+<p></p>
+
+
+
+<!-- MAIN BODY -->
+<CENTER>
+
+<table border=0 cellpadding=4 width=250>
+<tr>
+<td width=550 nowrap colspan=5 align=center><font size="3" font color="#ffffcc">If you've designed a Course, and fans have rated it in the top 20.<br>Then, here's where you'll find it in the...<br>
+<font size="5" font color="ffff00"><b>COURSE HALL OF FAME</b>
+</tr>
+</table>
+
+
+<table border=1 bordercolor="#33ff99" cellpadding=4 width=250>
+<font="comic sans mc, arial">
+<tr>
+<td width=50 nowrap valign=bottom align=center><img src="eagle.gif"></td>
+<td width=50 nowrap valign=bottom align=center><img src="birdie.gif"></td>
+<td width=50 nowrap valign=bottom align=center><img src="par.gif"></td>
+<td width=50 nowrap valign=bottom align=center><img src="bogey.gif"></td>
+<td width=50 nowrap valign=bottom align=center><img src="dblbogey.gif"></td></tr>
+<tr>
+<td bordercolor="#006633" width=50 nowrap valign=top align=center><font color="#ffff00">Awesome</td>
+<td bordercolor="#006633" width=50 nowrap valign=top align=center><font color="#ffff00">Great</td>
+<td bordercolor="#006633" width=50 nowrap valign=top align=center><font color="#ffff00">Good</td>
+<td bordercolor="#006633" width=50 nowrap valign=top align=center><font color="#ffff00">Fair</td>
+<td bordercolor="#006633" width=50 nowrap valign=top align=center><font color="#ffff00">Needs Work</td>
+</tr>
+</table>
+
+
+<table bordercolor="#33ff99" border=1 cellpadding=2 width=550>
+<tr>
+<td nowrap align=left colspan=6 bordercolor="#006633" width=600><font size="3" font color="#FFFFcc">Week Commencing:
+ Monday 11th November 2002</td>
+</tr>
+<tr>
+<td nowrap align=center width=58><font size="1" font color="#FFFF00"><b>POS</td>
+<td nowrap align=center width=46><font size="1" font color="#FFFF00"><b>RATED BY FANS</b></td>
+<td nowrap align=center width=50><font size="1" font color="#FFFFcc"><b>(POS)<br>PREVIOUS</td>
+<td nowrap align=center width=46><font size="1" font color="#FFFF00"><b>SCREEN<BR>SHOT</b></td>
+<td nowrap align=center width=350><font size="2" font color="#FFFF00">COURSE NAME & INFORMATION</td>
+<td nowrap align=center width=46><font size="1" font color="#FFFF00"><b>DOWN<BR>LOAD</b></td>
+
+</tr><br>
+
+
+<!-- COURSES -->
+
+
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">1</td>
+
+<td nowrap align=center width=46><img src="eagle.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(1)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsa-i/gorse and ghosts.jpg" onClick="window.open('screenshots/screenshotsa-i/gorse and ghosts.jpg', 'gorse and ghosts',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="screenshoticon.gif" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Gorse and Ghosts</b> by <b>Simjez</b><font color="#ffffcc"> <br>18 holes <b>CC</b> - Par: 72 - 7164 yards (links)</td>
+<td nowrap align=center width=46><a href="courses/coursesa-i/Gorse and Ghosts.zip"><img src="downloadicon.gif" border="0" alt="Gorse and Ghosts.zip"></a></td>
+
+<!-- ----------------- -->
+
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">2</td>
+
+<td nowrap align=center width=46><img src="eagle.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(2)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsa-i/BirdSanctuaryFull.jpg" onClick="window.open('screenshots/screenshotsa-i/BirdSanctuaryFull.jpg', 'BirdSanctuaryFull',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="screenshoticon.gif" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Bird Sanctuary</b> by <b>Jason Brunsvold</b><font color="#ffffcc"><br>18 holes <b>CC</b> - Par: 71 - 6545 yards</td>
+<td nowrap align=center width=46><a href="courses/coursesa-i/BirdSanctuary.zip"><img src="downloadicon.gif" border="0" alt="Bird Sanctuary"></a></td>
+
+<!-- ----------------- -->
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">3</td>
+
+<td nowrap align=center width=46><img src="eagle.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(3)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsa-i/icemans edge.jpg" onClick="window.open('screenshots/screenshotsa-i/icemans edge.jpg', 'icemans edge',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="scrnshttexticon.jpg" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Iceman's Edge</b> by <b>Ivan Vujevic</b><font color="#ffffcc"> <br>18 holes <b>CC</b> - Par: 72 - 7027 yards</td>
+<td nowrap align=center width=46><a href="courses/coursesa-i/Iceman's Edge.zip"><img src="downloadicon.gif" border="0" alt="Iceman's Edge.zip"></a></td>
+
+
+<!-- ----------------- -->
+
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">4</td>
+
+
+<td nowrap align=center width=46><img src="eagle.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(4)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsj-r/Medow Brook FarmsFull.jpg" onClick="window.open('screenshots/screenshotsj-r/Medow Brook FarmsFull', 'Medow Brook FarmsFull',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="screenshoticon.gif" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Medow Brook Farms</b> by <b>CDixs</b><font color="#ffffcc"> <br>18 holes <b>CC</b> - Par: 73 - 7141 yards (parkland)</td>
+<td nowrap align=center width=46><a href="courses/coursesj-r/Medow Brook Farms.zip"><img src="downloadicon.gif" border="0" alt="Medow Brook Farms.zip"></a></td>
+
+
+
+
+<!-- ----------------- -->
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">5</td>
+
+
+<td nowrap align=center width=46><img src="eagle.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(5)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsj-r/Over The RiverFull.jpg" onClick="window.open('screenshots/screenshotsj-r/Over The RiverFull.jpg', 'Over The RiverFull',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="scrnshttexticon.jpg" border="0" alt="screenshot"></a></td>
+<td nowrap align =left width=350><font size="3" font color="#FFFF00"> <b>Over The River v1.1</b>  by <b>Scott Manor</b><font color="#ffffcc"><br>18 holes <b>CC</b> - Par: 72 - 7485 yards (tropical)</td>
+<td nowrap align=center width=46><a href="courses/coursesj-r/Over The River.zip"><img src="downloadicon.gif" border="0" alt="Over The River.zip"></a></td>
+
+
+
+
+
+
+<!-- ----------------- -->
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">6</td>
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(6)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsa-i/Coastal Waters Rybolton.jpg" onClick="window.open('screenshots/screenshotsa-i/Coastal Waters Rybolton.jpg', 'Coastal Waters Rybolton',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="scrnshttexticon.jpg" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Coastal Waters</b> by <b>Rybolton</b><font color="#ffffcc"> <br>18 holes <b>CC</b> - Par: 72 - 7084 yards</td>
+<td nowrap align=center width=46><a href="courses/coursesa-i/Coastal Waters.zip"><img src="downloadicon.gif" border="0" alt="Coastal Waters.zip"></a></td>
+
+
+
+
+
+<!-- ----------------- -->
+
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">7</td>
+
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(7)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotss-z/The Course That Time ForgotFull.jpg" onClick="window.open('screenshots/screenshotss-z/The Course That Time ForgotFull.jpg', 'The Course That Time ForgotFull',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="screenshoticon.gif" border="0" alt="screenshot"></a></td>
+<td nowrap align =left width=350><font size="3" font color="#FFFF00"> <b>The Course That Time Forgot</b> by <b>James900</b> <font color="#ffffcc"><br>18 holes <b>CC</b> - Par: 72 - 6932 yards</td>
+<td nowrap align=center width=46><a href="courses/coursess-z/The Course That Time Forgot.zip"><img src="downloadicon.gif" border="0" alt="The Course That Time Forgot.zip"></a></td>
+
+
+
+
+
+<!-- ----------------- -->
+
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">8</td>
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(9)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsa-i/avengerhills.jpg" onClick="window.open('screenshots/screenshotsa-i/avengerhills.jpg', 'avengerhills',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="screenshoticon.gif" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Avenger Hills</b> by <b>Avenger</b><font color="#ffffcc"><br>18 holes <b>CC</b> - Par: 72 - 6550 yards</td>
+<td nowrap align=center width=46><a href="courses/coursesa-i/Avenger_Hills.zip"><img src="downloadicon.gif" border="0"alt="Avenger Hills"></a></td>
+
+
+
+
+
+
+
+
+<!-- ----------------- -->
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">9</td>
+
+<td nowrap align=center width=46><font color="#ffff00"><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(10)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotss-z/the cottage at cardiff.jpg" onClick="window.open('screenshots/screenshotss-z/the cottage at cardiff.jpg', 'the cottage at cardiff',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="scrnshttexticon.jpg" border="0" alt="screenshot"></a></td>
+<td nowrap align =left width=350><font size="3" font color="#FFFF00"> <b>The Cottage at Cardiff Wales</b> by <b>Lorax</b> <font color="#ffffcc"><br>18 holes <b>CC</b> - Par: 73 - 7385 yards</td>
+<td nowrap align=center width=46><a href="courses/coursess-z/The Cottage at Cardiff Wales.zip"><img src="downloadicon.gif" border="0" alt="The Cottage at Cardiff Wales"></a></td>
+
+
+
+
+
+
+<!-- ----------------- -->
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">10</td>
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(11)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsa-i/Iceman's Bay.jpg" onClick="window.open('screenshots/screenshotsa-i/Iceman's Bay.jpg', 'Iceman's Bay',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="screenshoticon.gif" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Iceman's Bay</b> by <b>Ivan Vujevic</b><font color="#ffffcc"> <br>18 holes <b>CC</b> - Par: 72 - 7251 yards</td>
+<td nowrap align=center width=46><a href="courses/coursesa-i/Iceman's Bay.zip"><img src="downloadicon.gif" border="0" alt="Iceman's Bay.zip"></a></td>
+
+
+
+
+
+<!-- ----------------- -->
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">11</td>
+
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(12)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotss-z/The String Cheese IncidentFull.jpg" onClick="window.open('screenshots/screenshotss-z/The String Cheese IncidentFull.jpg', 'The String Cheese IncidentFull.jpg',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="screenshoticon.gif" border="0" alt="screenshot"></a></td>
+<td nowrap align =left width=350><font size="3" font color="#FFFF00"> <b>The String Cheese Incident</b> by <b>BrewHaMiester</b> <font color="#ffffcc"><br>18 holes <b>CC</b> - Par: 71 - 7409 yards</td>
+<td nowrap align=center width=46><a href="courses/coursess-z/The String Cheese Incident.zip"><img src="downloadicon.gif" border="0" alt="The String Cheese Incident.zip"></a></td>
+
+
+
+<!-- ----------------- -->
+
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">12</td>
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(13)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsj-r/Nova ScotiaFull.jpg" onClick="window.open('screenshots/screenshotsj-r/Nova ScotiaFull.jpg', 'Nova ScotiaFull',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="scrnshttexticon.jpg" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Nova Scotia</b> by <b>Damejune2</b><font color="#ffffcc"> <br>18 holes <b>CC</b> - Par: 72 - 6726 yards</td>
+<td nowrap align=center width=46><a href="courses/coursesj-r/Nova Scotia.zip"><img src="downloadicon.gif" border="0" alt="Nova Scotia.zip"></a></td>
+
+
+
+<!-- ----------------- -->
+
+
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">13</td>
+
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(14)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsa-i/FarmingtonFull.jpg" onClick="window.open('screenshots/screenshotsa-i/FarmingtonFull.jpg', 'FarmingtonFull',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="screenshoticon.gif" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Farmington</b> by <b>Damejune2</b><font color="#ffffcc"> <br>18 holes <b>CC</b> - Par: 71 - 7181 yards</td>
+<td nowrap align=center width=46><a href="courses/coursesa-i/Farmington.zip"><img src="downloadicon.gif" border="0" alt="Farmington.zip"></a></td>
+
+
+
+
+
+<!-- ----------------- -->
+
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">14</td>
+
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(15)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsa-i/Drinking Man's links.jpg" onClick="window.open('screenshots/screenshotsa-i/Drinking Man's links.jpg', 'Drinking Man's links',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="scrnshttexticon.jpg" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Drinking Man's Links</b> by <b>Simjez</b><font color="#ffffcc"> <br>18 holes <b>CC</b> - Par: 73 - 7484 yards</td>
+<td nowrap align=center width=46><a href="courses/coursesa-i/Drinking Man's Links.zip"><img src="downloadicon.gif" border="0" alt="Drinking Man's Links.zip"></a></td>
+
+
+
+
+
+
+<!-- ----------------- -->
+
+
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">15</td>
+
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(16)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsa-i/Iceman's Shores.jpg" onClick="window.open('screenshots/screenshotsa-i/Iceman's Shores.jpg', 'Iceman's Shores',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="screenshoticon.gif" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Iceman's Shores v2</b> by <b>Ivan Vujevic</b><font color="#ffffcc"> <br>18 holes <b>CC</b> - Par: 72 - 6949 yards</td>
+<td nowrap align=center width=46><a href="courses/coursesa-i/Iceman's Shores v2.zip"><img src="downloadicon.gif" border="0" alt="Iceman's Shores v2.zip"></a></td>
+
+
+
+
+<!-- ----------------- -->
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">16</td>
+
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(-)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsa-i/Sukuhoi's Aavenwood FarmsFull.jpg" onClick="window.open('screenshots/screenshotsa-i/Sukuhoi's Aavenwood FarmsFull.jpg', 'Sukuhoi's Aavenwood FarmsFull',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="screenshoticon.gif" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Aavenwood Farms</b> by <b>Sukuhoi</b><font color="#ffffcc"><br>18 holes <b>CC</b> - Par: 75 - 7854 yards (parkland)</td>
+<td nowrap align=center width=46><a href="courses/coursesa-i/Aavenwood Farms.zip"><img src="downloadicon.gif" border="0" alt="Aavenwood Farms.zip"></a></td>
+</tr>
+
+
+
+
+
+<!-- ----------------- -->
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">17</td>
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(17)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsa-i/From Dust till DawnFull.jpg" onClick="window.open('screenshots/screenshotsa-i/From Dust till DawnFull.jpg', 'From Dust till DawnFull',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="scrnshttexticon.jpg" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>From Dust till Dawn</b> by <b>Dan Anderson</b><font color="#ffffcc"> <br>18 holes <b>CC</b> - Par: 74 - 7271 yards</td>
+<td nowrap align=center width=46><a href="courses/coursesa-i/From Dust till Dawn.zip"><img src="downloadicon.gif" border="0" alt="From Dust till Dawn.zip"></a></td>
+
+
+
+
+
+
+<!-- ----------------- -->
+
+
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">18</td>
+
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(18)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotss-z/sin city.jpg" onClick="window.open('screenshots/screenshotss-z/sin city.jpg', 'sin city',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="scrnshttexticon.jpg" border="0" alt="screenshot"></a></td>
+<td nowrap align =left width=350><font size="3" font color="#FFFF00"> <b>Sin City Country Club</b> by <b>Lorax</b> <font color="#ffffcc"><br>18 holes <b>CC</b> - Par: 72 - 7204 yards</td>
+<td nowrap align=center width=46><a href="courses/coursess-z/Sin City Country Club.zip"><img src="downloadicon.gif" border="0" alt="Sin City Country Club"></a></td>
+
+
+
+
+
+
+
+
+
+
+
+<!-- ----------------- -->
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">19</td>
+
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(19)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotsj-r/Mo Mead's Medieval Meadows.jpg" onClick="window.open('screenshots/screenshotsj-r/Mo Mead's Medieval Meadows.jpg', 'Mo Mead's Medieval Meadows',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="screenshoticon.gif" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>Mo Mead's Medieval Meadows</b> by <b>Mo Mead</b><font color="#ffffcc"> <br>18 holes <b>CC</b> - Par: 70 - 7229 yards</td>
+<td nowrap align=center width=46><a href="courses/coursesj-r/Mo Mead's Medieval Meadows.zip"><img src="downloadicon.gif" border="0" alt="Mo Mead's Medieval Meadows"></a></td>
+
+
+
+
+
+<!-- ----------------- -->
+
+
+
+</tr>
+<tr></tr>
+<tr>
+<td nowrap align=center width=58><font size="5" font color="#FFFF00">20</td>
+
+
+
+<td nowrap align=center width=46><img src="birdie.gif"></td>
+<td nowrap align=center width=50><font size="3" font color="#FFFFcc">(20)</td>
+<td nowrap align=center width=46><a href="screenshots/screenshotss-z/TPC at Deere Run.jpg" onClick="window.open('screenshots/screenshotss-z/TPC at Deere Run.jpg', 'TPC at Deere Run',
+'toolbar=no,location=no,directories=no,status=no,menubar=no,scrollbars=yes,resizable=yes,copyhistory=yes,width=500,height=500');
+return(false)" target="_blank"><IMG SRC="scrnshttexticon.jpg" border="0" alt="screenshot"></a></td>
+<td nowrap align=left width=350><font size="3" font color="#FFFF00"> <b>TPC at Deere Run</b> by <b>Jason Brunsvold</b> <font color="#ffffcc"><br>18 holes <b>CC</b> - Par: 71 - 7208 yards</td>
+<td nowrap align=center width=46><a href="courses/coursess-z/TPC at Deere Run.zip"><img src="downloadicon.gif" border="0" alt="TPC at Deere Run"></a></td>
+
+
+
+
+</tr>
+</table>
+<br>
+
+
+
+
+<br>
+<!-- FOOTER -->
+
+
+<table cellspacing=1 cellpadding=0 align=center border=0>
+<tr align=center>
+
+<td nowrap width=500><font size="2"><font color="#FFFFcc">Course Ratings are calculated on the overall average score.<br>Your Course Rating can change, depending on the average score of all voters.
+</td></tr></table>
+
+<br><br><br>
+<table cellspacing=1 cellpadding=0 align=center bordercolor="#33ff99" border=1>
+<tr align=center>
+
+<td nowrap bordercolor="#33ff99" width=500><font size="1"><font color="#FFFFcc">Trademarks are the property of Electronic Arts Inc. and its licensors.<br>Game content and materials copyright Electronic 
+Arts Inc. and its licensors.All rights reserved.<br>
+Web Page Design & Layout. Copyright &copy; 2002, simgolfer.co.uk - revised: 2002
+</td></tr></table>
+
+</body>
+</html>
