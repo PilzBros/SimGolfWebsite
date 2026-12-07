@@ -50,7 +50,9 @@ ASSET_SUFFIXES = {
     ".gif", ".jpg", ".jpeg", ".png", ".css", ".js", ".ico", ".exe", ".zip",
     ".cse", ".pro", ".pdf", ".xml", ".txt", ".swf", ".mp3", ".wav",
 }
-INERT_PREFIXES = ("mailto:", "tel:", "javascript:", "data:", "#")
+# file: links point at an author's own disk (some fan-site pages have them); they
+# can never resolve on any host, so like javascript: they are not internal links.
+INERT_PREFIXES = ("mailto:", "tel:", "javascript:", "data:", "file:", "#")
 
 
 class PageParser(HTMLParser):
@@ -90,7 +92,8 @@ def is_external(url):
 
 
 def is_inert(url):
-    return url == "" or url.startswith(INERT_PREFIXES)
+    # URL schemes are case-insensitive ("Javascript:" works in every browser).
+    return url == "" or url.lower().startswith(INERT_PREFIXES)
 
 
 def is_known(patterns, src_rel, url):
@@ -165,7 +168,11 @@ def main():
     if args.known_missing:
         with open(args.known_missing, encoding="utf-8") as fh:
             for line in fh:
-                line = line.split("#", 1)[0].strip()
+                # A line starting with '#' is a comment; " # " starts an inline
+                # comment. A bare '#' elsewhere is part of the pattern (fragments).
+                if line.lstrip().startswith("#"):
+                    continue
+                line = line.split(" # ", 1)[0].strip()
                 if line:
                     known_patterns.append(line)
 
@@ -220,6 +227,8 @@ def main():
                     frag = url[1:]
                     if frag in anchors.get(rel, set()):
                         n_anchor_ok += 1
+                    elif is_known(known_patterns, rel, url):
+                        known_missing.append((rel, url))
                     else:
                         broken_anchor.append((rel, url, rel, frag))
                 else:
@@ -253,6 +262,8 @@ def main():
                     and target_rel not in shim_pages:
                 if frag in anchors.get(target_rel, set()):
                     n_anchor_ok += 1
+                elif is_known(known_patterns, rel, url):
+                    known_missing.append((rel, url))
                 else:
                     broken_anchor.append((rel, url, target_rel, frag))
 

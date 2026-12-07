@@ -1,0 +1,130 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+
+<html>
+<head>
+	<title>Backswing - Links</title>
+</head>
+
+<BODY style="font-family: Arial;"><CENTER><script language="JavaScript">
+<!--
+// Cache-busting LUBID bug.
+var ran = Math.round(Math.random() * 899999) + 100000;
+var lubid_string = "<img src=\"http://lubid.lycos.com/one.asp?site=members.tripod.lycos.com&ord=" + ran + "\" height=\"1\" width=\"1\">";
+document.write(lubid_string);
+//-->
+</script>
+<center><table border="0" cellpadding="0" cellspacing="0" align="center">
+	<tr>
+		<td><A href="/adm/redirect/www"><IMG SRC="/adm/img/popup/tripodsm.gif" ALT="hosted by tripod" WIDTH="116" HEIGHT="26" BORDER="0" VSPACE="2"></A></td>
+	</tr><tr>
+		<td align="center" valign="top" width="468"><A HREF="http://ln.doubleclick.net/jump/tr.ln/memberembedded;h=misc;sz=468x60;ord=39077776915643?" target=_top><IMG WIDTH=468 HEIGHT=60 SRC="http://ln.doubleclick.net/ad/tr.ln/memberembedded;h=misc;sz=468x60;ord=39077776915643?"></A></td>
+	</tr>
+</table><table border="0" cellpadding="0" cellspacing="3" align="center" width="468">
+	<tr>
+	<!--<td><font size="1" face="verdana, arial, helvetica, sans serif"><a href="/bin/email_this_page/display_form">E-mail this page to a friend</a></font></td>-->
+	<td align="right"><font size="1" face="verdana, arial, helvetica, sans serif"><a href="/bin/email_when_updated/display_form">Tell me when this page is updated</a></font></td>
+	</tr>
+</table></center>
+<!-- TEMPORARY POP UNDER -->
+<script language="JavaScript">
+<!--
+function showNow(scale)
+  {
+	var expdate = new Date ();
+	var surveyCookieName = "MMPOPUNDER3";
+ 	var percentOfferedSurvey = 100;
+ 	var surveyLocation = "http://popup.matchmaker.com/titan2/lycos_now.html";
+ 	var popupNewWindow = true;
+
+  	expdate.setTime (expdate.getTime() + (24 * 60 * 60 * 1000));
+	var stored_value = GetCookie(surveyCookieName);
+	if (stored_value == null)
+  	{
+  	        SetCookie(surveyCookieName, "alreadyOffered", expdate, "", "");
+                  nowWin = window.open(surveyLocation,'Now','height=400,width=600,toolbar=no,directories=no,status=no,menubar=no,scrollbars=no,resizable=no');
+                  nowWin.blur()
+				  window.focus()
+  	}
+   }
+
+function SetCookie (name,value,expires,path,domain,secure)
+  {
+          document.cookie = name + "=" + escape (value) +
+          ((expires) ? "; expires=" + expires.toGMTString() : "") +
+          ((path) ? "; path=" + path : "") +
+          ((domain) ? "; domain=" + domain : "") +
+          ((secure) ? "; secure" : "");
+  }
+
+function getCookieVal (offset)
+  {
+          var endstr = document.cookie.indexOf (";", offset);
+          if (endstr == -1)
+                  endstr = document.cookie.length;
+          return unescape(document.cookie.substring(offset, endstr));
+  }
+
+function GetCookie (name)
+  {
+          var arg = name + "=";
+          var alen = arg.length;
+          var clen = document.cookie.length;
+          if( (document.cookie == null) || (document.cookie.length == null))
+          {
+                  return null;
+          }
+          var i = 0;
+          while (i < clen)
+          {
+                  var j = i + alen;
+                  if (document.cookie.substring(i, j) == arg)
+                          return getCookieVal (j);
+                  i = document.cookie.indexOf(" ", i) + 1;
+                  if (i == 0) break;
+          }
+         return null;
+  }
+
+showNow();
+//-->
+</script>
+
+</center>
+<!-- End of Angelfire Ad Code Insertion -->
+</CENTER>
+
+<!-- Start PAGE SELECTOR -->
+<p><p>
+<div align="center"><font face="Arial"> <font color="Red" size="+1">Go Directly To: </font><a href="index.htm">Home Page</a> - <a href="files.htm">Files</a> - <a href="links.htm">Links</a> - <a href="tips.htm">Tips </a> - <a href="sgid.htm">SG In Depth</a> - <a href="cheats.htm">Cheats</a><br><a href="http://pub40.bravenet.com/guestbook/show.php?usernum=3370407215&cpv=1"><font size="+1"><b>Guestbook</B></font></a> - <a href="sermons.htm">Sermons</a> - <a href="oldnews.htm">Old News</a> - <a href="submissons.htm">Submissions Info</a> - <a href="radiospace_review.htm">Fan Review</a> - <a href="http://pub40.bravenet.com/forum/show.php?usernum=3370407215&cpv=1">
+<b><font size="+1">Forum</font></font></B></a><img src="images/new.gif" width="29" height="13" border="0" alt=""></font><p>
+</div>
+<!-- End PAGE SELECTOR -->
+
+<div align="center"><font face="Arial" size="+3" color="Green">Backswing Submissions Info</font></div>
+<p>
+<font face="Arial">
+<p><p>
+
+
+<div align="center"><font size="+2" color="Green">Send me your Courses, Mods, and Pro Golfers!</font></div>
+	<p>If anyone wants to send me their completed 18 hole courses, golf pros, mods, stories, themes, or tips, I will be happy to post them on my site. Please observe the following guidelines:
+
+<ol>
+<li>Please only send full 18 hole Championship courses (*.cse files). Don't send smaller courses or files from your Saved Games folder. The only exceptions would be unique starting situations for the normal and sandbox modes. See the existing examples already available as downloads.
+<li><img src="images/new.gif" width="29" height="13" border="0" alt="">When you email the course files (*.cse) to me, do NOT send the *Full.jpg, *Thumb.jpg or *.srf files that are created at the same time as the *.cse file when you do a "<b>Save As Championship Course</B>" in the game. Those files are apparently created for use by the Official SimGolf page Exchange but are not necessary for someone else to play the course. Additionally they more than triple the size of the download.
+<li><b>Test your mods before you send them in!!!</B> 
+<li>New Golf Pro files (*.pro) should be some more than just high skills. For instance, you can include a new head picture, and/or changed response quotes. See the examples already available as downloads.
+<li><b>Please zip up the files to save space in my mailbox</B>. If you are not familiar with the *.zip format go to <a href="http://www.winzip.com/">this site</a> for more info.
+<li><b>Please include a short readme</B> so I know who sent me the item, plus any other interesting information you might want to share.
+</ol>
+
+Send them to me at <a href="mailto:jztemple@lycos.com">jztemple@lycos.com</a> 
+
+
+
+<p><p>
+</font>
+<div align="right"><a href="index.htm"><img src="images/ArrowUp.gif" width="33" height="35" border="0" alt=""> Return to the Backswing home page</a></div>
+
+</BODY>
+</html>

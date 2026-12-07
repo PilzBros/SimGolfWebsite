@@ -1,0 +1,194 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+
+<html>
+<head>
+	<title>Backswing - Tips</title>
+</head>
+
+<body style="font-family: Arial;"><script type="text/javascript" src="http://hb.lycos.com/hb.js"></script>
+<script type="text/javascript" src="http://ratings.lycos.com/ratings/lycosRating.js.php"></script>
+<script type="text/javascript"><!--//--><![CDATA[//><!--
+var cm_role = "live";
+var cm_host = "tripod.lycos.com";
+var cm_taxid = "/memberembedded";
+var tripod_member_name = "jztemple";
+var tripod_member_page = "jztemple/backswing/tips.htm";
+var tripod_ratings_hash = "1225170337:3e78cc92a0b0e6dce60096fceb429775";
+
+var lycos_ad_category = {"dmoz":"news\/breaking_news","ontarget":"&CAT=news","find_what":"paris"};
+
+var lycos_ad_remote_addr = "209.234.171.44";
+var lycos_ad_www_server = "www.tripod.lycos.com";
+var lycos_ad_track_small = "http://members.tripod.com/adm/img/common/ot_smallframe.gif?rand=676984";
+var lycos_ad_track_served = "http://members.tripod.com/adm/img/common/ot_adserved.gif?rand=676984";
+//--><!]]></script>
+<script type="text/javascript" src="http://scripts.lycos.com/catman/init.js"></script>
+<script type="text/javascript" src="http://members.tripod.com/adm/ad/code-start.js"></script>
+<script type="text/javascript" src="http://members.tripod.com/adm/ad/code-middle.js"></script>
+<script type="text/javascript" src="http://members.tripod.com/adm/ad/code-end.js"></script>
+<noscript>
+ <img src="http://members.tripod.com/adm/img/common/ot_noscript.gif?rand=676984" alt="" width="1" height="1" />
+ <!-- BEGIN STANDARD TAG - 728 x 90 - Lycos - Tripod Fallthrough - DO NOT MODIFY -->
+ <iframe frameborder="0" marginwidth="0" marginheight="0" scrolling="no" width="728" height="90" src="http://ad.yieldmanager.com/st?ad_type=iframe&ad_size=728x90&section=209094"></iframe>
+ <!-- END TAG -->
+</noscript>
+
+<font face="Arial">
+
+
+<!-- Start PAGE SELECTOR -->
+<p><p>
+<div align="center"><font face="Arial"> <font color="Red" size="+1">Go Directly To: </font><a href="index.htm">Home Page</a> - <a href="files.htm">Files</a> - <a href="links.htm">Links</a> - <a href="tips.htm">Tips </a> - <a href="sgid.htm">SimGolf In Depth</a> - <a href="cheats.htm">Cheats</a><br><a href="http://pub40.bravenet.com/guestbook/show.php?usernum=3370407215&cpv=1">Guestbook</a> - <a href="oldnews.htm">Old News</a> - <a href="submissons.htm">Submissions Info</a> - <a href="radiospace_review.htm">Fan Review</a> - <a href="http://pub40.bravenet.com/forum/show.php?usernum=3370407215&cpv=1">Forum</a></font><p>
+</div>
+<!-- End PAGE SELECTOR -->
+
+
+<div align="center"><font face="Arial" size="+3" color="Green">SimGolf Tips</font></div><br>
+These are tips, a very few from me, most from other fans, and especially from this <a href="http://www.gonegold.com/ubb/ultimatebb.cgi?ubb=get_topic&f=2&t=005112">thread</a> on the <a href="http://www.gonegold.com/">GoneGold.com</a> forum. I've stopped showing names with tips, since I've had inputs on the same topic from several people and I don't want to offend someone by giving credit to the wrong person. The only exceptions are the essays at the bottom of this page, which are from Usenet. Thanks go to all who contribute <img src="images/smile.gif" width="15" height="15" border="0" alt="">. If there are any errors or mis-statements, remember that all these tips are unofficial!
+<p>
+By the way, here is the <a href="http://techsupport.ea.com/game_detail.cfm?id=58944">link</a> to the EA support page for SimGolf. There are a number of bits of information, but most are items you've probably already figured out.<p>
+
+Links:<br>
+<a href="#keyboard">Keyboard and Other Interface Tips</a><br>
+<a href="#building">Course Building Tips</a><br>
+<a href="#operating">Tips for Operating Your Golf Course</a><br>
+<a href="#modifying">Tips for Modifying the Game</a><br>
+
+<p><p>
+<font size="+1" color="Green"><a name="keyboard"></a>Keyboard and Other Interface Tips:</font>
+<ul>
+	<li>Sometimes when your turn to tee off comes and you are sitting at a bench, the game seems to teleport you to the tee and give you a bad lie. Even though the special shot selections are greyed out when this occurs, the game will still let you use them. Just click on Backspin, Draw or Fade anyway, and you will see the trajectory line show you can indeed use that shot, even though the interface has it greyed out. 
+	<li>It's not documented, but the "Page Up" <b>and the "Home"</b> keys rotate the map.
+	<li>You can select the holes of a course through the keyboard. First press centers the screen on the hole, second press opens the hole info screen. Keyboard keys [1] through [9] will select holes one through nine. Press [Shift] plus [1] to select hole ten, [Shift] plus [2] opens hole eleven and so forth.
+	<li>If you just delete or rename the "credits.txt" file in the main SimGolf folder the end credits won't play when you quit, it will just quit to desktop. 
+	<li>If you don't like those somewhat annoying opening and closing movies, do this:
+Surf to your SimGolf 'flics' directory,  e.g. c:\simgolf\flics. In that directory, you'll find two files ending in ".bik" ... rename them or remove them. This will let the game go straight to the main menu when you start up the game, and also
+disables the closing movie that plays. (the closing credits still play, you have to hit Esc to close
+that). 
+	<li>When those messages pop up (i.e. 'So and So is going to join your club', etc), press thespacebar to close them. This also works to close the terrain tile boxes at the bottom of the screen. Using the spacebar eliminates the risk of accidently making a golf swing in the wrong direction!
+</ul>
+<p><p>
+
+<font size="+1" color="Green"><a name="building"></a>Course Building Tips:</font>
+<ul>
+<li>Here are the hole design classifications:
+	<ul>
+	<li>Breather: No skill needed. No skill over .50
+	<li>Freeway: Length Skill (Only Len > .50)
+	<li>Precise: Accuracy skill ( Only Acc > .50)
+	<li>Creative: Imagination Skill (Only Img > .50)
+	<li>Challenge: Lenth and Accuracy > .50, Imagination < .50
+	<li>Heroic: Length and Imagination > .50, Accuracy < .50
+	<li>Strategic: Accuracy and Imagination > .50, Length <.50
+	<li>Classic: Length, Accuracy, and Imagination all > 1.0</ul>
+<li>Save often! Save before you start building a hole, then after you finish the placing the tee and the green. The save files are pretty small, and you can delete them from within the game or from the windows interface.
+<li>Be careful when deleting then replacing an existing tee. I did this on one course where, <i>somehow</i>, I ended up with one tile having two tees for the same hole! I couldn't delete them and it so messed up the course I had to go back to an earlier save. Be sure to delete the tee or green by placing a rough tile in that square prior to placing the new tee or green.
+<li>It doesn't cost you anything to modify elevation when playing the game. 
+  It only costs you to lay down the various tiles.
+<li>The game adds wildlife as you build your course. Look for them dropping out of the sky.
+<li>You cannot eliminate the clubhouse. You can move it within the game at cost, but that shouldn't matter in sandbox as you have unlimited funds.
+<li>The crowding of players waiting to tee off can at times cause a golfer to be so angry that he rants and raves, which upsets other golfers, who may even quit the course and their membership. Getting golf carts for faster travel and positioning rangers and marshalls at the tees of slow holes will help avoid this.
+<li>When placing bridge tiles, the bridge will not stay aligned unless it is connect to a path one or both ends. Paths placed on fairway tiles will not show but will still exist, so you can run your fairway right up to the bridge if you wish.
+	<li>Unlike decorative trees, which all of the golfers seem to enjoy (and scenic bridges which they practically drool over), flower beds are 'hit-or-miss', some golfers may be offended by certain color flowers.
+	<li>Sloping a tile adjacent to a flat tile will still cause the golf ball to roll on the 'flat' tile. It seemsthat even though the tile 'looks' flat, the game interpolates (i think that's the right word) the points between the vertices. In other words if you have something like this:<p>
+               <font face="Courier New">   . _ .<br>
+                   |||||\ . _ .<p></font>
+both of those 'flat' areas actually have a slope. (works well if you put some water next to the lower area).
+	<li> You can generate cranes, elk, and other animals at will by constructing suitable habitats for them (for instance. rough near water for crane, pine groves for elk) and then simply removing them. If you undo the changes there is no monetary loss yet the animals remain. 
+	<li>Try putting a huge tree in the middle of a huge fairway, right where the drive lands. A narrow opening towards the green and a wider opening (though longer distance) going around the tree. This may increase the imagination and accuracy values of your hole.
+	<li>You can change the par of a hole by moving the tee or green nearer or farther away from each other. This is still tricky and may require a number of tries, but it does work.
+	<li>When building a dogleg hole, place some fairway squares where you want the change of direction to be prior to placing the green.
+	<li>Before putting down a home site surround the area with scenic trees, like this<p>
+<font face="Courier New">
+TTTT T = Tree<br>
+THHT H = House<br>
+THHT<br>
+TTTT<p></font>
+
+It increases the value of the plot to over $90k (for an investment of $30k) and the golfers don't whine about ugly homesteads.
+	<li>When designing a hole, make liberal use of the "/" key. This plots several test shots from the cursor and gives an idea of where the ball will land for people with different skills (Length, Imagination, and Accuracy) and gives an idea of how much distance will be lost by not having a certain skill. For example, it might say shots will be 30 yards shorter if you don't have the Imagination skill. This is useful when trying to gauge how changes in terrain affect the type of hole.
+	<li>When designing hilly areas, use the elevation tool to survey your paths. If sims have to go up a slope of greater than one elevation level they complain about the steep slop -- even if they are in a golf cart. 
+	<li>Speaking of paths, use them. Sims get tired less quickly if they use a path.
+	<li>Hold back from using your landmarks at first. Look for areas where the sims tend to complain, such as a tricky hole where they often hit the ball in the water. Plop down a landmark, and they don't complain as much.
+	<li>Don't place ballwashers on every hole as they slow down play.
+	<li>Golfers rest and eat BETWEEN holes not while playing. If you place a bench halfway along the fairway either it won't get used or someone who finishes a hole will walk all the way back to it to rest.
+	<li>The length of time to play a hole starts when the old hole is finished, so the time it takes to
+walk from the old green to the new tee is part of this. If a golfer finishes a hole then walks to
+the other side of the course to get a hot dog before heading to the next tee, it'll increase the
+time to play that hole. Not only that, but anyone behind him won't play through and he ends up
+holding up the whole line. This is particularly annoying when golfers get into loops where they sit
+on a bench, stand up, walk two steps, walk back, sit on the same bench, get up, walk away,
+come back, sit on the same bench... I've seen them do that with food, too. They seem to eat
+and rest whenever the opportunity arises rather than waiting to be hungry or tired which can
+really slow a hole down.
+<li>If you need to renumber the order of the holes of a course, try to wait till the end of a tournament. The golfers all start out from the clubhouse and so won't be upset.	<li>Put all three (Putting Green, Pro Shop and Driving Range) golfer improvement buildings along the ways to the 1st Hole Tee. Be sure to leave a little extra room around each of these as the 'Upgraded versions' (which you get after placeing holes in the "Back 9") take up more space.
+
+</ul>
+
+<p><p>
+
+<font size="+1" color="Green"><a name="operating"></a>Tips for Operating Your Golf Course:</font>
+<ul>
+<li>When I.M. Picky comes to tee off, you can quickly cheat him out of giving you the land if you:
+<ul><li>A) have a celebrity to greet him and make him happy at the first tee.
+<li>B). Just as he is about to tee off on number one, delete the number one tee box.  It will trick I.M. into thinking his round is done and, after being gladhandled by Chi Chi Celebrity, will 9/10 times give you the upgrade without having to wait.</ul>
+
+<li>This is a best guess list of the professional accomplishments:
+<pre>                           1st dogleg left hole
+                           1st dogleg right hole
+                           1st skill upgrade
+                           1st classic hole
+                           1st par 5 hole
+                           1st top 100 hole
+                           1st match victory
+                           1st 9 hole course
+                           1st top 18 hole
+                           1st tournament
+                           1st tournament victory
+                           1st grand slam course
+                           1st 18 hole course
+                           1st $500,000 tornament victory
+                           1st $1,000,000 tornament victory
+                           1st Grand slam victory
+                           1st Grand slam victory (parkland)
+                           1st Grand slam victory (links)
+                           1st Grand slam victory (tropics)
+                           1st Grand slam victory (desert)</pre>
+	 I've recieved this additional information from <b>UnionCarbide</b>: "<i>The list you added is not by any means a complete list of accomplishments. There is a large pool of accomplishments that are picked from at random for each course. Some of the ones you missed:</i>"
+<pre>                           1st heroic hole 
+                           1st challenge hole 
+                           1st strategic hole 
+                           1st Grand Slam tournament (9+ holes) </pre>
+
+"<i>Further, the professional accomplishments trophy is reset when you start a new course in the same game, so you couldn't possibly get all the Grand Slam (course type) achievements in the same course.</i>" Thanks for the update, <b>UnionCarbide</b>
+<li>The crowding of players waiting to tee off can at times cause a golfer to be so angry that he rants and raves, which upsets other golfers, who may even quit the course and their membership. Getting golf carts for faster travel and positioning rangers and marshalls at the tees of slow holes will help avoid this. Another trick is to remove the ball washer (if present) from the start of the hole; using the ball washer delays a player's tee-off. The ! after a golfers name means that he/she has been motivated by your Ranger or Marshal to play more quickly. 
+<li>Mr. I.M. Picky, the official who offers you land purchases, certainly likes to take his sweet time in showing up. There are a few things you can do to prevent wasting an opportunity to get land. 
+<ul>
+<font face="Arial Narrow">
+	<li>First, make sure you have enough money in the bank to get that section of land, because you can't get a loan or overdraw your money account. 
+	<li>Second, be careful if you are about to start a tournament, since all the golfers get thrown off the course and you don't to lose a purchasing opportunity by kicking out Mr. Picky if he's playing. 
+	<li>Finally, make sure his round of golf is pleasant by using your rangers and marshalls to keep crowds from forming and making him wait too long to tee off at any holes.</font></ul>
+	<li>The circles around the groundskeepers (their effective radius) grow as the game goes on, while their skill grows as well. Be sure to reposition them to ensure the greatest coverage.
+	<li>If you are getting annoyed by too many animals on your course, try putting water under them so they drown. May not work for ducks!
+
+	</ul>
+
+
+
+<p><p>
+
+<font size="+1" color="Green"><a name="modifying"></a>Tips for Modifying the Game</font>
+<ul>
+	<li>In the "Themes\Standard\" directory are files called "celebrities.dta" and "progolfers.dta". These are self-documented text files with lists of, not surprisingly, celebrities and pro golfers. You can change them to add your own entries if, for example, you don't want Rosie O'Donnell and Howard Stern buying houses on your course. <font color="Red">CAUTION!! Cyjon reports: "Be very careful when editing "celebrities.dta". Make darn sure you back up the original file. I tried deleting the old entries and putting in new ones and the game crashed every time I tried to load or start a game. I finally got it to work, though I have no idea how. It might have to do with the number of blank lines before and after the data or something like that." </font>
+
+</ul>
+
+
+<p><p>
+
+<p><p>
+
+<div align="right"><a href="index.htm"><img src="images/ArrowUp.gif" width="33" height="35" border="0" alt=""> Return to the Backswing home page</a></div>
+
+</body>
+</html>

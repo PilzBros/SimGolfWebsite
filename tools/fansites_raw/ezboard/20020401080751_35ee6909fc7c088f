@@ -1,0 +1,84 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN"> <html><head><title>Re: Time Bug (elapses way too fast) !!!! - www.ezboard.com</title><script language=javascript src=http://www1.ezboard.com/spch.js?customerid=1147458082></script><script language="javascript"><!--function MM_openBrWindow(theURL,winName,features) { //v2.0  window.open(theURL,winName,features);}//--></script> <style type="text/css">
+<!-- 
+body { font-size: 10px; font-family: verdana, helvetica, sans-serif; }
+
+td { font-size: 65%; font-family: verdana, helvetica, sans-serif;}
+
+h4 { font-size: 16px; font-weight: bold; font-family: arial, helvetica, sans-serif;}
+
+.m { font-size: 80%; font-family: verdana, helvetica, sans-serif; }
+
+.headings { font-size: 80%; font-weight: bold; font-family: arial, helvetica, sans-serif;}
+
+.title { font-size: 13px; font-weight: bold; font-family: arial, helvetica, sans-serif; }
+
+.usertitle { font-weight: bold;  }
+
+.inputbox { border-top:#333333 solid thin; border-bottom:#333333 solid thin; border-right:#333333 solid thin; border-left:#333333 solid thin; font-family: verdana, helvetica, sans-serif; ; font-size: 12px; background-color: #FFFEE6; border: #9BE66F; border-style: solid; border-top-width: 1px; border-right-width: 1px; border-bottom-width: 1px; border-left-width: 1px }	
+
+.inputbutton { font-size: 100%; font-family: verdana, helvetica, sans-serif; ; color: #FFFFFF; background-color: #00842A; border: 1px #9BE66F solid}
+
+a:hover {  color: #F7941D}
+
+-->	
+</style></head><body text=#005A1E bgcolor=#FFFFFF link=#53B565 vlink=#53B565 alink=#00FF00  leftmargin="0" topmargin="0" marginwidth="0" marginheight="0"><center> <table width="95%" border="0" cellpadding="0" cellspacing="0">
+  <tr> 
+    <td background="http://www.myezboard.com/projects/ezboard/ezboard_userimages/simgolf/images/bg-header.gif"><img src="http://www.myezboard.com/projects/ezboard/ezboard_userimages/simgolf/images/header.jpg"></td>
+    <td background="http://www.myezboard.com/projects/ezboard/ezboard_userimages/simgolf/images/bg-header.gif"> 
+
+
+<b>Download: </b>
+<a href="http://www3.sympatico.ca/datpham/SimGolf_Patch_v102.exe"><b>Official SimGolf Patch 1.02</b></a>
+    </td>
+    <td><div align="left"><img src="http://www.myezboard.com/projects/ezboard/ezboard_userimages/simgolf/images/header-end.gif" width="20" height="150"></div>
+    </td>
+  </tr>
+  <tr> 
+    <td colspan="3">
+      <div align="center">
+<font size="1" face="Verdana, Arial, Helvetica, sans-serif"><b> 
+        Other Links:</b> 
+[ 
+<a href="http://simgolf.ea.com/" target="_new">
+Official  SimGolf Site</a> | 
+
+<a href="http://www.simgaming.net" target="_new">
+SimGaming.Net</a> | 
+
+<a href="http://www.pfunk.org/simgolf/">
+The Back 9</a> | 
+
+<a href="http://jztemple.tripod.com/backswing/" target="_new">
+BackSwing</a> | 
+
+<a href="http://www.simgolfer.co.uk" target="_new">
+SimGolfer UK</a> | 
+
+<a href="http://www.sngaming.com/" target="_new">
+Sim Network Gaming</a> ]
+
+
+
+
+</font></div>
+    </td>
+  </tr>
+</table> <table width=95%><tr><td class=headings valign="bottom"><A HREF="http://www.ezboard.com/promotions/csc.html" TARGET="_blank" ><IMG SRC="http://www.ezboard.com/image/cscicon3.gif" WIDTH="20" HEIGHT="20" BORDER="0" align="absmiddle"></A> <a href=http://pub31.ezboard.com/bsimgolf>SimGolf</a><br>&nbsp;&nbsp;&nbsp;&nbsp;> <a href=http://pub31.ezboard.com/fsimgolffrm3>Bug Report</a><br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;> Re: Time Bug (elapses way too fast) !!!!</td><td align=right valign="bottom"><a href=http://pub31.ezboard.com/fsimgolffrm3.showAddTopicScreenFromWeb><img src=http://www.myezboard.com/projects/ezboard/ezboard_userimages/simgolf/images/newtopic.gif border=0 alt="New Topic"></a>  &nbsp;&nbsp;<a href=http://pub31.ezboard.com/fsimgolffrm3.showAddReplyScreenFromWeb?topicID=37.topic&index=8><img src=http://www.myezboard.com/projects/ezboard/ezboard_userimages/simgolf/images/addreply.gif border=0 alt="Add Reply"></a>  </td></tr><tr><td align=left></td><td align=right> <br> <a href="http://pub31.ezboard.com/fsimgolffrm3.showPrevMessage?topicID=37.topic"> << Prev Topic</a>&nbsp;| <a href="http://pub31.ezboard.com/fsimgolffrm3.showNextMessage?topicID=37.topic"> Next Topic >> </a> </td></tr></table> <table border=0 cellpadding=0 cellspacing=0 width=95%><tr><td bgcolor=#9BE66F><table border=0 width=100% cellpadding=5 cellspacing=1><tr><td valign=top background=http://www.myezboard.com/projects/ezboard/ezboard_userimages/simgolf/images/tile.gif class=headings><font color=#FFFFFF>Author</font></td><td valign=top background=http://www.myezboard.com/projects/ezboard/ezboard_userimages/simgolf/images/tile.gif class=headings><font color=#FFFFFF>Comment</font></td></tr><tr bgcolor=#FFFFF0><td nowrap width=20% valign=top align=left><span class=title> <A HREF=http://pub31.ezboard.com/uducondeux.showPublicProfile?language=EN>Ducon Deux</A></span><br> <span class=usertitle>New SimGolfer<br></span><br>  Posts: 2<br> <font color=#007B29>(2/13/02 9:52:19 pm)</font><br>   <a href=http://pub31.ezboard.com/fsimgolffrm3.showAddReplyScreenFromWeb?topicID=37.topic&index=8>Reply</a>   </td><td valign=top align=left class=m><span class=title> <img src="http://www.myezboard.com/projects/ezboard/ezboard_userimages/simgolf/images/pi_green.gif" align=absmiddle>  Re: Time Bug (elapses way too fast) !!!!</span><hr size=1> I've just posted comments about this elsewhere, but the Time bug goes further than just tournaments.<br>
+<br>
+The key elements of the game, to succeed properly, are all the other characters like Ivana and Mr Picky, and the SGA.  You can build as fast as you like on pause, but to get anywhere in this game you have to wait for people to play your course (to give it ratings for SGA), and allow Mr Picky and Ivana (to a lesser extent) to play to get your course upgraded.<br>
+<br>
+As previously discussed, it takes around 3.5 years of game time to complete a 13+ hole golf course. These essentially are &quot;wasted&quot; years, because either a) you have to wait for them to finish b) you have to do a tournament to fulfil an objective or c) you have to wait many years to get your ratings high. esp if you have a typical spec of people (only acc. for eg).<br>
+<br>
+I dont know what the answer is exactly, but adding a time option to the menus would have been a good idea. I love the challenge of a hard game, but if it limits me to 50 years, then I'll definitely fail.<br>
+<br>
+The game already has objectives - 20 I think - and surely this is the test of game. Why cant we have an infinite time clock and the game finishes when we have completed these objectives and I suggest including winning 4 majors. By this we can set our goals by competing against time?? Simcity is great but after 1,000,000 years of playing time with no end it was slightly boring.<br>
+<br>
+I'm posting these points for comment so please respond esp Firaxis if they're reading. <p></p><i></i></td></tr></table> </td></tr></table> <table border=0 width=95%><tr><td align=left valign="top"> </td><td align=right valign="top"><a href="http://pub31.ezboard.com/fsimgolffrm3.showPrevMessage?topicID=37.topic"> << Prev Topic</a>&nbsp;| <a href="http://pub31.ezboard.com/fsimgolffrm3.showNextMessage?topicID=37.topic"> Next Topic >> </a><br><br><a href=http://pub31.ezboard.com/fsimgolffrm3.showAddReplyScreenFromWeb?topicID=37.topic&index=8><img src=http://www.myezboard.com/projects/ezboard/ezboard_userimages/simgolf/images/addreply.gif border=0 alt="Add Reply"></a> </td></tr></table><br><table width=95% border=0><td valign="top"> <a href=http://pub31.ezboard.com/fsimgolffrm3.emailToFriend?topicID=37.topic><img src=http://www.ezboard.com/image/email.gif border=0 alt="Email This To a Friend"> Email This To a Friend</a><br> <a href=http://pub31.ezboard.com/fsimgolffrm3.threadControl?topicID=37.topic><img src=http://www.ezboard.com/themes/professional/deleteThread.gif border=0 alt="Topic Control Image"> Topic Commands (Moderator only)</a><br> <a href=http://pub31.ezboard.com/fsimgolffrm3.subscribeUnregisteredToTopic?topicID=37.topic>Subscribe</a> Click to receive email notification of replies<br>  <a href=http://pub31.ezboard.com/fsimgolffrm3.unsubscribeUnregisteredToTopic?topicID=37.topic>Unsubscribe</a> Click to stop receiving email notification of replies<br> </td><td align="right" valign="top"></td></tr><tr align="right"><td colspan=2><form action=http://pub31.ezboard.com/BBSForum.jumpShowForum method=post><table border="0" cellspacing="0" cellpadding="1"><tr><td><b>jump to:</b><select name=forumName><option value="simgolffrm1">General Discussion<option value="simgolffrm2">Strategy Tips & Course Design<option value="simgolffrm4">Reviews, Opinions & Polls<option value="simgolffrm3">Bug Report<option value="simgolffrm8">Bug Report: BETA 1.02 Patch<option value="simgolffrm6">Other Problems or Issues<option value="simgolffrm5">Off-topic Discussion<option value="simgolffrm7">Advertise Fansites</select></td><td><input type=submit value="Go" class=inputbutton></td></tr></table></form></td></tr></table><br><font color=#007B29>- </font><a href=http://pub31.ezboard.com/bsimgolf>SimGolf</a><font color=#007B29> - </font><a href=http://pub31.ezboard.com/fsimgolffrm3>Bug Report</a> <font color=#007B29> - </font><br><br> <script language=javascript 
+src="http://ss.webring.com/navbar?f=j;y=dirkdashing;u=10030937">
+</script><noscript><center>
+<table bgcolor=#FFFEE6 cellspacing=0 border=1 bordercolor=#019B31><tr>
+<td><table cellpadding=1 cellspacing=0 border=0><tr><td align=center>
+<font face=verdana size=2>This site is a member of WebRing. 
+To browse visit <a href="http://ss.webring.com/navbar?f=l;y=dirkdashing;u=10030937">
+here</a>.</font></td></tr></table></td></tr></table></center></noscript>
+ <br><br>Powered By <a href=http://www.ezboard.com/>ezboard®</a> Ver. 6.6.8<br>Copyright ©1999-2001 ezboard, Inc.</center></body></html>

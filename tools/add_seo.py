@@ -92,6 +92,16 @@ def section_of(rel_path):
     return parts[0] if len(parts) > 1 else ""
 
 
+FANSITE_NAMES = {
+    "backswing": "Backswing",
+    "simgolfer-uk": "SimGolfer UK",
+    "simgolf-stuff": "SimGolf Stuff",
+    "ezboard": "the Sim Golf discussion board on ezboard",
+    "supercrazysim": "The Super Crazy Sim",
+    "sg-zomi": "SG.zomi.net",
+}
+
+
 def describe(rel_path, title, body_text):
     """A scholarly, specific meta description for the page.
 
@@ -120,6 +130,13 @@ def describe(rel_path, title, body_text):
         "sitemap": "Site map of the archived Sid Meier's SimGolf website "
         "(simgolf.ea.com).",
     }.get(section)
+    if rel.startswith("fansites/"):
+        if rel == "fansites/index.html":
+            return ("Archived copies of the independent Sid Meier's SimGolf fan sites "
+                    "of 2002-2004, rebuilt from the Internet Archive.")
+        site = FANSITE_NAMES.get(rel.split("/")[1], "a SimGolf fan site")
+        return (f"Archived page from {site}, an independent Sid Meier's SimGolf fan "
+                f"site, recovered from the Internet Archive." + (f" Page: {t}." if t else ""))
     if rel.startswith("bbs/profile/"):
         return ("Archived forum member profile from the Sid Meier's SimGolf BBS "
                 "(simgolf.ea.com), recovered from the Internet Archive.")
@@ -157,7 +174,8 @@ def describe(rel_path, title, body_text):
     )
 
 
-def build_block(url, title, description, base_url, robots="index, follow"):
+def build_block(url, title, description, base_url, robots="index, follow",
+                based_on="https://web.archive.org/web/*/simgolf.ea.com"):
     """The marker-guarded SEO block to inject before </head>."""
     t = html.escape(title.strip() or SITE_NAME, quote=True)
     d = html.escape(description.strip(), quote=True)
@@ -178,7 +196,7 @@ def build_block(url, title, description, base_url, robots="index, follow"):
             "url": base_url.rstrip("/") + "/",
         },
         # Honest provenance: this is an archival reproduction, not the live site.
-        "isBasedOn": "https://web.archive.org/web/*/simgolf.ea.com",
+        "isBasedOn": based_on,
         "about": GAME,
         "creditText": "Reconstructed from the Internet Archive (web.archive.org). "
         "Not affiliated with Electronic Arts or Maxis.",
@@ -204,6 +222,29 @@ def build_block(url, title, description, base_url, robots="index, follow"):
             END,
         ]
     )
+
+
+_FANSITE_MANIFEST = None
+
+
+def based_on_for(rel):
+    """Provenance URL for the JSON-LD block. Fan-site pages cite their own
+    Wayback capture (from fansites_manifest.json), not simgolf.ea.com."""
+    global _FANSITE_MANIFEST
+    if not rel.startswith("fansites/"):
+        return "https://web.archive.org/web/*/simgolf.ea.com"
+    if _FANSITE_MANIFEST is None:
+        path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..",
+                            "fansites_manifest.json")
+        try:
+            with open(path) as fh:
+                _FANSITE_MANIFEST = json.load(fh).get("files", {})
+        except OSError:
+            _FANSITE_MANIFEST = {}
+    entry = _FANSITE_MANIFEST.get(rel)
+    if entry:
+        return "https://web.archive.org/web/%s/%s" % (entry["timestamp"], entry["origin"])
+    return "https://web.archive.org/"
 
 
 def visible_text(head_stripped_html):
@@ -241,7 +282,8 @@ def process(path, rel_path, base_url, check):
     noindex = (rel.startswith("history/") and rel != "history/index.html") or \
         rel.endswith("404.html")
     block = build_block(url, title + TITLE_SUFFIX, description, base_url,
-                        robots="noindex, follow" if noindex else "index, follow")
+                        robots="noindex, follow" if noindex else "index, follow",
+                        based_on=based_on_for(rel))
 
     # Remove any prior injected block AND a native <meta name=description> the
     # 2002 page may already carry, so we don't end up with two descriptions.

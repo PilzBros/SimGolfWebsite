@@ -46,8 +46,22 @@ BANNER = """<!-- archive-banner:start -->
 <!-- archive-banner:end -->
 """
 
+# Pages under /fansites/ are copies of independent fan sites, not of simgolf.ea.com,
+# so they get their own wording (same look). See tools/recover_fansites.py.
+FANSITE_BANNER = """<!-- archive-banner:start -->
+<table width="764" border="0" cellspacing="0" cellpadding="0" role="note" aria-label="Archive notice" style="border:1px solid #004d24;margin:0 0 6px 0;">
+<tr><td bgcolor="#004d24" style="background:#004d24;padding:2px 6px;font-family:Arial,Helvetica,sans-serif;font-size:8pt;font-weight:bold;color:#FFFFFF;letter-spacing:1px;">ARCHIVED FAN SITE &mdash; UNOFFICIAL, NOT AN ELECTRONIC ARTS WEBSITE</td></tr>
+<tr><td bgcolor="#FFFEE6" style="background:#FFFEE6;padding:4px 6px;font-family:Arial,Helvetica,sans-serif;font-size:8pt;line-height:1.35;color:#000000;">This is an archived copy of an independent <i>Sid Meier's SimGolf</i> fan site from the early 2000s, rebuilt from captures preserved by the Internet Archive's Wayback Machine. It is part of the <a href="/" style="color:#1E5201;">SimGolf Archive</a> (see <a href="/fansites/" style="color:#1E5201;">all fan sites</a>). It is not run by the original site owners, and not affiliated with Electronic Arts, Maxis or Firaxis Games. Forms, logins and posting no longer work. Content &copy; its original authors.</td></tr>
+</table>
+<!-- archive-banner:end -->
+"""
 
-def process(path, check):
+
+def banner_for(rel):
+    return FANSITE_BANNER if rel.replace(os.sep, "/").startswith("fansites/") else BANNER
+
+
+def process(path, check, banner=BANNER):
     with open(path, "r", encoding="utf-8", errors="surrogateescape") as fh:
         original = fh.read()
     if SHIM_RE.search(original) and NOINDEX_RE.search(original):
@@ -56,7 +70,7 @@ def process(path, check):
     m = BODY_RE.search(work)
     if not m:
         return "skipped-no-body"
-    new = work[:m.end()] + "\n" + BANNER + work[m.end():].lstrip("\n")
+    new = work[:m.end()] + "\n" + banner + work[m.end():].lstrip("\n")
     if new == original:
         return "unchanged"
     if not check:
@@ -77,7 +91,9 @@ def main():
         for name in files:
             if not name.lower().endswith((".html", ".htm", ".php")):
                 continue
-            result = process(os.path.join(root, name), args.check)
+            path = os.path.join(root, name)
+            result = process(path, args.check,
+                             banner_for(os.path.relpath(path, args.public)))
             counts[result] = counts.get(result, 0) + 1
     verb = "would update" if args.check else "processed"
     print(f"add_banner: {verb} {sum(counts.values())} pages under {args.public}/")

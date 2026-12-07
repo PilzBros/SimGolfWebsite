@@ -1,0 +1,541 @@
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 4.0 Transitional//EN">
+
+<html>
+<head>
+	<title>Backswing - Files</title>
+</head>
+
+<body bgcolor="White" style="font-family: Arial;">
+<!-- ********************************************************** -->
+<!-- * START TRIPOD AD CODE - PLEASE REMOVE WHEN EDITING PAGE * -->
+<!-- ********************************************************** -->
+
+<!-- revision: new - $Change: 724199 $ -->
+
+<script type="text/javascript" src="http://hb.lycos.com/hb.js"></script>
+<script type="text/javascript" src="http://ratings.lycos.com/ratings/lycosRating.js.php"></script>
+<script type="text/javascript"><!--//--><![CDATA[//><!--
+var cm_role = "live";
+var cm_host = "tripod.lycos.com";
+var cm_taxid = "/memberembedded";
+var tripod_member_name = "jztemple";
+var tripod_member_page = "jztemple/backswing/files.htm";
+var tripod_ratings_hash = "1196194632:6f7f587708167c61a48f78ae37638494";
+
+var lycos_ad_category = {"dmoz":"news\/breaking_news","ontarget":"&CAT=news","find_what":"paris"};
+
+var lycos_ad_remote_addr = "64.208.172.180";
+var lycos_ad_www_server = "www.tripod.lycos.com";
+var lycos_ad_track_small = "http://members.tripod.com/adm/img/common/ot_smallframe.gif?rand=157505";
+var lycos_ad_track_served = "http://members.tripod.com/adm/img/common/ot_adserved.gif?rand=157505";
+//--><!]]></script>
+<script type="text/javascript" src="http://scripts.lycos.com/catman/init.js"></script>
+<script type="text/javascript" src="http://members.tripod.com/adm/ad/code-start.js"></script>
+<script type="text/javascript" src="http://members.tripod.com/adm/ad/code-middle.js"></script>
+<script type="text/javascript" src="http://members.tripod.com/adm/ad/code-end.js"></script>
+<noscript>
+<img src="http://members.tripod.com/adm/img/common/ot_noscript.gif?rand=157505" alt="" width="1" height="1" />
+<img src="http://lycos.247realmedia.com/data/?tax0_SiteID=2&amp;nojs=true" alt="" width="1" height="1" />
+<a href="http://network.realmedia.com/RealMedia/ads/click_nx.ads/lycostripod/ros/728x90/wp/ss/a/157505@Top1?x"><img border="0" src="http://network.realmedia.com/RealMedia/ads/adstream_nx.ads/lycostripod/ros/728x90/wp/ss/a/157505@Top1" alt="leaderboard ad" /></a>
+</noscript>
+
+<!-- revision: new - $Change: 724199 $ -->
+
+<!-- ******************************************************** -->
+<!-- * END TRIPOD AD CODE - PLEASE REMOVE WHEN EDITING PAGE * -->
+<!-- ******************************************************** -->
+
+
+
+<!-- Start PAGE SELECTOR -->
+<p><p>
+<div align="center"><font face="Arial"> <font color="Red" size="+1">Go Directly To: </font><a href="index.htm">Home Page</a> - <a href="files.htm">Files</a> - <a href="links.htm">Links</a> - <a href="tips.htm">Tips </a> - <a href="sgid.htm">SimGolf In Depth</a> - <a href="cheats.htm">Cheats</a><br><a href="http://pub40.bravenet.com/guestbook/show.php?usernum=3370407215&cpv=1">Guestbook</a> - <a href="oldnews.htm">Old News</a> - <a href="submissons.htm">Submissions Info</a> - <a href="radiospace_review.htm">Fan Review</a> - <a href="http://pub40.bravenet.com/forum/show.php?usernum=3370407215&cpv=1">Forum</a></font><p>
+</div>
+
+<!-- End PAGE SELECTOR -->
+
+<font face="Arial">
+
+
+<div align="center"><font face="Arial" size="+3" color="Green">SimGolf Files for Download</font></div>
+<p>
+These files are all in "*.zip" format, you must unzip the contents into the appropriate folder in order to use them. If you are unfamiliar with the "zip" format go to <a href="http://www.winzip.com">WinZip.com</a> for more information and a trial version of <b>Winzip</b>.<p>
+
+ <b>If you wish to contribute something, please go to the <a href="submissons.htm">submissions</a> page for information on how to send it to me.</b>
+<p><p>
+
+Quick Jumps:<br>
+<a href="#0">18 Hole Championship Courses by JZ Temple</a><br>
+<a href="#1">Fan Created 18 Hole Championship Courses</a><br>
+<a href="#2">Empty Course Saved Games</a><br>
+<a href="#3">Special Saved Games</a><br>
+<a href="#4">Official Site Download Mirrors</a><br>
+<a href="#5">Fan Created Mods</a><br>
+<a href="#6">Fan Created Golf Pros</a><br>
+<a href="#7">Fan Created Stories</a><br>
+<a href="#8">Fan Created Utilities</a><br>
+
+<p><p><hr><p>
+
+
+<a name="0"></a><font size="+1" color="Green">18 Hole Championship Courses by JZ Temple</font>:<br>
+You put these in the "..\Sid Meiers SimGolf\Themes\Championship" folder in your install of SMSG.
+<p><p>
+
+
+<table border="3" bordercolor="Green" cellpadding="5">
+<tr>
+	<td colspan="4" align="center"><b>Championship Courses</b></td>
+	<td colspan="3"><div align="center">Skill Ratings</div></td>
+</tr>
+<tr>
+	<td align="center">Course Name</td>
+	<td align="center">Designer</td>
+	<td align="center">Par</td>
+	<td align="center">Yards</td>
+	<td align="center">Length</td>
+	<td align="center">Accuracy</td>
+	<td align="center">Imagination</td>
+</tr>
+
+<!-- <tr>
+	<td align="center">course name</td>
+	<td align="center">designer</td>
+	<td align="center">par</td>
+	<td align="center">yards</td>
+	<td align="center">lngth</td>
+	<td align="center">Acc</td>
+	<td align="center">img</td>
+</tr> -->
+
+<tr>
+	<td align="center"><img src="images/new.gif" width="29" height="13" border="0" alt=""><a href="files/TempleSurfCity.zip">Temple Surf City</a></td>
+	<td align="center">JZ Temple</td>
+	<td align="center">71</td>
+	<td align="center">6844</td>
+	<td align="center">18.04</td>
+	<td align="center">21.85</td>
+	<td align="center">21.91</td>
+</tr>
+
+<tr>
+	<td align="center"><img src="images/new.gif" width="29" height="13" border="0" alt=""><a href="files/TempleDublin.zip">Temple Dublin</a></td>
+	<td align="center">JZ Temple</td>
+	<td align="center">72</td>
+	<td align="center">6861</td>
+	<td align="center">16.61</td>
+	<td align="center">15.94</td>
+	<td align="center">20.27</td>
+</tr>
+
+<tr>
+	<td align="center"><a href="files/Temple_Blue_n_Grey.zip">Temple Blue & Grey</a></td>
+	<td align="center">JZ Temple</td>
+	<td align="center">74</td>
+	<td align="center">6831</td>
+	<td align="center">20.39</td>
+	<td align="center">23.79</td>
+	<td align="center">19.74</td>
+</tr>
+
+<tr>
+	<td align="center"><a href="files/TempleTombstone.zip">Temple Tombstone</a></td>
+	<td align="center">JZ Temple</td>
+	<td align="center">67</td>
+	<td align="center">6255</td>
+	<td align="center">21.67</td>
+	<td align="center">22.15</td>
+	<td align="center">16.10</td>
+	
+</tr>
+<tr>
+	<td align="center"><a href="files/TempleDenver.zip">Temple Denver</a></td>
+	<td align="center">JZ Temple</td>
+	<td align="center">68</td>
+	<td align="center">5798</td>
+	<td align="center">21.11</td>
+	<td align="center">18.93</td>
+	<td align="center">19.58</td>
+	
+</tr>
+<tr>
+	<td align="center"><a href="files/TempleEdinburgh.zip">Temple Edinburgh</a></td>
+	<td align="center">JZ Temple</td>
+	<td align="center">68</td>
+	<td align="center">5901</td>
+	<td align="center">17.25</td>
+	<td align="center">16.16</td>
+	<td align="center">8.06</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/TempleKingston.zip">Temple Kingston</a></td>
+	<td align="center">JZ Temple</td>
+	<td align="center">69</td>
+	<td align="center">5895</td>
+	<td align="center">18.29</td>
+	<td align="center">20.38</td>
+	<td align="center">11.08</td>
+</tr>
+
+</table>
+<p><p>
+
+
+<p><p><hr><p>
+
+
+<a name="1"></a><font size="+1" color="Green">Fan Created 18 Hole Championship Courses</font>:<br>
+You put these in the "..\Sid Meiers SimGolf\Themes\Championship" folder in your install of SMSG.
+<p><p>
+
+
+<table border="3" bordercolor="Green" cellpadding="5">
+<tr>
+	<td colspan="4" align="center"><b>Championship Courses</b></td>
+	<td colspan="3"><div align="center">Skill Ratings</div></td>
+</tr>
+<tr>
+	<td align="center">Course Name</td>
+	<td align="center">Designer</td>
+	<td align="center">Par</td>
+	<td align="center">Yards</td>
+	<td align="center">Length</td>
+	<td align="center">Accuracy</td>
+	<td align="center">Imagination</td>
+</tr>
+
+
+<!-- <tr>
+	<td align="center">course name</td>
+	<td align="center">designer</td>
+	<td align="center">par</td>
+	<td align="center">yards</td>
+	<td align="center">lngth</td>
+	<td align="center">Acc</td>
+	<td align="center">img</td>
+</tr> -->
+
+<tr>
+	<td align="center"><img src="images/new.gif" width="29" height="13" border="0" alt=""><a href="files/Davesdesert.zip">Daves Desert Retreat</a></td>
+	<td align="center">Dave</td>
+	<td align="center">72</td>
+	<td align="center">7290</td>
+	<td align="center">17.04</td>
+	<td align="center">21.85</td>
+	<td align="center">21.09</td>
+</tr>
+
+<tr>
+	<td align="center"><img src="images/new.gif" width="29" height="13" border="0" alt=""><a href="files/Mountain_Pines.zip">Mountain Pines</a></td>
+	<td align="center">Porter.</td>
+	<td align="center">72</td>
+	<td align="center">7047</td>
+	<td align="center">10.70</td>
+	<td align="center">17.53</td>
+	<td align="center">8.94</td>
+</tr>
+
+
+<tr>
+	<td align="center"><img src="images/new.gif" width="29" height="13" border="0" alt=""><a href="files/Medinah_CC.zip">Medinah CC Course #3</a></td>
+	<td align="center">Dan Paplaczyk</td>
+	<td align="center">73</td>
+	<td align="center">7303</td>
+	<td align="center">7.07</td>
+	<td align="center">7.63</td>
+	<td align="center">4.54</td>
+</tr>
+
+<tr>
+	<td align="center"><a href="files/Vegas_Resort.zip">Vegas Resort</a></td>
+	<td align="center">ClydeJ</td>
+	<td align="center">70</td>
+	<td align="center">6741</td>
+	<td align="center">13.85</td>
+	<td align="center">17.59</td>
+	<td align="center">7.23</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/sandy_shores.zip">Sandy Shores</a></td>
+	<td align="center">R.C.</td>
+	<td align="center">71</td>
+	<td align="center">6581</td>
+	<td align="center">12.52</td>
+	<td align="center">9.93</td>
+	<td align="center">6.56</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Avenger_Hills.zip">Avenger Hills</a></td>
+	<td align="center">Avenger </td>
+	<td align="center">72</td>
+	<td align="center">6550</td>
+	<td align="center">12.22</td>
+	<td align="center">18.84</td>
+	<td align="center">10.15</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Canadian_Cream.zip">Canadian Cream</a></td>
+	<td align="center">Spudz</td>
+	<td align="center">70</td>
+	<td align="center">6886</td>
+	<td align="center">17.34</td>
+	<td align="center">20.10</td>
+	<td align="center">13.10</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Castle_DanG.zip">Castle DanG</a></td>
+	<td align="center">DanG</td>
+	<td align="center">69</td>
+	<td align="center">6478</td>
+	<td align="center">10.37</td>
+	<td align="center">14.45</td>
+	<td align="center">14.61</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Wasabi_s_Keep.zip">Wasabi's Keep</a></td>
+	<td align="center">Wasabi</td>
+	<td align="center">72</td>
+	<td align="center">6759</td>
+	<td align="center">14.68</td>
+	<td align="center">16.39</td>
+	<td align="center">16.46</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/High_Hills.zip">High Hills</a></td>
+	<td align="center">Chiash</td>
+	<td align="center">72</td>
+	<td align="center">6808</td>
+	<td align="center">13.29</td>
+	<td align="center">15.40</td>
+	<td align="center">7.35</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Indigo_Gulch.zip">Indigo Gulch</a></td>
+	<td align="center">Brillig</td>
+	<td align="center">71</td>
+	<td align="center">6214</td>
+	<td align="center">11.56</td>
+	<td align="center">13.40</td>
+	<td align="center">11.21</td>
+</tr><tr>
+	<td align="center"><a href="files/Seesinto_Oasis_GC.zip">Seesinto Oasis GC</a></td>
+	<td align="center">Brent Hagan</td>
+	<td align="center">72</td>
+	<td align="center">6655</td>
+	<td align="center">8.95</td>
+	<td align="center">16.05</td>
+	<td align="center">7.29</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/happyduck.zip">Happy Duck Pond</a></td>
+	<td align="center">Thomas "AurVandal" Evans </td>
+	<td align="center">75</td>
+	<td align="center">6687</td>
+	<td align="center">11.15</td>
+	<td align="center">15.51</td>
+	<td align="center">6.93</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/WyomissingCountryClub.zip">Wyomissing Country Club</a></td>
+	<td align="center">D. J. Jones</td>
+	<td align="center">71</td>
+	<td align="center">6043</td>
+	<td align="center">12.09</td>
+	<td align="center">18.06</td>
+	<td align="center">13.10</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Jurassic_Springs.zip">Jurassic Springs</a></td>
+	<td align="center">Kevin Hoekman</td>
+	<td align="center">70</td>
+	<td align="center">6206</td>
+	<td align="center">13.66</td>
+	<td align="center">12.87</td>
+	<td align="center">13.44</td>
+</tr><tr>
+	<td align="center"><a href="files/Shangrilah_Hills.zip">Shangrilah Hills</a></td>
+	<td align="center">Boogyman</td>
+	<td align="center">74</td>
+	<td align="center">7177</td>
+	<td align="center">10.33</td>
+	<td align="center">15.93</td>
+	<td align="center">10.08</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Augusta_National.zip">Augusta National</a></td>
+	<td align="center">Bryan</td>
+	<td align="center">72</td>
+	<td align="center">7018</td>
+	<td align="center">0</td>
+	<td align="center">0</td>
+	<td align="center">0</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Cypress.zip">Cypress</a></td>
+	<td align="center">Jake P</td>
+	<td align="center">65</td>
+	<td align="center">5494</td>
+	<td align="center">5.90</td>
+	<td align="center">13.39</td>
+	<td align="center">7.35</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Road-Runner_Ridge.zip">Road-Runner Ridge</a></td>
+	<td align="center">Mike Oz</td>
+	<td align="center">70</td>
+	<td align="center">6422</td>
+	<td align="center">19.07</td>
+	<td align="center">21.12</td>
+	<td align="center">11.07</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/The_Links_at_Gettysburg.zip">The Links at Gettysburg</a></td>
+	<td align="center">Ian Deitz</td>
+	<td align="center">72</td>
+	<td align="center">6930</td>
+	<td align="center">16.93</td>
+	<td align="center">20.12</td>
+	<td align="center">15.93</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Dons_Abbey.zip">Don's Abbey</a></td>
+	<td align="center">Don J. Signori</td>
+	<td align="center">71</td>
+	<td align="center">7100</td>
+	<td align="center">16.22</td>
+	<td align="center">17.30</td>
+	<td align="center">9.45</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Pines_and_Needles.zip">Pines_and_Needles</a></td>
+	<td align="center">Cerlinblue</td>
+	<td align="center">66</td>
+	<td align="center">5863</td>
+	<td align="center">15.00</td>
+	<td align="center">16.38</td>
+	<td align="center">7.31</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Slayer_s_Spring_s.zip">Slayer's Spring's</a></td>
+	<td align="center">LordSlayet</td>
+	<td align="center">74</td>
+	<td align="center">7272</td>
+	<td align="center">9.60</td>
+	<td align="center">7.65</td>
+	<td align="center">0.67</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/SnowDog_s_Lair.zip">SnowDog's Lair</a></td>
+	<td align="center">Snowdog</td>
+	<td align="center">70</td>
+	<td align="center">6275</td>
+	<td align="center">17.86</td>
+	<td align="center">12.89</td>
+	<td align="center">8.82</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Avalonia.zip">Avalonia</a></td>
+	<td align="center">Avalon</td>
+	<td align="center">75</td>
+	<td align="center">7480</td>
+	<td align="center">19.18</td>
+	<td align="center">22.12</td>
+	<td align="center">23.70</td>
+</tr>
+<tr>
+	<td align="center"><a href="files/Bridge_Mountain_Resort.zip">Bridge Mountain Resort</a></td>
+	<td align="center">Don J. Signori</td>
+	<td align="center">70</td>
+	<td align="center">6532</td>
+	<td align="center">18.21</td>
+	<td align="center">19.28</td>
+	<td align="center">13.51</td>
+</tr>
+
+</table>
+<p><p>
+
+<hr><p>
+
+<a name="2"><font size="+1" color="Green">Empty Course Saved Games</font>:<br>
+You put these in the "..\Sid Meiers SimGolf\Saved Games" folder in your install of SMSG. These are courses edited in SANDBOX mode to remove all terrain and objects. See this <a href="http://www.gonegold.com/ubb/ultimatebb.cgi?ubb=get_topic&f=2&t=005106">GoneGold forum thread</a> for more info.
+<ul>
+	<li><a href="files/scblank.zip">Carolina Empty</a> by <b>Jeff Jones</b> 
+	<li><a href="files/lasvegasblank.zip">Las Vegas</a> by <b>Lord Corwin</b>
+	<li><a href="files/fldaempty.zip">Florida</a> by <b>IronWulf</b>
+	<li><a href="files/Nova_Scotia_Blank.zip">Nova Scotia</a> by <b>John Radic</b>
+	<li><a href="files/blanks_by_DJS_updated.zip">Blanks Collection</a> by <b>Don J. Signori</b>. This is a collection of <b>twelve</b> blank courses.
+	
+</ul>
+
+<hr><p>
+
+
+<a name="3"><font size="+1" color="Green">Special Saved Games</font>:<br>
+You put these in the "..\Sid Meiers SimGolf\Saved Games" folder in your install of SMSG. These are blank courses built in the normal game mode (not sandbox) by Avenger. He added lots of elevation changes and water, making for an unusual start for your course. When you load these saved games you will be in regular game mode, so to expand your course you will have to buy land from Mr. Picky! Each download has a readme.txt file with more info.
+<ul>
+	<li><a href="files/avenger1.zip">Avenger1</a> by <b>Avenger</b>. A Christmas Pines course
+	<li><a href="files/avenger2.zip">Avenger2</a> by <b>Avenger</b>. A Ravenswood Farms course
+	
+</ul><hr><p>
+
+<a name="4"><font size="+1" color="Green">Official Site Download Mirrors</font>:<br>
+I am providing mirrors of the <a href="http://www.firaxis.com/">Firaxis</a> courses and pro golfer downloads from the <a href="http://simgolf.ea.com/">official SimGolf site</a> <b>ONLY</b> for a limited time, since it appears that there are some problems with people being unable to register on the official site. I will remove them if asked by EA, Firaxis, or once the registration problems are cleared.
+
+<ul>
+<li><a href="files/SimGolf_DL_Courses.zip">Official SimGolf Courses</a> You put these in the "..\Sid Meiers SimGolf\Themes\Championship" folder.
+<li><a href="files/Ace.zip">Pro Golfer "Ace"</a> You put this file in the "..\Sid Meiers SimGolf\Themes\Championship" folder.
+
+</ul><hr><p>
+
+<a name="5"><font size="+1" color="Green">Fan Created Mods</font>:<br>
+These are mods to SimGolf, altering sounds, graphics, or whatever we can find to modify! <font size="+1"><b>Warning</b> - all custom mods have the possibily of messing up your installaltion of <b>SimGolf</b> so use at your own risk. You have been warned!</font>
+
+<ul>
+<li><a href="mods/Belch_mod.zip">Belch Sound Mod</a> by <b>JZ Temple</b>. This mod reduces the "belch" sound you hear at the snack bar by about 75%. It's still there if you listen hard! The installation instructions are in the zip file in the readme.
+<li><a href="mods/progolfers.zip">Real Pro Golfer Names</a> by <b>Spudz</b>, who says <i>"I've edited the pro golfers names to the actual real names (rather than the jokey ones).  The file needs to go in the \Themes\Standard\ directory."</i>
+
+</ul><hr><p>
+
+<a name="6"><font size="+1" color="Green">Fan Created Golf Pros</font>:<br>
+These are unusual and interesting pros to add to your championship play. 
+<ul>
+<li><a href="pros/Lone_Jedi.zip">Lone Jedi</a> by <b>Jason</b>. This Golf Pro has all stats at 150%. Note that Jason hex-edited the file, that's how he got the numbers so high. There is a readme in the zip that has the details. You put the "*.pro" file in the "..\Sid Meiers SimGolf\Themes\Championship" folder in your install of SMSG.
+<li><a href="pros/Curly.ZIP">Curly</a> by <b>mudgolf</b>, who says <i>"Golf with Curly!  All of the sim golfer reactions are 3 stooges quotes, and nearly all are from the golf themed 3 stooges short, Three Little Beers.  I also included a pcx head file of Curly that can be used.  Any self respecting golfer has seen Three Little Beers and might appreciate this."</i> Installation instructions are in the readme.txt file.
+
+</ul><hr><p>
+
+
+<a name="7"><font size="+1" color="Green">Fan Created Stories</font>:<br>
+These are story dialogs. To install, put all the files into any of the theme folders. (<i>Warning,do NOT send me any stories with obscene or vulgar language.</i>)
+
+<ul>
+<li><img src="images/new.gif" width="29" height="13" border="0" alt=""><a href="stories/Cerlin_Stories.zip">Cerlin_Stories</a> by <b>Cerlin</b>
+<li><img src="images/new.gif" width="29" height="13" border="0" alt=""><a href="stories/Kalboss_Stories.zip">Kalboss_Stories</a> by <b>Kalboss</b>
+<li><a href="stories/Golf_Bunnies_Stories.zip">Golf Bunnies Stories</a> and <a href="stories/bunnystories2.zip">Golf Bunnies Stories 2</a> by <b>Happy Bunny</b>
+<li><a href="stories/AttackontheLinks.zip">Attack On The Links</a> by <b>Sean Robertson</b>
+<li><a href="stories/PastLivesstory.zip">Past Lives Story</a> by <b>lordofall</b>
+<li><a href="stories/simsstories.zip">Sim Stories</a> by <b>lordofall</b>
+<li><a href="stories/zipper_jones_stories.zip">zipper_jones_stories</a> by <b>Zipper Jones</b>
+<li><a href="stories/Story_-_Opening_Day_II.zip">Story_-_Opening_Day_II</a> by <b>Sean Robertson</b>
+<li><a href="stories/SimGolf_Stories.zip">SimGolf_Stories</a> by <b>Mathew Sforcina</b>
+
+
+</ul><hr><p>
+
+
+<a name="8"><font size="+1" color="Green">Fan Created Utilities</font>:<br>
+
+<ul>
+<li><img src="images/updated.gif" width="60" height="12" border="0" alt=""><a href="mods/StoryWriter-0-92.zip">StoryWriter</a> by <b>Mike Douglas</b>. This is a utility that allows you to write your own <b>SimGolf</b> stories.  <b>Now updated to version 0.92</b>
+
+</ul><hr><p>
+
+
+
+</font>
+<p><p>
+<div align="right"><a href="index.htm"><img src="images/ArrowUp.gif" width="33" height="35" border="0" alt=""> Return to the Backswing home page</a></div>
+
+</body>
+</html>

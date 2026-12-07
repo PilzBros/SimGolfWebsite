@@ -1,0 +1,91 @@
+
+
+<html>
+<head>
+	<title>simgolf.stuff | news</title>
+	<link rel="stylesheet" href="scripts/simgolf.css">
+</head>
+
+<body bgcolor="#666666">
+
+<table class="bigtable" width="750" cellpadding="0" cellspacing="0" align="center" valign="middle"><tr><td>
+
+<table border="0" cellpadding="0" cellspacing="0" width="750" bgcolor="#FFFFFF">
+	<tr>
+		<td><img name="site_r1_c1" src="images/site_r1_c1.gif" width="150" height="25" border="0"></td>
+	   <td><img name="site_r1_c2" src="images/site_r1_c2.gif" width="266" height="25" border="0"></td>
+	   <td><img name="site_r1_c4" src="images/site_r1_c4.gif" width="334" height="25" border="0"></td>
+	</tr>
+	<tr>
+		<td><img name="site_r2_c1" src="images/site_r2_c1.gif" width="150" height="52" border="0"></td>
+		<td><img name="site_r2_c2" src="images/site_r2_c2.gif" width="266" height="52" border="0"></td>
+		<td><img name="site_r2_c4" src="images/site_r2_c4.gif" width="334" height="52" border="0"></td>
+	</tr>
+	<tr>
+		<td rowspan="2" bgcolor="#009933" valign="top"><img name="site_r3_c1" src="images/site_r3_c1.gif" width="150" height="113" border="0"></td>
+		<td valign="top" bgcolor="#FFFFFF"><img name="site_r3_c2" src="images/site_r3_c2.gif" width="121" height="75" border="0"></td>
+		<td class="header"></td>
+	</tr>
+	<tr>
+		<td bgcolor="#FFFFFF" colspan="2" rowspan="3" valign="top">
+			<table width="100%" cellpadding="0" cellspacing="0" border="0">
+				
+				<tr>
+					<td valign="top">
+						<table width="100%" border="0" cellpadding="5" cellspacing="0">
+				
+							<tr>
+								<td class="newscategory">GENERAL WEBSITE NEWS</td>
+							</tr>
+						
+							<tr>
+								<td class="featureheader"><span class="smalltext">Friday, 1 March 2002</span><br>This just in</td>
+							</tr>
+							<tr>
+								<td class="bodytext">I've just put some new features into the members area. You should now be able to edit your previous uploads and also you should be able to upload thumbnails for courses, etc. Have fun.<br><br><br><br><br></td>
+							</tr>
+							
+						</table>
+					</td>
+				</tr>
+							
+				<tr>
+					<td colspan="2" class="bodytext"><a href="news.asp">Click here to go back to that list of all the news items again</a></td>
+				</tr>
+			</table><br><br><br><br>
+		</td>
+	</tr>
+<tr>
+	<td bgcolor="#009933" class="menutable" valign="top">
+		<a href="index.asp" class="menuitem">home</a><br>
+		<a href="news.asp" class="menuitemdown">news</a><br>
+		<a href="downloads.asp" class="menuitem">downloads</a><br>
+		<a href="links.asp" class="menuitem">links</a><br>
+		<a href="faq.asp" class="menuitem">FAQ</a><br>
+		<a href="members.asp" class="menuitem">members</a><br>
+		<a href="register.asp" class="menuitem">register</a><br>
+		<a href="contact.asp" class="menuitem">contact me</a><br>
+		<br><br>
+	</td>
+</tr>
+
+	<tr>
+		<td bgcolor="#009933" align="center" class="sidetext">Don't even think of viewing this site with anything other than Internet Explorer.<br><a href="http://www.microsoft.com/ie" class="sidelink">Download Here</a>
+			<br><br>
+		</td>
+	</tr>
+	<tr>
+		<td colspan="3"><img name="site_r6_c1" src="images/site_r6_c1.gif" width="750" height="8" border="0"></td>
+	</tr>
+	<tr><!-- row 7 -->
+		<td><img name="site_r7_c1" src="images/site_r7_c1.gif" width="150" height="36" border="0"></td>
+		<td><img name="site_r7_c2" src="images/site_r7_c2.gif" width="266" height="36" border="0"></td>
+		<td><img name="site_r7_c4" src="images/site_r7_c4.gif" width="334" height="36" border="0"></td>
+	</tr>
+</table>
+
+</td></tr></table>
+
+</body>
+</html>
+

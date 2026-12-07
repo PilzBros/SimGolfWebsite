@@ -1,7 +1,7 @@
 # known_missing.txt — references the link-check (tools/linkcheck.py --known-missing)
 # treats as DOCUMENTED gaps rather than failures. Each is a link to something that
 # is genuinely not in the archive, with the reason. These are the honest gaps; the
-# prose record lives in MISSING.md. One URL substring per line; '#' starts a comment.
+# prose record lives in MISSING.md. One URL substring per line; a line starting with '#' is a comment.
 #
 # Add nothing here to "make the check pass" — only entries that are real, verified,
 # and documented losses. A line may be scoped to source pages with
@@ -182,3 +182,11 @@ news/news_old.php -> news/fansites.php
 # broken relative "dloads/" and "help/patch2.php" links (see the history copies above).
 news/news_old.php -> dloads/
 news/news_old.php -> help/patch2.php
+
+# --- Fan-site mirrors: jump links the original authors left dangling ----------
+# SimGolfer UK's A-Z course catalogue and player hall of fame have a letter bar
+# that links #A..#Z on every page, but letters with no entries never got an
+# anchor in the original 2002-2003 pages. The mirror keeps the pages verbatim
+# (tools/recover_fansites.py never adds or changes fragments), so these jumps were
+# already dead on the live site. Same for two section jumps on downloadfiles.html.
+fansites/simgolfer-uk/ -> #
