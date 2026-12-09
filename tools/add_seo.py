@@ -73,14 +73,19 @@ def page_url(base_url, rel_path):
     """Map a public/ file path to its served URL.
 
     Hugo emits ``foo/index.html`` for clean URLs (served as ``/foo/``) and keeps
-    verbatim captures as ``bar.html`` (served as ``/bar.html``). Mirror both so the
-    canonical matches what the host actually serves.
+    verbatim captures as ``bar.html``. Cloudflare Pages serves ``bar.html`` at
+    ``/bar`` (``/bar.html`` is a 308 redirect to it). Use those addresses so the
+    canonical matches what the host serves with a 200. ``.htm`` and ``.php``
+    names are served as they are.
     """
     rel = rel_path.replace(os.sep, "/")
     if rel.endswith("/index.html"):
         path = "/" + rel[: -len("index.html")]
     elif rel == "index.html":
         path = "/"
+    elif rel.endswith(".html"):
+        # Cloudflare Pages answers "/a/b.html" with a 308 redirect to "/a/b".
+        path = "/" + rel[: -len(".html")]
     else:
         path = "/" + rel
     return base_url.rstrip("/") + path

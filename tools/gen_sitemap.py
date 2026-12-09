@@ -37,6 +37,9 @@ def page_url(base_url, rel_path):
         path = "/" + rel[: -len("index.html")]
     elif rel == "index.html":
         path = "/"
+    elif rel.endswith(".html"):
+        # Cloudflare Pages answers "/a/b.html" with a 308 redirect to "/a/b".
+        path = "/" + rel[: -len(".html")]
     else:
         path = "/" + rel
     return base_url.rstrip("/") + path
